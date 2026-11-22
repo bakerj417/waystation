@@ -1,0 +1,1 @@
+`python3 -I extract_pfquest_stations.py <pfQuest/db> <pfQuest/toolbox/client-data.sql> <out.json> [areaId ...]` — regex-parses a pfQuest checkout (never executes it) and writes anvil/forge spawns with zone %, world coords, counts and data-quality issues; produced `../data/sample-stations.json` from shagu/pfQuest master as cloned on 2026-11-21.

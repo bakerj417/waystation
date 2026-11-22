@@ -1,0 +1,1247 @@
+{
+  "generatedFrom": "shagu/pfQuest db/objects.lua + toolbox/client-data.sql (WorldMapArea_vanilla)",
+  "attribution": "Spawn data from pfQuest by Shagu (MIT); pfQuest vanilla data is built from VMaNGOS (GPL-2.0) and client DBC data.",
+  "coordinateNotes": "zoneX/zoneY are percent of the Classic WorldMapArea; worldX/worldY are instance world yards. Forever uiMapIDs are NOT assumed; resolve at runtime via C_Map.GetMapPosFromWorldPos.",
+  "counts": {
+    "spawnsByKind": {
+      "forge": 89,
+      "anvil": 253
+    },
+    "spawnsByClassification": {
+      "exact-name": 324,
+      "variant-name-needs-verification": 18
+    },
+    "spawnsByFaction": {
+      "none": 342
+    },
+    "distinctAreas": 40,
+    "sampleSpawnsByZone": {
+      "Ironforge": 5,
+      "Darnassus": 1,
+      "Stormwind City": 7,
+      "Undercity": 6,
+      "Thunder Bluff": 2,
+      "Orgrimmar": 8
+    }
+  },
+  "uniqueWorldPoints": 308,
+  "qualityIssues": {
+    "objectsWithoutCoords": [
+      1752,
+      1753,
+      1754,
+      1755,
+      2649,
+      2650,
+      20900,
+      21628,
+      21629,
+      21630,
+      21631,
+      32579,
+      123211,
+      123212,
+      123213,
+      175677,
+      175678,
+      211016
+    ],
+    "areasWithoutWorldBounds": [],
+    "nearDuplicatePairsWithin3yd": [
+      {
+        "a": "pfq-go1685-a141-29.6-56.4",
+        "b": "pfq-go1685-a1657-59.6-45.7",
+        "yards": 1.41,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go50469-a215-37.8-28.3",
+        "b": "pfq-go50469-a1638-39.5-56.1",
+        "yards": 2.34,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go34572-a47-10.2-48.9",
+        "b": "pfq-go34572-a267-94.8-8.8",
+        "yards": 1.06,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go179924-a3-3.1-47.1",
+        "b": "pfq-go179924-a51-82.1-38.4",
+        "yards": 1.58,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go1748-a1-45.3-51.9",
+        "b": "pfq-go32573-a1-45.3-51.9",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go19874-a1-45.3-51.8",
+        "b": "pfq-go32572-a1-45.3-51.8",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go32582-a11-45.7-16.7",
+        "b": "pfq-go32584-a11-45.7-16.6",
+        "yards": 2.7,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go32582-a47-10.1-49",
+        "b": "pfq-go32582-a267-94.7-9",
+        "yards": 1.0,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go32583-a11-45.7-16.5",
+        "b": "pfq-go32584-a11-45.7-16.6",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go32583-a11-45.7-16.5",
+        "b": "pfq-go32585-a11-45.7-16.4",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go32583-a47-10-48.8",
+        "b": "pfq-go32583-a267-94.6-8.7",
+        "yards": 0.58,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go32583-a47-10-48.8",
+        "b": "pfq-go32584-a47-10-48.9",
+        "yards": 2.5,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go32583-a47-10-48.8",
+        "b": "pfq-go32584-a267-94.6-8.8",
+        "yards": 1.87,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go32583-a267-94.6-8.7",
+        "b": "pfq-go32584-a47-10-48.9",
+        "yards": 2.84,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go32583-a267-94.6-8.7",
+        "b": "pfq-go32584-a267-94.6-8.8",
+        "yards": 2.1,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go32584-a47-10-48.9",
+        "b": "pfq-go32584-a267-94.6-8.8",
+        "yards": 0.86,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go32585-a47-10.1-48.7",
+        "b": "pfq-go32585-a267-94.7-8.6",
+        "yards": 0.22,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go32590-a47-10-48.3",
+        "b": "pfq-go32590-a267-94.6-8.1",
+        "yards": 0.54,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go32591-a47-9.9-48.5",
+        "b": "pfq-go32591-a267-94.4-8.4",
+        "yards": 2.33,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go32591-a267-94.4-8.4",
+        "b": "pfq-go32593-a47-9.8-48.6",
+        "yards": 2.34,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go32591-a267-94.4-8.4",
+        "b": "pfq-go32593-a267-94.4-8.5",
+        "yards": 2.1,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go32592-a47-9.8-49.1",
+        "b": "pfq-go32592-a267-94.4-9",
+        "yards": 2.41,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go32593-a47-9.8-48.6",
+        "b": "pfq-go32593-a267-94.4-8.5",
+        "yards": 1.9,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go32594-a47-9.9-49.2",
+        "b": "pfq-go32594-a267-94.4-9.2",
+        "yards": 2.11,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go32849-a1-28.8-67.8",
+        "b": "pfq-go32851-a1-28.8-67.8",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34025-a38-23.5-74.4",
+        "b": "pfq-go34026-a38-23.5-74.4",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34025-a38-23.5-74.4",
+        "b": "pfq-go34029-a38-23.5-74.3",
+        "yards": 1.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34026-a38-23.5-74.4",
+        "b": "pfq-go34029-a38-23.5-74.3",
+        "yards": 1.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34027-a38-23.6-74.2",
+        "b": "pfq-go34028-a38-23.6-74.3",
+        "yards": 1.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34027-a38-23.6-74.2",
+        "b": "pfq-go34030-a38-23.7-74.2",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34028-a38-23.6-74.3",
+        "b": "pfq-go34029-a38-23.5-74.3",
+        "yards": 2.7,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34032-a1-84.3-40.6",
+        "b": "pfq-go147048-a1-84.3-40.6",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34033-a1-84.4-40.5",
+        "b": "pfq-go147047-a1-84.4-40.5",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34034-a1-85.8-49.2",
+        "b": "pfq-go34037-a1-85.8-49.2",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34034-a1-85.8-49.2",
+        "b": "pfq-go34038-a1-85.8-49.2",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34034-a1-85.8-49.2",
+        "b": "pfq-go147043-a1-85.8-49.2",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34034-a1-71.4-21.1",
+        "b": "pfq-go34035-a1-71.4-21.1",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34034-a1-71.4-21.1",
+        "b": "pfq-go34037-a1-71.4-21.1",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34034-a1-71.4-21.1",
+        "b": "pfq-go34038-a1-71.4-21.1",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34034-a1-71.4-21.1",
+        "b": "pfq-go147043-a1-71.4-21.1",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34035-a1-71.4-21.1",
+        "b": "pfq-go34037-a1-71.4-21.1",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34035-a1-71.4-21.1",
+        "b": "pfq-go34038-a1-71.4-21.1",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34035-a1-71.4-21.1",
+        "b": "pfq-go147043-a1-71.4-21.1",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34036-a1-84.4-40.6",
+        "b": "pfq-go147046-a1-84.4-40.6",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34036-a1-84.4-40.6",
+        "b": "pfq-go147049-a1-84.4-40.6",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34037-a1-85.8-49.2",
+        "b": "pfq-go34038-a1-85.8-49.2",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34037-a1-85.8-49.2",
+        "b": "pfq-go147043-a1-85.8-49.2",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34037-a1-71.4-21.1",
+        "b": "pfq-go34038-a1-71.4-21.1",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34037-a1-71.4-21.1",
+        "b": "pfq-go147043-a1-71.4-21.1",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34038-a1-85.8-49.2",
+        "b": "pfq-go147043-a1-85.8-49.2",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go34038-a1-71.4-21.1",
+        "b": "pfq-go147043-a1-71.4-21.1",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go61035-a45-9.8-48.5",
+        "b": "pfq-go61035-a267-71.5-79.5",
+        "yards": 2.22,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go61035-a47-14.1-44.1",
+        "b": "pfq-go61035-a267-99.5-3.1",
+        "yards": 1.03,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go61035-a267-71.5-79.5",
+        "b": "pfq-go61036-a45-9.9-48.4",
+        "yards": 2.11,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go61035-a267-71.5-79.5",
+        "b": "pfq-go61036-a267-71.5-79.4",
+        "yards": 2.1,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go61036-a45-9.9-48.4",
+        "b": "pfq-go61036-a267-71.5-79.4",
+        "yards": 2.06,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go61036-a47-14-44.2",
+        "b": "pfq-go61036-a267-99.4-3.1",
+        "yards": 1.7,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go147036-a38-24.9-17.5",
+        "b": "pfq-go147038-a38-24.9-17.5",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147036-a38-24.9-17.5",
+        "b": "pfq-go147039-a38-24.9-17.5",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147036-a38-24.9-17.5",
+        "b": "pfq-go147040-a38-24.9-17.4",
+        "yards": 1.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147036-a47-16.7-46.8",
+        "b": "pfq-go147038-a47-16.7-46.8",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147037-a38-24.9-17.3",
+        "b": "pfq-go147040-a38-24.9-17.4",
+        "yards": 1.9,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147037-a38-24.9-17.3",
+        "b": "pfq-go147041-a38-24.8-17.3",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147037-a38-24.9-17.3",
+        "b": "pfq-go147042-a38-24.8-17.3",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147037-a47-16.6-46.7",
+        "b": "pfq-go147039-a47-16.6-46.7",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147037-a47-16.6-46.7",
+        "b": "pfq-go147040-a47-16.6-46.7",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147037-a47-16.6-46.7",
+        "b": "pfq-go147041-a47-16.6-46.6",
+        "yards": 2.6,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147037-a47-16.6-46.7",
+        "b": "pfq-go147042-a47-16.6-46.7",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147038-a38-24.9-17.5",
+        "b": "pfq-go147039-a38-24.9-17.5",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147038-a38-24.9-17.5",
+        "b": "pfq-go147040-a38-24.9-17.4",
+        "yards": 1.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147039-a38-24.9-17.5",
+        "b": "pfq-go147040-a38-24.9-17.4",
+        "yards": 1.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147039-a47-16.6-46.7",
+        "b": "pfq-go147040-a47-16.6-46.7",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147039-a47-16.6-46.7",
+        "b": "pfq-go147041-a47-16.6-46.6",
+        "yards": 2.6,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147039-a47-16.6-46.7",
+        "b": "pfq-go147042-a47-16.6-46.7",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147040-a47-16.6-46.7",
+        "b": "pfq-go147041-a47-16.6-46.6",
+        "yards": 2.6,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147040-a47-16.6-46.7",
+        "b": "pfq-go147042-a47-16.6-46.7",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147041-a38-24.8-17.3",
+        "b": "pfq-go147042-a38-24.8-17.3",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147041-a47-16.6-46.6",
+        "b": "pfq-go147042-a47-16.6-46.7",
+        "yards": 2.6,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147044-a1-85.9-49.1",
+        "b": "pfq-go147045-a1-85.9-49.1",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147044-a1-71.3-21.1",
+        "b": "pfq-go147045-a1-71.3-21.1",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go147046-a1-84.4-40.6",
+        "b": "pfq-go147049-a1-84.4-40.6",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go181596-a3-3-47.1",
+        "b": "pfq-go181596-a51-82-38.3",
+        "yards": 1.64,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go50468-a215-37.7-28.2",
+        "b": "pfq-go50468-a1638-38.8-56.1",
+        "yards": 1.71,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go146441-a17-61.5-53.3",
+        "b": "pfq-go147282-a17-61.5-53.3",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go175145-a405-68-8.4",
+        "b": "pfq-go175145-a406-42.4-83.4",
+        "yards": 1.14,
+        "reason": "same-spawn-in-overlapping-maps"
+      },
+      {
+        "a": "pfq-go32572-a2597-55.9-42.1",
+        "b": "pfq-go32573-a2597-55.9-42",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179391-a2597-52.7-44.5",
+        "b": "pfq-go179393-a2597-52.7-44.5",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179391-a2597-44.4-19",
+        "b": "pfq-go179393-a2597-44.4-19",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179391-a2597-44.4-19",
+        "b": "pfq-go179394-a2597-44.4-18.9",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179391-a2597-44.4-19",
+        "b": "pfq-go179395-a2597-44.4-18.9",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179392-a2597-52.8-44.5",
+        "b": "pfq-go179394-a2597-52.8-44.5",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179392-a2597-52.8-44.5",
+        "b": "pfq-go179395-a2597-52.8-44.5",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179392-a2597-52.8-44.5",
+        "b": "pfq-go179397-a2597-52.8-44.4",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179392-a2597-44.5-18.9",
+        "b": "pfq-go179396-a2597-44.5-18.8",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179392-a2597-44.5-18.9",
+        "b": "pfq-go179397-a2597-44.5-18.8",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179393-a2597-44.4-19",
+        "b": "pfq-go179394-a2597-44.4-18.9",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179393-a2597-44.4-19",
+        "b": "pfq-go179395-a2597-44.4-18.9",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179394-a2597-52.8-44.5",
+        "b": "pfq-go179395-a2597-52.8-44.5",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179394-a2597-52.8-44.5",
+        "b": "pfq-go179397-a2597-52.8-44.4",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179394-a2597-44.4-18.9",
+        "b": "pfq-go179395-a2597-44.4-18.9",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179395-a2597-52.8-44.5",
+        "b": "pfq-go179397-a2597-52.8-44.4",
+        "yards": 2.8,
+        "reason": "distinct-objects-co-located"
+      },
+      {
+        "a": "pfq-go179396-a2597-44.5-18.8",
+        "b": "pfq-go179397-a2597-44.5-18.8",
+        "yards": 0.0,
+        "reason": "distinct-objects-co-located"
+      }
+    ]
+  },
+  "stations": [
+    {
+      "id": "pfq-go1685-a1537-67.9-46.8",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 1685,
+        "license": "MIT"
+      },
+      "areaId": 1537,
+      "zoneName": "Ironforge",
+      "zoneX": 67.9,
+      "zoneY": 46.8,
+      "instanceId": 0,
+      "worldX": -4816.2,
+      "worldY": -1250.4,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go1685-a1657-59.6-45.7",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 1685,
+        "license": "MIT"
+      },
+      "areaId": 1657,
+      "zoneName": "Darnassus",
+      "zoneX": 59.6,
+      "zoneY": 45.7,
+      "instanceId": 1,
+      "worldX": 9915.8,
+      "worldY": 2307.6,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go23302-a1519-56.9-15.8",
+      "kind": "anvil",
+      "name": "Anvil",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 23302,
+        "license": "MIT"
+      },
+      "areaId": 1519,
+      "zoneName": "Stormwind City",
+      "zoneX": 56.9,
+      "zoneY": 15.8,
+      "instanceId": 0,
+      "worldX": -8420.5,
+      "worldY": 616.1,
+      "faction": null,
+      "respawnSeconds": 120
+    },
+    {
+      "id": "pfq-go23303-a1519-57-16.3",
+      "kind": "anvil",
+      "name": "Anvil",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 23303,
+        "license": "MIT"
+      },
+      "areaId": 1519,
+      "zoneName": "Stormwind City",
+      "zoneX": 57.0,
+      "zoneY": 16.3,
+      "instanceId": 0,
+      "worldX": -8425.0,
+      "worldY": 614.7,
+      "faction": null,
+      "respawnSeconds": 120
+    },
+    {
+      "id": "pfq-go23304-a1519-57.1-15.9",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 23304,
+        "license": "MIT"
+      },
+      "areaId": 1519,
+      "zoneName": "Stormwind City",
+      "zoneX": 57.1,
+      "zoneY": 15.9,
+      "instanceId": 0,
+      "worldX": -8421.4,
+      "worldY": 613.4,
+      "faction": null,
+      "respawnSeconds": 120
+    },
+    {
+      "id": "pfq-go23305-a1519-56.8-16.3",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 23305,
+        "license": "MIT"
+      },
+      "areaId": 1519,
+      "zoneName": "Stormwind City",
+      "zoneX": 56.8,
+      "zoneY": 16.3,
+      "instanceId": 0,
+      "worldX": -8425.0,
+      "worldY": 617.4,
+      "faction": null,
+      "respawnSeconds": 120
+    },
+    {
+      "id": "pfq-go24745-a1519-55.6-15.7",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 24745,
+        "license": "MIT"
+      },
+      "areaId": 1519,
+      "zoneName": "Stormwind City",
+      "zoneX": 55.6,
+      "zoneY": 15.7,
+      "instanceId": 0,
+      "worldX": -8419.6,
+      "worldY": 633.6,
+      "faction": null,
+      "respawnSeconds": 120
+    },
+    {
+      "id": "pfq-go24746-a1519-55.8-16.5",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 24746,
+        "license": "MIT"
+      },
+      "areaId": 1519,
+      "zoneName": "Stormwind City",
+      "zoneX": 55.8,
+      "zoneY": 16.5,
+      "instanceId": 0,
+      "worldX": -8426.7,
+      "worldY": 630.9,
+      "faction": null,
+      "respawnSeconds": 25
+    },
+    {
+      "id": "pfq-go40303-a1497-76.4-75.4",
+      "kind": "anvil",
+      "name": "Anvil",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 40303,
+        "license": "MIT"
+      },
+      "areaId": 1497,
+      "zoneName": "Undercity",
+      "zoneX": 76.4,
+      "zoneY": 75.4,
+      "instanceId": 0,
+      "worldX": 1395.3,
+      "worldY": 140.2,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go50468-a1638-38.8-56.1",
+      "kind": "anvil",
+      "name": "Anvil",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 50468,
+        "license": "MIT"
+      },
+      "areaId": 1638,
+      "zoneName": "Thunder Bluff",
+      "zoneX": 38.8,
+      "zoneY": 56.1,
+      "instanceId": 1,
+      "worldX": -1240.4,
+      "worldY": 111.7,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go50469-a1638-39.5-56.1",
+      "kind": "forge",
+      "name": "Thunder Bluff Forge",
+      "classification": "variant-name-needs-verification",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 50469,
+        "license": "MIT"
+      },
+      "areaId": 1638,
+      "zoneName": "Thunder Bluff",
+      "zoneX": 39.5,
+      "zoneY": 56.1,
+      "instanceId": 1,
+      "worldX": -1240.4,
+      "worldY": 104.4,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go52175-a1497-75.6-75.8",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 52175,
+        "license": "MIT"
+      },
+      "areaId": 1497,
+      "zoneName": "Undercity",
+      "zoneX": 75.6,
+      "zoneY": 75.8,
+      "instanceId": 0,
+      "worldX": 1392.7,
+      "worldY": 147.9,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go52176-a1497-62.2-30.2",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 52176,
+        "license": "MIT"
+      },
+      "areaId": 1497,
+      "zoneName": "Undercity",
+      "zoneX": 62.2,
+      "zoneY": 30.2,
+      "instanceId": 0,
+      "worldX": 1684.6,
+      "worldY": 276.5,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go77813-a1497-61.1-30.6",
+      "kind": "anvil",
+      "name": "Anvil",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 77813,
+        "license": "MIT"
+      },
+      "areaId": 1497,
+      "zoneName": "Undercity",
+      "zoneX": 61.1,
+      "zoneY": 30.6,
+      "instanceId": 0,
+      "worldX": 1682.1,
+      "worldY": 287.0,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go92011-a1519-51.8-12.2",
+      "kind": "anvil",
+      "name": "Grimand's Anvil",
+      "classification": "variant-name-needs-verification",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 92011,
+        "license": "MIT"
+      },
+      "areaId": 1519,
+      "zoneName": "Stormwind City",
+      "zoneX": 51.8,
+      "zoneY": 12.2,
+      "instanceId": 0,
+      "worldX": -8388.2,
+      "worldY": 684.6,
+      "faction": null,
+      "respawnSeconds": 120
+    },
+    {
+      "id": "pfq-go113753-a1497-61.6-28.7",
+      "kind": "anvil",
+      "name": "Anvil",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 113753,
+        "license": "MIT"
+      },
+      "areaId": 1497,
+      "zoneName": "Undercity",
+      "zoneX": 61.6,
+      "zoneY": 28.7,
+      "instanceId": 0,
+      "worldX": 1694.2,
+      "worldY": 282.2,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go113754-a1497-60.4-28.7",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 113754,
+        "license": "MIT"
+      },
+      "areaId": 1497,
+      "zoneName": "Undercity",
+      "zoneX": 60.4,
+      "zoneY": 28.7,
+      "instanceId": 0,
+      "worldX": 1694.2,
+      "worldY": 293.7,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go171713-a1537-52.5-41.7",
+      "kind": "anvil",
+      "name": "Anvil",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 171713,
+        "license": "MIT"
+      },
+      "areaId": 1537,
+      "zoneName": "Ironforge",
+      "zoneX": 52.5,
+      "zoneY": 41.7,
+      "instanceId": 0,
+      "worldX": -4789.3,
+      "worldY": -1128.7,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go171714-a1537-52.4-42.3",
+      "kind": "anvil",
+      "name": "Anvil",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 171714,
+        "license": "MIT"
+      },
+      "areaId": 1537,
+      "zoneName": "Ironforge",
+      "zoneX": 52.4,
+      "zoneY": 42.3,
+      "instanceId": 0,
+      "worldX": -4792.4,
+      "worldY": -1127.9,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go171716-a1537-51-36.7",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 171716,
+        "license": "MIT"
+      },
+      "areaId": 1537,
+      "zoneName": "Ironforge",
+      "zoneX": 51.0,
+      "zoneY": 36.7,
+      "instanceId": 0,
+      "worldX": -4762.9,
+      "worldY": -1116.8,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go171717-a1537-52.7-45.2",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 171717,
+        "license": "MIT"
+      },
+      "areaId": 1537,
+      "zoneName": "Ironforge",
+      "zoneX": 52.7,
+      "zoneY": 45.2,
+      "instanceId": 0,
+      "worldX": -4807.7,
+      "worldY": -1130.3,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go173063-a1637-71.8-27",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 173063,
+        "license": "MIT"
+      },
+      "areaId": 1637,
+      "zoneName": "Orgrimmar",
+      "zoneX": 71.8,
+      "zoneY": 27.0,
+      "instanceId": 1,
+      "worldX": 2021.3,
+      "worldY": -4687.7,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go173064-a1637-80.7-24.1",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 173064,
+        "license": "MIT"
+      },
+      "areaId": 1637,
+      "zoneName": "Orgrimmar",
+      "zoneX": 80.7,
+      "zoneY": 24.1,
+      "instanceId": 1,
+      "worldX": 2048.4,
+      "worldY": -4812.5,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go173065-a1637-79.7-23.1",
+      "kind": "anvil",
+      "name": "Anvil",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 173065,
+        "license": "MIT"
+      },
+      "areaId": 1637,
+      "zoneName": "Orgrimmar",
+      "zoneX": 79.7,
+      "zoneY": 23.1,
+      "instanceId": 1,
+      "worldX": 2057.8,
+      "worldY": -4798.5,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go173066-a1637-80.2-23.6",
+      "kind": "anvil",
+      "name": "Anvil",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 173066,
+        "license": "MIT"
+      },
+      "areaId": 1637,
+      "zoneName": "Orgrimmar",
+      "zoneX": 80.2,
+      "zoneY": 23.6,
+      "instanceId": 1,
+      "worldX": 2053.1,
+      "worldY": -4805.5,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go173094-a1637-82.4-23.2",
+      "kind": "anvil",
+      "name": "Anvil",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 173094,
+        "license": "MIT"
+      },
+      "areaId": 1637,
+      "zoneName": "Orgrimmar",
+      "zoneX": 82.4,
+      "zoneY": 23.2,
+      "instanceId": 1,
+      "worldX": 2056.9,
+      "worldY": -4836.3,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go173095-a1637-82.6-23.8",
+      "kind": "forge",
+      "name": "Forge",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 173095,
+        "license": "MIT"
+      },
+      "areaId": 1637,
+      "zoneName": "Orgrimmar",
+      "zoneX": 82.6,
+      "zoneY": 23.8,
+      "instanceId": 1,
+      "worldX": 2051.2,
+      "worldY": -4839.2,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go175743-a1637-82.1-18.1",
+      "kind": "anvil",
+      "name": "Anvil",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 175743,
+        "license": "MIT"
+      },
+      "areaId": 1637,
+      "zoneName": "Orgrimmar",
+      "zoneX": 82.1,
+      "zoneY": 18.1,
+      "instanceId": 1,
+      "worldX": 2104.6,
+      "worldY": -4832.1,
+      "faction": null,
+      "respawnSeconds": 900
+    },
+    {
+      "id": "pfq-go175744-a1637-82.3-18.6",
+      "kind": "anvil",
+      "name": "Anvil",
+      "classification": "exact-name",
+      "source": {
+        "dataset": "pfQuest",
+        "objectId": 175744,
+        "license": "MIT"
+      },
+      "areaId": 1637,
+      "zoneName": "Orgrimmar",
+      "zoneX": 82.3,
+      "zoneY": 18.6,
+      "instanceId": 1,
+      "worldX": 2099.9,
+      "worldY": -4834.9,
+      "faction": null,
+      "respawnSeconds": 900
+    }
+  ]
+}
