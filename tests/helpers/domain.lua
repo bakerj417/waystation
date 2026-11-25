@@ -5,6 +5,7 @@ local Domain = {}
 Domain.FILES = {
   "src/Domain/Coords.lua", "src/Domain/Kinds.lua", "src/Domain/Sites.lua", "src/Domain/StationIndex.lua",
   "src/Domain/ProfessionRules.lua", "src/Domain/FactionPolicy.lua", "src/Domain/Nearest.lua", "src/Domain/Search.lua",
+  "src/Domain/PinRules.lua",
 }
 
 Domain.PREFS = { includeNeutral = true, includeContested = true, includeHostile = false, includeNameOnly = false }

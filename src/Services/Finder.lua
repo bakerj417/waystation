@@ -30,6 +30,25 @@ function Finder.professions()
   return ns.Compat.Professions.list()
 end
 
+---@return WSPlayerFaction?
+function Finder.faction()
+  return ns.Compat.Api.playerFaction()
+end
+
+---@return integer[]
+function Finder.skillLines()
+  return ns.Compat.Professions.skillLines()
+end
+
+---Every profession skill line the data knows, in ascending order.
+---@return integer[]
+function Finder.knownSkillLines()
+  local lines = {}
+  for skillLine in pairs(ns.Generated.skillLineNames or {}) do lines[#lines + 1] = skillLine end
+  table.sort(lines)
+  return lines
+end
+
 ---@return WSContext?
 function Finder.context()
   return ns.PlayerContext.snapshot()

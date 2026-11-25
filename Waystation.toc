@@ -13,6 +13,7 @@
 
 embeds.xml
 Locale\enUS.lua
+Locale\enUS_Pins.lua
 src\Core\Namespace.lua
 src\Data\Kinds.generated.lua
 src\Data\Requirements.generated.lua
@@ -28,6 +29,7 @@ src\Domain\ProfessionRules.lua
 src\Domain\FactionPolicy.lua
 src\Domain\Nearest.lua
 src\Domain\Search.lua
+src\Domain\PinRules.lua
 src\Compat\Api.lua
 src\Compat\Professions.lua
 src\Compat\RequiredApi.generated.lua
@@ -45,6 +47,11 @@ src\UI\Navigate.lua
 src\UI\QuickMenu.lua
 src\UI\FindBox.lua
 src\UI\MinimapButton.lua
+src\UI\PinTooltip.lua
+src\UI\PinFrame.lua
+src\UI\MapPins.lua
+src\UI\PinsMenu.lua
 src\UI\SlashCommands.lua
+src\UI\PinsCommand.lua
 src\UI\Compartment.lua
 src\Core\Bootstrap.lua

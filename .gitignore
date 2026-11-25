@@ -7,3 +7,4 @@ luacov.report.out
 __pycache__/
 *.pyc
 data/raw/
+.claude/

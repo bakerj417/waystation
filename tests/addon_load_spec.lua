@@ -87,7 +87,7 @@ describe("the whole addon in a fake client", function()
     local state = boot({ professions = {} })
     _G.Waystation_OnCompartmentClick("Waystation", "LeftButton")
     local menu = state.menus[#state.menus]
-    assert.is_nil(FakeWow.findMenuItem(menu, "Trainer"))
+    assert.is_nil(FakeWow.findMenuItem(menu, "Trainer — "))
     assert.is_truthy(FakeWow.findMenuItem(menu, "^Find…$"))
     assert.is_truthy(FakeWow.findMenuItem(menu, "^Clear waypoint$"))
   end)

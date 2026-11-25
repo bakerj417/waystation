@@ -101,6 +101,15 @@ function FakeWow.install(overrides)
   dofile("Libs/CallbackHandler-1.0/CallbackHandler-1.0.lua")
   local hbd = _G.LibStub:NewLibrary("HereBeDragons-2.0", 999)
   if hbd then hbd.GetPlayerWorldPosition = function() return position[2], position[1], position[3] end end
+  _G.HBD_PINS_WORLDMAP_SHOW_PARENT, _G.HBD_PINS_WORLDMAP_SHOW_CONTINENT = 1, 2
+  state.pins = {}
+  local pins = _G.LibStub:NewLibrary("HereBeDragons-Pins-2.0", 999)
+  if pins then
+    pins.AddWorldMapIconWorld = function(_, _, icon, instance, x, y, flag)
+      table.insert(state.pins, { icon = icon, instance = instance, x = x, y = y, flag = flag })
+    end
+    pins.RemoveAllWorldMapIcons = function() for i = #state.pins, 1, -1 do state.pins[i] = nil end end
+  end
   return state
 end
 

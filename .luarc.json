@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
   "runtime.version": "Lua 5.1",
   "workspace.library": [".luals/wow-api/Annotations"],
-  "workspace.ignoreDir": ["Libs", ".release", ".luals", "tests", "tools", "data", "automation"],
+  "workspace.ignoreDir": [".claude", "Libs", ".release", ".luals", "tests", "tools", "data", "automation"],
   "workspace.checkThirdParty": false,
   "diagnostics.globals": [
     "WaystationDB",
@@ -10,6 +10,8 @@
     "SLASH_WAYSTATION2",
     "SlashCmdList",
     "UiMapPoint",
+    "HBD_PINS_WORLDMAP_SHOW_CONTINENT",
+    "HBD_PINS_WORLDMAP_SHOW_PARENT",
     "Waystation_OnCompartmentClick"
   ],
   "diagnostics.severity": {
