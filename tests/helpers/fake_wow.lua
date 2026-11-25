@@ -7,6 +7,7 @@ function FakeWow.install(overrides)
   overrides = overrides or {}
   local state = { printed = {}, menus = {}, frames = {}, waypoint = nil, superTracked = false }
   local position = overrides.position or { -8420, 620, 0 }
+  state.position = position
   local professions = overrides.professions or {
     { index = 7, name = "Mining", skillLine = 186 }, { index = 8, name = "Engineering", skillLine = 202 },
   }

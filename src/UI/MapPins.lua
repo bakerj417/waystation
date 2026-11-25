@@ -83,3 +83,8 @@ end
 ns.events.on("WS_LOGIN", MapPins, MapPins.refresh)
 ns.events.on("WS_PINS_CHANGED", MapPins, MapPins.refresh)
 ns.events.register("SKILL_LINES_CHANGED", MapPins.refresh)
+
+ns.UI.PinFrame.onShiftClick = function(site)
+  local destination = site.name:match("^(.-) %- ") or site.name
+  if not ns.AzNavAdapter.routeTo(destination) then ns.print(ns.L.AZNAV_HINT, destination) end
+end

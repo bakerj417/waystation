@@ -33,8 +33,23 @@ function SlashCommands.dispatch(input)
   end
 end
 
+---Pretends the player's continent has nothing, to exercise the hub/AzNav path anywhere.
+---@param alias string
+local function debugCrossInstance(alias)
+  local need, ctx = ns.Kinds.matchAlias(alias), ns.Finder.context()
+  if not need or not ctx then return end
+  ns.print(ns.L.DEBUG_CROSS_INSTANCE)
+  local elsewhere = {}
+  for k, v in pairs(ctx) do elsewhere[k] = v end
+  elsewhere.instanceId = -1
+  local result = ns.Finder.nearest(need, elsewhere)
+  if result.site then ns.UI.Navigate.go(result.site, need, nil, result.hubName) end
+end
+
 ---@param rest string
 local function debugCommand(rest)
+  local crossAlias = rest:match("^crossinstance%s+(.+)$")
+  if crossAlias then return debugCrossInstance(crossAlias) end
   local alias = rest:match("^nearest%s+(.+)$")
   if not alias then
     ns.debugEnabled = not ns.debugEnabled

@@ -21,6 +21,9 @@ end
 ---@param hubName string?
 function Navigate.go(site, need, distance, hubName)
   local L = ns.L
+  if hubName and ns.Handoff.start(site, need, hubName, function() if need then Navigate.nearest(need) end end) then
+    return
+  end
   local label = Navigate.label(need, site)
   local result = ns.WaypointService.goTo(site, label .. " — " .. site.name)
   if not result.ok then
@@ -30,7 +33,6 @@ function Navigate.go(site, need, distance, hubName)
   if result.strategy == "chat" then return end
   local where = distance and L.DISTANCE:format(distance) or L.OTHER_CONTINENT
   ns.print(L.WAYPOINT_SET, label, site.name, where, result.message)
-  if hubName then ns.print(L.TRAVEL_TO_HUB, hubName) end
   local ctx = ns.Finder.context()
   local warning = ctx and ns.FactionPolicy.warning(site, ctx.faction)
   if warning then ns.print(L["WARNING_" .. warning:upper()]) end

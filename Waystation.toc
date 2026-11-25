@@ -14,6 +14,7 @@
 embeds.xml
 Locale\enUS.lua
 Locale\enUS_Pins.lua
+Locale\enUS_Travel.lua
 src\Core\Namespace.lua
 src\Data\Kinds.generated.lua
 src\Data\Requirements.generated.lua
@@ -42,6 +43,8 @@ src\Navigation\WaypointService.lua
 src\Navigation\TomTomAdapter.lua
 src\Navigation\NativeWaypointAdapter.lua
 src\Navigation\ChatAdapter.lua
+src\Navigation\AzNavAdapter.lua
+src\Navigation\Handoff.lua
 src\UI\StatusLine.lua
 src\UI\Navigate.lua
 src\UI\QuickMenu.lua
