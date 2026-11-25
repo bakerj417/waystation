@@ -2,6 +2,7 @@ local _, ns = ...
 
 ---@class WSProfile
 ---@field minimap { hide: boolean, minimapPos: number }
+---@field panel { relativePoint: string, x: number, y: number }
 ---@field pins { byKind: table<string, boolean>, onlyRelevant: boolean }
 ---@field strip { enabled: boolean, host: string }
 ---@field waypoint { strategy: string }
@@ -29,6 +30,7 @@ function SavedVariables.defaults()
     schema = SavedVariables.SCHEMA,
     profile = {
       minimap = { hide = false, minimapPos = 220 },
+      panel = { relativePoint = "CENTER", x = -130, y = 150 },
       pins = { byKind = {}, onlyRelevant = true },
       strip = { enabled = true, host = "auto" },
       waypoint = { strategy = "auto" },

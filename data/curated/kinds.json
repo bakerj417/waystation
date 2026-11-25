@@ -1,5 +1,5 @@
 {
-  "_comment": "Station kinds. id is the focusId used everywhere; spellFocusObjectIds are SpellFocusObject.db2 IDs (wago, Forever build in sources.lock.json). Only kinds whose IDs appear in recipe requirements are emitted. routed=false kinds get no stations (Cooking Fire: a Basic Campfire hint only). Icons are game textures; nothing is shipped. Aliases must not equal a reserved subcommand (find, pins, mark, export, check, debug, report).",
+  "_comment": "Station kinds. id is the focusId used everywhere; spellFocusObjectIds are SpellFocusObject.db2 IDs (wago, Forever build in sources.lock.json). Only kinds whose IDs appear in recipe requirements are emitted. routed=false kinds get no stations (Cooking Fire: a Basic Campfire hint only). Icons are game textures; nothing is shipped. Aliases must not equal a reserved subcommand (find, pins, mark, export, check, debug, report, panel).",
   "kinds": [
     { "id": "anvil", "spellFocusObjectIds": [1], "label": "Anvil", "icon": "Interface\\Icons\\Trade_BlackSmithing", "aliases": ["anvil", "smith"], "routed": true },
     { "id": "forge", "spellFocusObjectIds": [3], "label": "Forge", "icon": "Interface\\Icons\\Trade_Mining", "aliases": ["forge", "smelt"], "routed": true },

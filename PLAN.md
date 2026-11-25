@@ -446,8 +446,9 @@ Faction is assigned per site through curated circles in `sites.json` (Booty Bay 
 /ws check           run self-check
 /ws debug           toggle debug log
 /ws report          prefilled regression issue URL
+/ws panel           toggle the search and quick-button panel
 ```
-`/waystation` is registered as an alias; `/ff` is dropped. Subcommand words are reserved (`find`, `pins`, `mark`, `export`, `check`, `debug`, `report`), so a kind alias may never equal one of them (the Kinds loader rejects it). Prompt 00 checks `/ws` and `/waystation` for collisions.
+`/waystation` is registered as an alias; `/ff` is dropped. Subcommand words are reserved (`find`, `pins`, `mark`, `export`, `check`, `debug`, `report`, `panel`), so a kind alias may never equal one of them (the Kinds loader rejects it). Prompt 00 checks `/ws` and `/waystation` for collisions.
 
 ---
 

@@ -49,6 +49,10 @@ src\UI\StatusLine.lua
 src\UI\Navigate.lua
 src\UI\QuickMenu.lua
 src\UI\FindBox.lua
+src\UI\PanelRow.lua
+src\UI\PanelSearch.lua
+src\UI\PanelQuickButtons.lua
+src\UI\Panel.lua
 src\UI\MinimapButton.lua
 src\UI\PinTooltip.lua
 src\UI\PinFrame.lua
