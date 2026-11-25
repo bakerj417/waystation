@@ -1,0 +1,141 @@
+-- A minimal stand-in for the WoW client: enough globals to load every TOC file, fire events and
+-- record what the addon prints, which menus it builds and which waypoints it sets.
+local FakeWow = {}
+
+---@param overrides table? fields: position {wx, wy, instance}, faction, professions {{index, name, skillLine}}
+function FakeWow.install(overrides)
+  overrides = overrides or {}
+  local state = { printed = {}, menus = {}, frames = {}, waypoint = nil, superTracked = false }
+  local position = overrides.position or { -8420, 620, 0 }
+  local professions = overrides.professions or {
+    { index = 7, name = "Mining", skillLine = 186 }, { index = 8, name = "Engineering", skillLine = 202 },
+  }
+
+  local function widget()
+    local object = { scripts = {}, events = {} }
+    return setmetatable(object, { __index = function(_, method)
+      if method == "SetScript" then return function(self, name, fn) self.scripts[name] = fn end end
+      if method == "RegisterEvent" then return function(self, event) self.events[event] = true end end
+      if method == "GetText" then return function(self) return self.text or "" end end
+      if method == "SetText" then return function(self, text) self.text = text end end
+      if method == "GetEffectiveScale" then return function() return 1 end end
+      if method == "CreateFontString" then return function() return widget() end end
+      return function(self) return self end
+    end })
+  end
+
+  local function menuNode()
+    local node = { children = {}, enabled = true }
+    function node:CreateTitle(text) local c = menuNode() c.kind, c.text = "title", text table.insert(self.children, c) return c end
+    function node:CreateDivider() table.insert(self.children, { kind = "divider", children = {} }) end
+    function node:CreateButton(text, callback)
+      local c = menuNode() c.kind, c.text, c.callback = "button", text, callback
+      table.insert(self.children, c)
+      return c
+    end
+    function node:CreateCheckbox(text, isSelected, setSelected)
+      local c = menuNode() c.kind, c.text, c.isSelected, c.callback = "checkbox", text, isSelected, setSelected
+      table.insert(self.children, c)
+      return c
+    end
+    function node:SetEnabled(enabled) self.enabled = enabled end
+    return node
+  end
+
+  _G.strmatch, _G.strfind, _G.strsub, _G.format = string.match, string.find, string.sub, string.format
+  _G.tinsert, _G.tremove = table.insert, table.remove
+  _G.wipe = function(t) for k in pairs(t) do t[k] = nil end return t end
+  _G.geterrorhandler = function() return error end
+  _G.securecallfunction = function(fn, ...) return fn(...) end
+  _G.print = function(...) local parts = {} for i = 1, select("#", ...) do parts[i] = tostring((select(i, ...))) end
+    table.insert(state.printed, table.concat(parts, " ")) end
+  _G.GetBuildInfo = function() return "1.60.1", "71139", "Nov 24 2026", 16001 end
+  _G.time, _G.GetTime = os.time, os.clock
+  _G.C_AddOns = {
+    IsAddOnLoaded = function(name) return name == "Waystation" or (overrides.loaded or {})[name] or false end,
+    GetAddOnMetadata = function() return "@project" .. "-version@" end,
+  }
+  _G.C_Timer = { After = function(_, fn) fn() end }
+  _G.CreateVector2D = function(x, y) return { GetXY = function() return x, y end } end
+  _G.C_Map = {
+    GetBestMapForUnit = function() return 1453 end,
+    GetPlayerMapPosition = function() return _G.CreateVector2D(0.5, 0.5) end,
+    GetWorldPosFromMapPos = function() return 0, _G.CreateVector2D(position[1], position[2]) end,
+    GetMapPosFromWorldPos = function(_, vector) local x, y = vector:GetXY() return 1453, _G.CreateVector2D(-x / 10000, y / 10000) end,
+    GetMapInfo = function(id) return { mapID = id, name = "Stormwind City" } end,
+    CanSetUserWaypointOnMap = function() return true end,
+    SetUserWaypoint = function(point) state.waypoint = point return true end,
+    HasUserWaypoint = function() return state.waypoint ~= nil end,
+    ClearUserWaypoint = function() state.waypoint = nil end,
+  }
+  _G.C_SuperTrack = { SetSuperTrackedUserWaypoint = function(on) state.superTracked = on end }
+  _G.UiMapPoint = { CreateFromCoordinates = function(m, x, y) return { uiMapID = m, x = x, y = y } end }
+  _G.UnitPosition = function() return position[1], position[2], 0, position[3] end
+  _G.UnitFactionGroup = function() return overrides.faction or "Alliance", overrides.faction or "Alliance" end
+  _G.GetProfessions = function()
+    local a, b = professions[1], professions[2]
+    return a and a.index, b and b.index, nil, nil, nil, nil, nil
+  end
+  _G.GetProfessionInfo = function(index)
+    for _, p in ipairs(professions) do
+      if p.index == index then return p.name, 0, 150, 300, 2, 0, p.skillLine end
+    end
+  end
+  _G.InCombatLockdown = function() return false end
+  _G.IsShiftKeyDown = function() return overrides.shift or false end
+  _G.GetCursorPosition = function() return 100, 100 end
+  _G.UIParent = widget()
+  _G.GameTooltip = widget()
+  _G.CreateFrame = function() local f = widget() table.insert(state.frames, f) return f end
+  _G.MenuUtil = { CreateContextMenu = function(owner, generator)
+    local root = menuNode()
+    generator(owner, root)
+    table.insert(state.menus, root)
+    return root
+  end }
+  _G.SlashCmdList = {}
+  _G.WaystationDB = overrides.savedVariables
+
+  _G.LibStub = nil
+  dofile("Libs/LibStub/LibStub.lua")
+  dofile("Libs/CallbackHandler-1.0/CallbackHandler-1.0.lua")
+  local hbd = _G.LibStub:NewLibrary("HereBeDragons-2.0", 999)
+  if hbd then hbd.GetPlayerWorldPosition = function() return position[2], position[1], position[3] end end
+  return state
+end
+
+---Loads every Lua file listed in the TOC in order (embeds.xml is replaced by the libraries above).
+---@return table ns
+function FakeWow.loadAddon()
+  local ns = {}
+  for line in io.lines("Waystation.toc") do
+    local path = line:match("^%s*([^#].-)%s*$")
+    if path and path:match("%.lua$") then
+      local chunk = assert(loadfile((path:gsub("\\", "/"))))
+      chunk("Waystation", ns)
+    end
+  end
+  return ns
+end
+
+---@param state table
+---@param event string
+function FakeWow.fire(state, event, ...)
+  for _, frame in ipairs(state.frames) do
+    if frame.events[event] and frame.scripts.OnEvent then frame.scripts.OnEvent(frame, event, ...) end
+  end
+end
+
+---@param node table
+---@param pattern string
+---@return table?
+function FakeWow.findMenuItem(node, pattern)
+  for _, child in ipairs(node.children or {}) do
+    if child.text and child.text:find(pattern) then return child end
+    local found = FakeWow.findMenuItem(child, pattern)
+    if found then return found end
+  end
+  return nil
+end
+
+return FakeWow

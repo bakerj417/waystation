@@ -9,6 +9,7 @@
     "SLASH_WAYSTATION1",
     "SLASH_WAYSTATION2",
     "SlashCmdList",
+    "UiMapPoint",
     "Waystation_OnCompartmentClick"
   ],
   "diagnostics.severity": {

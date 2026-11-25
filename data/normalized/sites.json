@@ -10,6 +10,7 @@
    "cm:go104555:1692"
   ],
   "name": "Durotar - near Tai'tasi",
+  "town": "Durotar",
   "wx": -812.9,
   "wy": -4941.0,
   "zone": "Durotar"
@@ -31,6 +32,7 @@
    "cm:npc4605:trainer164:1692:296"
   ],
   "name": "Undercity - Basil Frye",
+  "town": "Undercity",
   "wx": 1687.6,
   "wy": 286.4,
   "zone": "Undercity"
@@ -52,6 +54,7 @@
    "cm:go123213:3600019"
   ],
   "name": "Deadmines (dungeon entrance)",
+  "town": "Westfall",
   "wx": -11208.3,
   "wy": 1686.7,
   "zone": "Westfall"
@@ -72,7 +75,8 @@
    "cm:go4089:14443",
    "cm:go4090:14352"
   ],
-  "name": "Wetlands - near Samor Festivus",
+  "name": "Menethil Harbor - near Samor Festivus",
+  "town": "Menethil Harbor",
   "wx": -3793.2,
   "wy": -865.5,
   "zone": "Wetlands"
@@ -94,6 +98,7 @@
    "cm:go4090:18568"
   ],
   "name": "Hillsbrad Foothills - 32, 46",
+  "town": "Hillsbrad Foothills",
   "wx": -571.1,
   "wy": 41.5,
   "zone": "Hillsbrad Foothills"
@@ -114,6 +119,7 @@
    "cm:npc514:trainer164:-9457:88"
   ],
   "name": "Elwynn Forest - Smith Argus",
+  "town": "Elwynn Forest",
   "wx": -9458.5,
   "wy": 93.8,
   "zone": "Elwynn Forest"
@@ -132,7 +138,8 @@
    "cm:go4089:8805",
    "cm:go4090:8821"
   ],
-  "name": "Dustwallow Marsh - 65, 50",
+  "name": "Theramore - 65, 50",
+  "town": "Theramore",
   "wx": -3793.5,
   "wy": -4368.7,
   "zone": "Dustwallow Marsh"
@@ -148,6 +155,7 @@
    "cm:go130666:32297"
   ],
   "name": "Westfall - 46, 37",
+  "town": "Westfall",
   "wx": -10267.1,
   "wy": 1394.0,
   "zone": "Westfall"
@@ -163,7 +171,8 @@
    "cm:go130667:32336",
    "cm:go130668:32298"
   ],
-  "name": "Westfall - 55, 54",
+  "name": "Sentinel Hill - 55, 54",
+  "town": "Sentinel Hill",
   "wx": -10650.9,
   "wy": 1105.9,
   "zone": "Westfall"
@@ -179,7 +188,8 @@
    "cm:go138316:13301",
    "cm:go138317:13306"
   ],
-  "name": "Mulgore - 78, 59",
+  "name": "Camp Taurajo - 78, 59",
+  "town": "Camp Taurajo",
   "wx": -2287.4,
   "wy": -1939.3,
   "zone": "Mulgore"
@@ -196,7 +206,8 @@
    "cm:go141839:17243",
    "cm:npc5411:vendor164:-7200:-3770"
   ],
-  "name": "Tanaris - Krinkle Goodsteel",
+  "name": "Gadgetzan - Krinkle Goodsteel",
+  "town": "Gadgetzan",
   "wx": -7198.9,
   "wy": -3766.8,
   "zone": "Tanaris"
@@ -213,6 +224,7 @@
    "cm:go141841:17252"
   ],
   "name": "Tanaris - 65, 33",
+  "town": "Tanaris",
   "wx": -7388.8,
   "wy": -4725.8,
   "zone": "Tanaris"
@@ -229,6 +241,7 @@
    "cm:go142078:9937"
   ],
   "name": "Stranglethorn Vale - 51, 21",
+  "town": "Stranglethorn Vale",
   "wx": -12040.9,
   "wy": -1007.8,
   "zone": "Stranglethorn Vale"
@@ -244,7 +257,8 @@
    "cm:go144132:11773",
    "cm:go144133:11819"
   ],
-  "name": "Loch Modan - near Yanni Stoutheart",
+  "name": "Thelsamar - near Yanni Stoutheart",
+  "town": "Thelsamar",
   "wx": -5342.2,
   "wy": -2942.8,
   "zone": "Loch Modan"
@@ -264,6 +278,7 @@
    "cm:go147285:13360"
   ],
   "name": "The Barrens - 62, 53",
+  "town": "The Barrens",
   "wx": -1995.3,
   "wy": -3609.2,
   "zone": "The Barrens"
@@ -282,7 +297,8 @@
    "cm:go147284:12827",
    "cm:go147285:12799"
   ],
-  "name": "Swamp of Sorrows - near Nina Lightbrew",
+  "name": "Nethergarde Keep - near Nina Lightbrew",
+  "town": "Nethergarde Keep",
   "wx": -10950.9,
   "wy": -3458.2,
   "zone": "Swamp of Sorrows"
@@ -302,6 +318,7 @@
    "cm:go147041:11842"
   ],
   "name": "Loch Modan - 25, 17",
+  "town": "Loch Modan",
   "wx": -4807.8,
   "wy": -2680.1,
   "zone": "Loch Modan"
@@ -320,7 +337,8 @@
    "cm:go147040:46191",
    "cm:go147041:46185"
   ],
-  "name": "The Hinterlands - 17, 47",
+  "name": "Aerie Peak - 17, 47",
+  "town": "Aerie Peak",
   "wx": 267.9,
   "wy": -2214.8,
   "zone": "The Hinterlands"
@@ -341,6 +359,7 @@
    "cm:go34037:10895"
   ],
   "name": "Loch Modan - 16, 55",
+  "town": "Loch Modan",
   "wx": -5491.5,
   "wy": -2425.5,
   "zone": "Loch Modan"
@@ -362,6 +381,7 @@
    "cm:go34036:10938"
   ],
   "name": "Loch Modan - 13, 39",
+  "town": "Loch Modan",
   "wx": -5209.0,
   "wy": -2353.3,
   "zone": "Loch Modan"
@@ -376,7 +396,8 @@
   "members": [
    "cm:go147279:12031"
   ],
-  "name": "Loch Modan - near Yanni Stoutheart",
+  "name": "Thelsamar - near Yanni Stoutheart",
+  "town": "Thelsamar",
   "wx": -5398.9,
   "wy": -2956.5,
   "zone": "Loch Modan"
@@ -393,6 +414,7 @@
    "cm:npc1699:trainer185:-5594:-546"
   ],
   "name": "Dun Morogh - Gremlock Pilsnor",
+  "town": "Dun Morogh",
   "wx": -5601.4,
   "wy": -547.8,
   "zone": "Dun Morogh"
@@ -410,6 +432,7 @@
    "cm:npc2326:trainer129:-5604:-521"
   ],
   "name": "Dun Morogh - Thamner Pol",
+  "town": "Dun Morogh",
   "wx": -5604.7,
   "wy": -527.2,
   "zone": "Dun Morogh"
@@ -432,7 +455,8 @@
    "cm:npc1682:vendor185:-5382:-2952",
    "cm:npc6734:vendor185:-5378:-2974"
   ],
-  "name": "Loch Modan - Drac Roughcut",
+  "name": "Thelsamar - Drac Roughcut",
+  "town": "Thelsamar",
   "wx": -5385.5,
   "wy": -2967.8,
   "zone": "Loch Modan"
@@ -452,6 +476,7 @@
    "cm:go148960:45334"
   ],
   "name": "Western Plaguelands - 44, 13",
+  "town": "Western Plaguelands",
   "wx": 2980.2,
   "wy": -1490.5,
   "zone": "Western Plaguelands"
@@ -471,6 +496,7 @@
    "cm:go148960:45689"
   ],
   "name": "Eastern Plaguelands - 83, 87",
+  "town": "Eastern Plaguelands",
   "wx": 1548.9,
   "wy": -5385.7,
   "zone": "Eastern Plaguelands"
@@ -487,7 +513,8 @@
    "cm:go152033:6940",
    "cm:go152034:6881"
   ],
-  "name": "Searing Gorge - 40, 49",
+  "name": "Thorium Point - 40, 49",
+  "town": "Thorium Point",
   "wx": -6830.5,
   "wy": -1223.0,
   "zone": "Searing Gorge"
@@ -503,7 +530,8 @@
    "cm:go152041:6941",
    "cm:go152042:6927"
   ],
-  "name": "Searing Gorge - 41, 43",
+  "name": "Thorium Point - 41, 43",
+  "town": "Thorium Point",
   "wx": -6744.9,
   "wy": -1247.5,
   "zone": "Searing Gorge"
@@ -519,7 +547,8 @@
    "cm:go152045:6935",
    "cm:go152046:6890"
   ],
-  "name": "Searing Gorge - 50, 40",
+  "name": "Thorium Point - 50, 40",
+  "town": "Thorium Point",
   "wx": -6688.2,
   "wy": -1427.5,
   "zone": "Searing Gorge"
@@ -534,7 +563,8 @@
   "members": [
    "cm:go153240:6932"
   ],
-  "name": "Searing Gorge - 25, 25",
+  "name": "Thorium Point - 25, 25",
+  "town": "Thorium Point",
   "wx": -6471.1,
   "wy": -884.1,
   "zone": "Searing Gorge"
@@ -551,6 +581,7 @@
    "cm:go153460:12641"
   ],
   "name": "Swamp of Sorrows - 42, 83",
+  "town": "Swamp of Sorrows",
   "wx": -10895.5,
   "wy": -3186.4,
   "zone": "Swamp of Sorrows"
@@ -566,6 +597,7 @@
    "cm:go1685:49803"
   ],
   "name": "Darnassus - 60, 46",
+  "town": "Darnassus",
   "wx": 9916.1,
   "wy": 2308.0,
   "zone": "Darnassus"
@@ -585,6 +617,7 @@
    "cm:npc5175:vendor202:-4794:-1250"
   ],
   "name": "Ironforge - Jemma Quikswitch",
+  "town": "Ironforge",
   "wx": -4801.4,
   "wy": -1250.1,
   "zone": "Ironforge"
@@ -604,7 +637,8 @@
    "cm:npc2836:trainer164:-14383:371",
    "cm:npc2847:vendor164:-14380:366"
   ],
-  "name": "Stranglethorn Vale - Brikk Keencraft",
+  "name": "Booty Bay - Brikk Keencraft",
+  "town": "Booty Bay",
   "wx": -14380.4,
   "wy": 371.0,
   "zone": "Stranglethorn Vale"
@@ -620,7 +654,8 @@
    "cm:go169968:15732",
    "cm:go169969:15733"
   ],
-  "name": "Durotar - 33, 78",
+  "name": "Ratchet - 33, 78",
+  "town": "Ratchet",
   "wx": -924.3,
   "wy": -3688.9,
   "zone": "Durotar"
@@ -645,6 +680,7 @@
    "cm:npc5164:trainer164:-4795:-1109"
   ],
   "name": "Ironforge - Bengus Deepforge",
+  "town": "Ironforge",
   "wx": -4795.1,
   "wy": -1122.0,
   "zone": "Ironforge"
@@ -660,6 +696,7 @@
    "cm:go171716:5258"
   ],
   "name": "Ironforge - near Bengus Deepforge",
+  "town": "Ironforge",
   "wx": -4763.0,
   "wy": -1117.1,
   "zone": "Ironforge"
@@ -676,6 +713,7 @@
    "cm:go17191:30168"
   ],
   "name": "Desolace - 84, 81",
+  "town": "Desolace",
   "wx": -1979.9,
   "wy": 442.8,
   "zone": "Desolace"
@@ -692,6 +730,7 @@
    "cm:go174045:2300287"
   ],
   "name": "Blackrock Depths (dungeon entrance)",
+  "town": "Searing Gorge",
   "wx": -7176.9,
   "wy": -938.7,
   "zone": "Searing Gorge"
@@ -707,6 +746,7 @@
    "cm:go173063:10054"
   ],
   "name": "Orgrimmar - near Makaru",
+  "town": "Orgrimmar",
   "wx": 2021.6,
   "wy": -4688.1,
   "zone": "Orgrimmar"
@@ -729,6 +769,7 @@
    "cm:npc7230:trainer164:2055:-4806"
   ],
   "name": "Orgrimmar - Borgosh Corebender",
+  "town": "Orgrimmar",
   "wx": 2052.8,
   "wy": -4803.5,
   "zone": "Orgrimmar"
@@ -747,6 +788,7 @@
    "cm:npc3356:vendor164:2050:-4839"
   ],
   "name": "Orgrimmar - Saru Steelfury",
+  "town": "Orgrimmar",
   "wx": 2054.3,
   "wy": -4837.5,
   "zone": "Orgrimmar"
@@ -763,6 +805,7 @@
    "cm:go1744:44763"
   ],
   "name": "Western Plaguelands - 6, 46",
+  "town": "Western Plaguelands",
   "wx": 2038.8,
   "wy": 148.8,
   "zone": "Western Plaguelands"
@@ -778,6 +821,7 @@
    "cm:go1745:31085"
   ],
   "name": "Westfall - 45, 70",
+  "town": "Westfall",
   "wx": -11042.4,
   "wy": 1452.1,
   "zone": "Westfall"
@@ -805,6 +849,7 @@
    "cm:npc1690:vendor164:-5569:-429"
   ],
   "name": "Dun Morogh - Tognus Flintfire",
+  "town": "Dun Morogh",
   "wx": -5578.6,
   "wy": -428.6,
   "zone": "Dun Morogh"
@@ -820,6 +865,7 @@
    "cm:go175078:14554"
   ],
   "name": "Wetlands - 48, 75",
+  "town": "Wetlands",
   "wx": -4202.6,
   "wy": -2367.6,
   "zone": "Wetlands"
@@ -835,7 +881,8 @@
    "cm:go175144:30172",
    "cm:go175145:30177"
   ],
-  "name": "Desolace - 68, 8",
+  "name": "Nijel's Point - 68, 8",
+  "town": "Nijel's Point",
   "wx": 198.8,
   "wy": 1174.4,
   "zone": "Desolace"
@@ -850,7 +897,8 @@
   "members": [
    "cm:go175383:14264"
   ],
-  "name": "Arathi Highlands - 46, 93",
+  "name": "Arathi Highlands",
+  "town": "Arathi Highlands",
   "wx": -2369.4,
   "wy": -2512.0,
   "zone": "Arathi Highlands"
@@ -868,6 +916,7 @@
    "cm:npc7231:trainer164:2105:-4830"
   ],
   "name": "Orgrimmar - Kelgruk Bloodaxe",
+  "town": "Orgrimmar",
   "wx": 2103.3,
   "wy": -4832.3,
   "zone": "Orgrimmar"
@@ -883,7 +932,8 @@
    "cm:go175851:32655",
    "cm:go175852:32658"
   ],
-  "name": "Desolace - near Tukk",
+  "name": "Shadowprey Village - near Tukk",
+  "town": "Shadowprey Village",
   "wx": -1694.2,
   "wy": 3083.1,
   "zone": "Desolace"
@@ -899,7 +949,8 @@
    "cm:go176508:47584",
    "cm:go176509:47586"
   ],
-  "name": "Stonetalon Mountains - near Grawnal",
+  "name": "Sun Rock Retreat - near Grawnal",
+  "town": "Sun Rock Retreat",
   "wx": 989.2,
   "wy": 1005.6,
   "zone": "Stonetalon Mountains"
@@ -916,6 +967,7 @@
    "cm:go176895:82"
   ],
   "name": "Burning Steppes - 42, 55",
+  "town": "Burning Steppes",
   "wx": -8098.7,
   "wy": -1508.1,
   "zone": "Burning Steppes"
@@ -934,6 +986,7 @@
    "cm:go177272:42910"
   ],
   "name": "Stormwind City - 20, 53",
+  "town": "Stormwind City",
   "wx": -8757.0,
   "wy": 1106.8,
   "zone": "Stormwind City"
@@ -950,6 +1003,7 @@
    "cm:go177278:49722"
   ],
   "name": "Teldrassil - 56, 62",
+  "town": "Teldrassil",
   "wx": 9728.2,
   "wy": 962.0,
   "zone": "Teldrassil"
@@ -966,6 +1020,7 @@
    "cm:go177272:66338"
   ],
   "name": "Feralas - 58, 45",
+  "town": "Feralas",
   "wx": -4447.4,
   "wy": 1416.0,
   "zone": "Feralas"
@@ -984,6 +1039,7 @@
    "cm:go177272:66344"
   ],
   "name": "Feralas - 58, 44",
+  "town": "Feralas",
   "wx": -4418.1,
   "wy": 1422.8,
   "zone": "Feralas"
@@ -1000,6 +1056,7 @@
    "cm:go177272:66341"
   ],
   "name": "Feralas - 58, 44",
+  "town": "Feralas",
   "wx": -4426.8,
   "wy": 1394.0,
   "zone": "Feralas"
@@ -1018,7 +1075,8 @@
    "cm:npc8157:vendor171:-4407:3171",
    "cm:npc8157:vendor333:-4407:3171"
   ],
-  "name": "Feralas - Kylanna Windwhisper",
+  "name": "Feathermoon - Kylanna Windwhisper",
+  "town": "Feathermoon",
   "wx": -4403.3,
   "wy": 3173.2,
   "zone": "Feralas"
@@ -1034,6 +1092,7 @@
    "cm:go177272:66348"
   ],
   "name": "Ashenvale - 62, 51",
+  "town": "Ashenvale",
   "wx": 2711.1,
   "wy": -1879.4,
   "zone": "Ashenvale"
@@ -1049,7 +1108,8 @@
    "cm:go177273:49196",
    "cm:go177280:49207"
   ],
-  "name": "Moonglade - near Malvor",
+  "name": "Nighthaven - near Malvor",
+  "town": "Nighthaven",
   "wx": 7792.1,
   "wy": -2446.8,
   "zone": "Moonglade"
@@ -1065,7 +1125,8 @@
    "cm:go177274:48628",
    "cm:go177280:48630"
   ],
-  "name": "Felwood - near Allyndia",
+  "name": "Auberdine - near Allyndia",
+  "town": "Auberdine",
   "wx": 6409.9,
   "wy": 466.8,
   "zone": "Felwood"
@@ -1080,7 +1141,8 @@
   "members": [
    "cm:go177275:48818"
   ],
-  "name": "Felwood - 35, 60",
+  "name": "Bloodvenom Post - 35, 60",
+  "town": "Bloodvenom Post",
   "wx": 4841.2,
   "wy": -379.2,
   "zone": "Felwood"
@@ -1096,6 +1158,7 @@
    "cm:go177276:48817"
   ],
   "name": "Felwood - 32, 67",
+  "town": "Felwood",
   "wx": 4582.8,
   "wy": -218.4,
   "zone": "Felwood"
@@ -1112,6 +1175,7 @@
    "cm:go177278:47990"
   ],
   "name": "Stonetalon Mountains - 95, 0",
+  "town": "Stonetalon Mountains",
   "wx": 2904.2,
   "wy": -1399.6,
   "zone": "Stonetalon Mountains"
@@ -1126,7 +1190,8 @@
   "members": [
    "cm:go177278:32012"
   ],
-  "name": "Desolace - 68, 10",
+  "name": "Nijel's Point - 68, 10",
+  "town": "Nijel's Point",
   "wx": 157.0,
   "wy": 1190.9,
   "zone": "Desolace"
@@ -1142,6 +1207,7 @@
    "cm:go177278:47985"
   ],
   "name": "Teldrassil - 42, 67",
+  "town": "Teldrassil",
   "wx": 9554.6,
   "wy": 1655.2,
   "zone": "Teldrassil"
@@ -1157,6 +1223,7 @@
    "cm:go177278:47991"
   ],
   "name": "Ashenvale - 59, 60",
+  "town": "Ashenvale",
   "wx": 2368.1,
   "wy": -1720.3,
   "zone": "Ashenvale"
@@ -1172,6 +1239,7 @@
    "cm:go177278:47992"
   ],
   "name": "Ashenvale - 60, 73",
+  "town": "Ashenvale",
   "wx": 1870.7,
   "wy": -1771.1,
   "zone": "Ashenvale"
@@ -1186,7 +1254,8 @@
   "members": [
    "cm:go177278:49205"
   ],
-  "name": "Moonglade - 49, 33",
+  "name": "Nighthaven - 49, 33",
+  "town": "Nighthaven",
   "wx": 7984.1,
   "wy": -2504.0,
   "zone": "Moonglade"
@@ -1202,6 +1271,7 @@
    "cm:go177278:49718"
   ],
   "name": "Teldrassil - 38, 34",
+  "town": "Teldrassil",
   "wx": 10675.4,
   "wy": 1857.6,
   "zone": "Teldrassil"
@@ -1217,6 +1287,7 @@
    "cm:go177278:49719"
   ],
   "name": "Teldrassil - 60, 33",
+  "town": "Teldrassil",
   "wx": 10709.1,
   "wy": 762.6,
   "zone": "Teldrassil"
@@ -1232,6 +1303,7 @@
    "cm:go177278:49721"
   ],
   "name": "Teldrassil - 63, 58",
+  "town": "Teldrassil",
   "wx": 9859.6,
   "wy": 588.5,
   "zone": "Teldrassil"
@@ -1247,7 +1319,8 @@
    "cm:go177279:50053",
    "cm:npc7870:trainer165:-4524:-773"
   ],
-  "name": "Thousand Needles - Caryssia Moonhunter",
+  "name": "Thalanaar - Caryssia Moonhunter",
+  "town": "Thalanaar",
   "wx": -4518.1,
   "wy": -777.3,
   "zone": "Thousand Needles"
@@ -1263,6 +1336,7 @@
    "cm:go177280:14536"
   ],
   "name": "Duskwood - 49, 33",
+  "town": "Duskwood",
   "wx": -10315.8,
   "wy": -495.0,
   "zone": "Duskwood"
@@ -1277,7 +1351,8 @@
   "members": [
    "cm:go177280:47588"
   ],
-  "name": "Stonetalon Mountains - 37, 8",
+  "name": "Stonetalon Peak - 37, 8",
+  "town": "Stonetalon Peak",
   "wx": 2659.5,
   "wy": 1447.6,
   "zone": "Stonetalon Mountains"
@@ -1292,7 +1367,8 @@
   "members": [
    "cm:go177280:49206"
   ],
-  "name": "Moonglade - 52, 41",
+  "name": "Nighthaven - 52, 41",
+  "town": "Nighthaven",
   "wx": 7853.3,
   "wy": -2593.1,
   "zone": "Moonglade"
@@ -1308,6 +1384,7 @@
    "cm:go177280:49725"
   ],
   "name": "Teldrassil - 47, 63",
+  "town": "Teldrassil",
   "wx": 9676.5,
   "wy": 1409.5,
   "zone": "Teldrassil"
@@ -1322,7 +1399,8 @@
   "members": [
    "cm:go177281:49378"
   ],
-  "name": "Silithus - near Khur Hornstriker",
+  "name": "Cenarion Hold - near Khur Hornstriker",
+  "town": "Cenarion Hold",
   "wx": -6833.0,
   "wy": 832.1,
   "zone": "Silithus"
@@ -1338,6 +1416,7 @@
    "cm:go177281:50054"
   ],
   "name": "Feralas - 60, 46",
+  "town": "Feralas",
   "wx": -4509.6,
   "wy": 1257.6,
   "zone": "Feralas"
@@ -1353,6 +1432,7 @@
    "cm:go177387:2890065"
   ],
   "name": "Scholomance (dungeon entrance)",
+  "town": "The Hinterlands",
   "wx": 1282.6,
   "wy": -2550.3,
   "zone": "The Hinterlands"
@@ -1370,6 +1450,7 @@
    "cm:go180632:4690102"
   ],
   "name": "Blackwing Lair (dungeon entrance)",
+  "town": "Searing Gorge",
   "wx": -7517.3,
   "wy": -1239.1,
   "zone": "Searing Gorge"
@@ -1386,6 +1467,7 @@
    "cm:go1797:17014"
   ],
   "name": "Hillsbrad Foothills - 78, 45",
+  "town": "Hillsbrad Foothills",
   "wx": -551.0,
   "wy": -1435.8,
   "zone": "Hillsbrad Foothills"
@@ -1404,7 +1486,8 @@
    "cm:npc14624:vendor185:-6524:-1189",
    "cm:npc14624:vendor202:-6524:-1189"
   ],
-  "name": "Searing Gorge - Master Smith Burninate",
+  "name": "Thorium Point - Master Smith Burninate",
+  "town": "Thorium Point",
   "wx": -6524.5,
   "wy": -1188.1,
   "zone": "Searing Gorge"
@@ -1421,7 +1504,8 @@
    "cm:go179864:49093",
    "cm:npc11185:vendor202:6706:-4634"
   ],
-  "name": "Winterspring - Xizzer Fizzbolt",
+  "name": "Everlook - Xizzer Fizzbolt",
+  "town": "Everlook",
   "wx": 6700.2,
   "wy": -4640.5,
   "zone": "Winterspring"
@@ -1438,7 +1522,8 @@
    "cm:go179887:46052",
    "cm:npc14737:vendor164:-590:-4548"
   ],
-  "name": "The Hinterlands - Smith Slagtree",
+  "name": "Revantusk Village - Smith Slagtree",
+  "town": "Revantusk Village",
   "wx": -590.5,
   "wy": -4547.5,
   "zone": "The Hinterlands"
@@ -1454,7 +1539,8 @@
    "cm:go179924:10828",
    "cm:go181596:10829"
   ],
-  "name": "Searing Gorge - near Grawl",
+  "name": "Kargath - near Grawl",
+  "town": "Kargath",
   "wx": -6670.6,
   "wy": -2154.1,
   "zone": "Searing Gorge"
@@ -1471,7 +1557,8 @@
    "cm:go180914:49394",
    "cm:npc15176:vendor164:-6861:753"
   ],
-  "name": "Silithus - Vargus",
+  "name": "Cenarion Hold - Vargus",
+  "town": "Cenarion Hold",
   "wx": -6862.0,
   "wy": 752.0,
   "zone": "Silithus"
@@ -1488,7 +1575,8 @@
    "cm:go181131:45607",
    "cm:npc16376:vendor164:2261:-5321"
   ],
-  "name": "Eastern Plaguelands - Craftsman Wilhelm",
+  "name": "Light's Hope Chapel - Craftsman Wilhelm",
+  "town": "Light's Hope Chapel",
   "wx": 2262.2,
   "wy": -5320.1,
   "zone": "Eastern Plaguelands"
@@ -1505,6 +1593,7 @@
    "cm:go181234:5330034"
   ],
   "name": "Naxxramas (dungeon entrance)",
+  "town": "Eastern Plaguelands",
   "wx": 3133.1,
   "wy": -3730.3,
   "zone": "Eastern Plaguelands"
@@ -1520,7 +1609,8 @@
    "cm:go184616:17761",
    "cm:go184617:17426"
   ],
-  "name": "Alterac Mountains - 59, 89",
+  "name": "Tarren Mill - 59, 89",
+  "town": "Tarren Mill",
   "wx": -159.4,
   "wy": -865.1,
   "zone": "Alterac Mountains"
@@ -1536,6 +1626,7 @@
    "cm:go186218:17328"
   ],
   "name": "Tanaris - 59, 51",
+  "town": "Tanaris",
   "wx": -8236.7,
   "wy": -4312.3,
   "zone": "Tanaris"
@@ -1551,7 +1642,8 @@
    "cm:go186630:7591",
    "cm:go186631:7032"
   ],
-  "name": "Mulgore - near Ghok'kah",
+  "name": "Brackenwall Village - near Ghok'kah",
+  "town": "Brackenwall Village",
   "wx": -3149.3,
   "wy": -2856.6,
   "zone": "Mulgore"
@@ -1570,7 +1662,8 @@
    "cm:npc2380:vendor171:-818:-563",
    "cm:npc2380:vendor333:-818:-563"
   ],
-  "name": "Hillsbrad Foothills - Nandar Branson",
+  "name": "Southshore - Nandar Branson",
+  "town": "Southshore",
   "wx": -819.2,
   "wy": -566.7,
   "zone": "Hillsbrad Foothills"
@@ -1587,6 +1680,7 @@
    "cm:npc9179:vendor164:-6760:-3136"
   ],
   "name": "Badlands - Jazzrik",
+  "town": "Badlands",
   "wx": -6761.9,
   "wy": -3130.6,
   "zone": "Badlands"
@@ -1603,7 +1697,8 @@
    "cm:go2015:42510",
    "cm:npc790:vendor164:-9261:-2220"
   ],
-  "name": "Redridge Mountains - Karen Taylor",
+  "name": "Lakeshire - Karen Taylor",
+  "town": "Lakeshire",
   "wx": -9259.7,
   "wy": -2226.8,
   "zone": "Redridge Mountains"
@@ -1618,7 +1713,8 @@
   "members": [
    "cm:go20689:14076"
   ],
-  "name": "Deadwind Pass - 17, 29",
+  "name": "Darkshire - 17, 29",
+  "town": "Darkshire",
   "wx": -10357.0,
   "wy": -1251.1,
   "zone": "Deadwind Pass"
@@ -1635,6 +1731,7 @@
    "cm:go20739:12689"
   ],
   "name": "The Barrens - 44, 12",
+  "town": "The Barrens",
   "wx": 786.6,
   "wy": -1821.3,
   "zone": "The Barrens"
@@ -1650,7 +1747,8 @@
    "cm:go21678:14774",
    "cm:go56897:13261"
   ],
-  "name": "Durotar - 30, 82",
+  "name": "Ratchet - 30, 82",
+  "town": "Ratchet",
   "wx": -1067.5,
   "wy": -3532.7,
   "zone": "Durotar"
@@ -1666,6 +1764,7 @@
    "cm:go21701:31954"
   ],
   "name": "Elwynn Forest - 14, 94",
+  "town": "Elwynn Forest",
   "wx": -10123.2,
   "wy": 1058.3,
   "zone": "Elwynn Forest"
@@ -1689,6 +1788,7 @@
    "cm:npc957:trainer164:-8425:609"
   ],
   "name": "Stormwind City - Dane Lindgren",
+  "town": "Stormwind City",
   "wx": -8424.6,
   "wy": 619.6,
   "zone": "Stormwind City"
@@ -1704,7 +1804,8 @@
    "cm:go2726:16559",
    "cm:go2727:15396"
   ],
-  "name": "Arathi Highlands - near Innkeeper Adegwa",
+  "name": "Hammerfall - near Innkeeper Adegwa",
+  "town": "Hammerfall",
   "wx": -935.2,
   "wy": -3481.4,
   "zone": "Arathi Highlands"
@@ -1720,7 +1821,8 @@
    "cm:go2728:15217",
    "cm:go2729:16566"
   ],
-  "name": "Arathi Highlands - near Drovnar Strongbrew",
+  "name": "Refuge Pointe - near Drovnar Strongbrew",
+  "town": "Refuge Pointe",
   "wx": -1254.3,
   "wy": -2549.1,
   "zone": "Arathi Highlands"
@@ -1735,7 +1837,8 @@
   "members": [
    "cm:go3187:14068"
   ],
-  "name": "Deadwind Pass - near Matt Johnson",
+  "name": "Darkshire - near Matt Johnson",
+  "town": "Darkshire",
   "wx": -10618.6,
   "wy": -1153.7,
   "zone": "Deadwind Pass"
@@ -1752,6 +1855,7 @@
    "cm:go3223:20562"
   ],
   "name": "Mulgore - 61, 47",
+  "town": "Mulgore",
   "wx": -1888.8,
   "wy": -1093.1,
   "zone": "Mulgore"
@@ -1771,6 +1875,7 @@
    "cm:go34572:14273"
   ],
   "name": "Wetlands - 46, 17",
+  "town": "Wetlands",
   "wx": -2603.4,
   "wy": -2280.9,
   "zone": "Wetlands"
@@ -1794,7 +1899,8 @@
    "cm:go32594:46170",
    "cm:go34572:46161"
   ],
-  "name": "Alterac Mountains - 98, 69",
+  "name": "Aerie Peak - 98, 69",
+  "town": "Aerie Peak",
   "wx": 214.0,
   "wy": -1959.6,
   "zone": "Alterac Mountains"
@@ -1810,6 +1916,7 @@
    "cm:go32595:10733"
   ],
   "name": "Dun Morogh - 63, 50",
+  "town": "Dun Morogh",
   "wx": -5509.4,
   "wy": -1282.6,
   "zone": "Dun Morogh"
@@ -1824,7 +1931,8 @@
   "members": [
    "cm:go32596:11856"
   ],
-  "name": "Loch Modan - near Rann Flamespinner",
+  "name": "Thelsamar - near Rann Flamespinner",
+  "town": "Thelsamar",
   "wx": -5281.1,
   "wy": -2967.8,
   "zone": "Loch Modan"
@@ -1842,7 +1950,8 @@
    "cm:npc1474:vendor165:-5331:-2985",
    "cm:npc1474:vendor197:-5331:-2985"
   ],
-  "name": "Loch Modan - Rann Flamespinner",
+  "name": "Thelsamar - Rann Flamespinner",
+  "town": "Thelsamar",
   "wx": -5327.7,
   "wy": -2984.8,
   "zone": "Loch Modan"
@@ -1863,6 +1972,7 @@
    "cm:go32852:1236"
   ],
   "name": "Dun Morogh - 29, 68",
+  "town": "Dun Morogh",
   "wx": -6101.3,
   "wy": 384.0,
   "zone": "Dun Morogh"
@@ -1883,6 +1993,7 @@
    "cm:go34031:12010"
   ],
   "name": "Loch Modan - 24, 74",
+  "town": "Loch Modan",
   "wx": -5854.2,
   "wy": -2644.6,
   "zone": "Loch Modan"
@@ -1903,7 +2014,8 @@
    "cm:npc3136:trainer164:-10590:-1165",
    "cm:npc3137:trainer186:-10610:-1166"
   ],
-  "name": "Deadwind Pass - Clarise Gnarltree",
+  "name": "Darkshire - Clarise Gnarltree",
+  "town": "Darkshire",
   "wx": -10596.0,
   "wy": -1160.0,
   "zone": "Deadwind Pass"
@@ -1923,6 +2035,7 @@
    "cm:go38495:34303"
   ],
   "name": "Silverpine Forest - near Pyrewood Tailor",
+  "town": "Silverpine Forest",
   "wx": -343.6,
   "wy": 1501.2,
   "zone": "Silverpine Forest"
@@ -1942,6 +2055,7 @@
    "cm:go38495:44874"
   ],
   "name": "Western Plaguelands - near Faruza",
+  "town": "Western Plaguelands",
   "wx": 2230.9,
   "wy": 315.1,
   "zone": "Western Plaguelands"
@@ -1961,6 +2075,7 @@
    "cm:npc4587:vendor202:1402:149"
   ],
   "name": "Undercity - Franklin Lloyd",
+  "town": "Undercity",
   "wx": 1400.8,
   "wy": 146.1,
   "zone": "Undercity"
@@ -1980,6 +2095,7 @@
    "cm:npc2999:vendor164:-1237:101"
   ],
   "name": "Thunder Bluff - Karn Stonehoof",
+  "town": "Thunder Bluff",
   "wx": -1239.1,
   "wy": 105.8,
   "zone": "Thunder Bluff"
@@ -1996,6 +2112,7 @@
    "cm:go50831:47603"
   ],
   "name": "Stonetalon Mountains - 79, 86",
+  "town": "Stonetalon Mountains",
   "wx": 110.7,
   "wy": -591.8,
   "zone": "Stonetalon Mountains"
@@ -2013,7 +2130,8 @@
    "cm:go51703:10721",
    "cm:npc2856:trainer182:-12336:163"
   ],
-  "name": "Stranglethorn Vale - Angrun",
+  "name": "Grom'gol - Angrun",
+  "town": "Grom'gol",
   "wx": -12346.8,
   "wy": 152.2,
   "zone": "Stranglethorn Vale"
@@ -2034,6 +2152,7 @@
    "cm:npc3175:trainer186:367:-4702"
   ],
   "name": "Durotar - Dwukk",
+  "town": "Durotar",
   "wx": 372.3,
   "wy": -4709.8,
   "zone": "Durotar"
@@ -2052,7 +2171,8 @@
    "cm:npc3477:vendor164:-344:-2558",
    "cm:npc3478:trainer164:-341:-2575"
   ],
-  "name": "Mulgore - Traugh",
+  "name": "Crossroads - Traugh",
+  "town": "Crossroads",
   "wx": -341.0,
   "wy": -2567.0,
   "zone": "Mulgore"
@@ -2070,6 +2190,7 @@
    "cm:go51703:436"
   ],
   "name": "Burning Steppes - 43, 55",
+  "town": "Burning Steppes",
   "wx": -8099.7,
   "wy": -1525.7,
   "zone": "Burning Steppes"
@@ -2087,6 +2208,7 @@
    "cm:go51703:48178"
   ],
   "name": "Azshara - 2, 83",
+  "town": "Azshara",
   "wx": 2542.5,
   "wy": -3388.3,
   "zone": "Azshara"
@@ -2104,6 +2226,7 @@
    "cm:go51705:32669"
   ],
   "name": "Desolace - 80, 78",
+  "town": "Desolace",
   "wx": -1891.9,
   "wy": 619.9,
   "zone": "Desolace"
@@ -2121,7 +2244,8 @@
    "cm:go51707:29669",
    "cm:npc8176:vendor164:-10407:-3266"
   ],
-  "name": "Swamp of Sorrows - Gharash",
+  "name": "Stonard - Gharash",
+  "town": "Stonard",
   "wx": -10401.0,
   "wy": -3262.8,
   "zone": "Swamp of Sorrows"
@@ -2138,6 +2262,7 @@
    "cm:go51949:15728"
   ],
   "name": "Durotar - 23, 63",
+  "town": "Durotar",
   "wx": -426.1,
   "wy": -3162.9,
   "zone": "Durotar"
@@ -2154,6 +2279,7 @@
    "cm:go61036:11354"
   ],
   "name": "Badlands - 42, 29",
+  "town": "Badlands",
   "wx": -6371.2,
   "wy": -3129.8,
   "zone": "Badlands"
@@ -2170,6 +2296,7 @@
    "cm:go61036:13444"
   ],
   "name": "Thousand Needles - near Malgin Barleybrew",
+  "town": "Thousand Needles",
   "wx": -4080.2,
   "wy": -2354.6,
   "zone": "Thousand Needles"
@@ -2186,6 +2313,7 @@
    "cm:go61036:20469"
   ],
   "name": "Hillsbrad Foothills - 71, 79",
+  "town": "Hillsbrad Foothills",
   "wx": -1295.8,
   "wy": -1221.3,
   "zone": "Hillsbrad Foothills"
@@ -2201,7 +2329,8 @@
    "cm:go61035:46109",
    "cm:go61036:46125"
   ],
-  "name": "Hillsbrad Foothills - near Harggan",
+  "name": "Aerie Peak - near Harggan",
+  "town": "Aerie Peak",
   "wx": 333.5,
   "wy": -2115.9,
   "zone": "Hillsbrad Foothills"
@@ -2218,6 +2347,7 @@
    "cm:npc7232:trainer164:-8393:691"
   ],
   "name": "Stormwind City - Borgus Steelhand",
+  "town": "Stormwind City",
   "wx": -8390.4,
   "wy": 687.6,
   "zone": "Stormwind City"
@@ -2233,6 +2363,7 @@
    "cm:go92419:14118"
   ],
   "name": "Duskwood - 17, 34",
+  "town": "Duskwood",
   "wx": -10331.6,
   "wy": 382.0,
   "zone": "Duskwood"
@@ -2264,7 +2395,8 @@
    "cm:npc6301:vendor202:6536:446",
    "cm:npc6301:vendor333:6536:446"
   ],
-  "name": "Felwood - Delfrum Flintbeard",
+  "name": "Auberdine - Delfrum Flintbeard",
+  "town": "Auberdine",
   "wx": 6543.6,
   "wy": 442.0,
   "zone": "Felwood"
@@ -2280,6 +2412,7 @@
    "cm:npc10993:trainer202:-1349:-1130"
   ],
   "name": "Mulgore - Twizwick Sprocketgrind",
+  "town": "Mulgore",
   "wx": -1348.7,
   "wy": -1130.0,
   "zone": "Mulgore"
@@ -2298,6 +2431,7 @@
    "cm:npc3413:vendor202:2037:-4740"
   ],
   "name": "Orgrimmar - Nogg",
+  "town": "Orgrimmar",
   "wx": 2039.8,
   "wy": -4745.2,
   "zone": "Orgrimmar"
@@ -2315,6 +2449,7 @@
    "cm:npc5519:vendor202:-8342:638"
   ],
   "name": "Stormwind City - Lilliam Sparkspindle",
+  "town": "Stormwind City",
   "wx": -8346.4,
   "wy": 643.3,
   "zone": "Stormwind City"
@@ -2330,6 +2465,7 @@
    "cm:npc11038:vendor185:2152:-5264"
   ],
   "name": "Eastern Plaguelands - Caretaker Alen",
+  "town": "Eastern Plaguelands",
   "wx": 2151.7,
   "wy": -5264.5,
   "zone": "Eastern Plaguelands"
@@ -2345,6 +2481,7 @@
    "cm:npc1103:trainer197:-9537:-1214"
   ],
   "name": "Elwynn Forest - Eldrin",
+  "town": "Elwynn Forest",
   "wx": -9537.2,
   "wy": -1214.0,
   "zone": "Elwynn Forest"
@@ -2365,6 +2502,7 @@
    "cm:npc4226:vendor333:10066:2347"
   ],
   "name": "Darnassus - Ainethil",
+  "town": "Darnassus",
   "wx": 10068.5,
   "wy": 2348.9,
   "zone": "Darnassus"
@@ -2381,6 +2519,7 @@
    "cm:npc4611:trainer171:1408:415"
   ],
   "name": "Undercity - Doctor Herbert Halsey",
+  "town": "Undercity",
   "wx": 1406.1,
   "wy": 420.5,
   "zone": "Undercity"
@@ -2400,6 +2539,7 @@
    "cm:npc3348:vendor333:1955:-4467"
   ],
   "name": "Orgrimmar - Whuut",
+  "town": "Orgrimmar",
   "wx": 1959.1,
   "wy": -4468.3,
   "zone": "Orgrimmar"
@@ -2419,6 +2559,7 @@
    "cm:npc3010:vendor333:-1085:22"
   ],
   "name": "Thunder Bluff - Bena Winterhoof",
+  "town": "Thunder Bluff",
   "wx": -1085.0,
   "wy": 25.0,
   "zone": "Thunder Bluff"
@@ -2439,6 +2580,7 @@
    "cm:npc4577:vendor197:1685:196"
   ],
   "name": "Undercity - Josef Gregorian",
+  "town": "Undercity",
   "wx": 1684.3,
   "wy": 197.4,
   "zone": "Undercity"
@@ -2465,6 +2607,7 @@
    "cm:npc6292:trainer393:10081:2260"
   ],
   "name": "Darnassus - Darianna",
+  "town": "Darnassus",
   "wx": 10084.4,
   "wy": 2259.7,
   "zone": "Darnassus"
@@ -2485,6 +2628,7 @@
    "cm:npc7089:trainer393:-1150:53"
   ],
   "name": "Thunder Bluff - Mooranta",
+  "town": "Thunder Bluff",
   "wx": -1161.0,
   "wy": 56.3,
   "zone": "Thunder Bluff"
@@ -2499,7 +2643,8 @@
   "members": [
    "cm:npc11052:trainer197:-3847:-4449"
   ],
-  "name": "Dustwallow Marsh - Timothy Worthington",
+  "name": "Theramore - Timothy Worthington",
+  "town": "Theramore",
   "wx": -3846.7,
   "wy": -4449.2,
   "zone": "Dustwallow Marsh"
@@ -2517,6 +2662,7 @@
    "cm:npc5158:vendor333:-4801:-1196"
   ],
   "name": "Ironforge - Gimble Thistlefuzz",
+  "town": "Ironforge",
   "wx": -4806.3,
   "wy": -1190.8,
   "zone": "Ironforge"
@@ -2534,6 +2680,7 @@
    "cm:npc3346:vendor333:1918:-4436"
   ],
   "name": "Orgrimmar - Godan",
+  "town": "Orgrimmar",
   "wx": 1914.6,
   "wy": -4434.5,
   "zone": "Orgrimmar"
@@ -2551,6 +2698,7 @@
    "cm:npc4617:vendor333:1488:275"
   ],
   "name": "Undercity - Lavinia Crowe",
+  "town": "Undercity",
   "wx": 1487.2,
   "wy": 273.9,
   "zone": "Undercity"
@@ -2568,6 +2716,7 @@
    "cm:npc1318:vendor333:-8856:806"
   ],
   "name": "Stormwind City - Betty Quin",
+  "town": "Stormwind City",
   "wx": -8854.7,
   "wy": 803.6,
   "zone": "Stormwind City"
@@ -2585,6 +2734,7 @@
    "cm:npc4228:vendor333:10134:2318"
   ],
   "name": "Darnassus - Lalina Summermoon",
+  "town": "Darnassus",
   "wx": 10142.8,
   "wy": 2318.3,
   "zone": "Darnassus"
@@ -2602,6 +2752,7 @@
    "cm:npc3012:vendor333:-1120:47"
   ],
   "name": "Thunder Bluff - Mot Dawnstrider",
+  "town": "Thunder Bluff",
   "wx": -1116.2,
   "wy": 48.7,
   "zone": "Thunder Bluff"
@@ -2617,6 +2768,7 @@
    "cm:npc11072:trainer333:-9576:-718"
   ],
   "name": "Elwynn Forest - Kitta Firewind",
+  "town": "Elwynn Forest",
   "wx": -9576.3,
   "wy": -718.1,
   "zone": "Elwynn Forest"
@@ -2631,7 +2783,8 @@
   "members": [
    "cm:npc11074:trainer333:1055:844"
   ],
-  "name": "Stonetalon Mountains - Hgarth",
+  "name": "Sun Rock Retreat - Hgarth",
+  "town": "Sun Rock Retreat",
   "wx": 1054.6,
   "wy": 844.3,
   "zone": "Stonetalon Mountains"
@@ -2649,6 +2802,7 @@
    "cm:npc3008:trainer165:-1152:78"
   ],
   "name": "Thunder Bluff - Mak",
+  "town": "Thunder Bluff",
   "wx": -1148.3,
   "wy": 78.7,
   "zone": "Thunder Bluff"
@@ -2669,6 +2823,7 @@
    "cm:npc5565:vendor197:-8723:479"
   ],
   "name": "Stormwind City - Maris Granger",
+  "town": "Stormwind City",
   "wx": -8722.4,
   "wy": 475.7,
   "zone": "Stormwind City"
@@ -2686,7 +2841,8 @@
    "cm:npc8160:vendor165:354:-2087",
    "cm:npc8160:vendor197:354:-2087"
   ],
-  "name": "Hillsbrad Foothills - Drakk Stonehand",
+  "name": "Aerie Peak - Drakk Stonehand",
+  "town": "Aerie Peak",
   "wx": 352.7,
   "wy": -2087.8,
   "zone": "Hillsbrad Foothills"
@@ -2713,7 +2869,8 @@
    "cm:npc8145:vendor202:-4346:265",
    "cm:npc8145:vendor333:-4346:265"
   ],
-  "name": "Feralas - Hahrana Ironhide",
+  "name": "Camp Mojache - Hahrana Ironhide",
+  "town": "Camp Mojache",
   "wx": -4350.7,
   "wy": 266.4,
   "zone": "Feralas"
@@ -2729,7 +2886,8 @@
    "cm:npc11103:vendor185:256:1254",
    "cm:npc8150:vendor185:255:1258"
   ],
-  "name": "Desolace - Innkeeper Lyshaerya",
+  "name": "Nijel's Point - Innkeeper Lyshaerya",
+  "town": "Nijel's Point",
   "wx": 255.3,
   "wy": 1255.7,
   "zone": "Desolace"
@@ -2744,7 +2902,8 @@
   "members": [
    "cm:npc11106:vendor185:-1593:3150"
   ],
-  "name": "Desolace - Innkeeper Sikewa",
+  "name": "Shadowprey Village - Innkeeper Sikewa",
+  "town": "Shadowprey Village",
   "wx": -1592.8,
   "wy": 3150.3,
   "zone": "Desolace"
@@ -2767,7 +2926,8 @@
    "cm:npc4877:vendor202:-5478:-2466",
    "cm:npc4877:vendor333:-5478:-2466"
   ],
-  "name": "Thousand Needles - Innkeeper Abeqwa",
+  "name": "Freewind Post - Innkeeper Abeqwa",
+  "town": "Freewind Post",
   "wx": -5477.5,
   "wy": -2464.3,
   "zone": "Thousand Needles"
@@ -2782,7 +2942,8 @@
   "members": [
    "cm:npc11118:vendor185:6695:-4673"
   ],
-  "name": "Winterspring - Innkeeper Vizzie",
+  "name": "Everlook - Innkeeper Vizzie",
+  "town": "Everlook",
   "wx": 6695.1,
   "wy": -4673.0,
   "zone": "Winterspring"
@@ -2797,7 +2958,8 @@
   "members": [
    "cm:npc11187:vendor185:6680:-4671"
   ],
-  "name": "Winterspring - Himmik",
+  "name": "Everlook - Himmik",
+  "town": "Everlook",
   "wx": 6679.6,
   "wy": -4670.9,
   "zone": "Winterspring"
@@ -2814,7 +2976,8 @@
    "cm:npc11188:vendor171:6745:-4630",
    "cm:npc11188:vendor333:6745:-4630"
   ],
-  "name": "Winterspring - Evie Whirlbrew",
+  "name": "Everlook - Evie Whirlbrew",
+  "town": "Everlook",
   "wx": 6745.1,
   "wy": -4630.2,
   "zone": "Winterspring"
@@ -2836,7 +2999,8 @@
    "cm:npc11189:vendor202:6772:-4662",
    "cm:npc11189:vendor333:6772:-4662"
   ],
-  "name": "Winterspring - Qia",
+  "name": "Everlook - Qia",
+  "town": "Everlook",
   "wx": 6772.1,
   "wy": -4662.0,
   "zone": "Winterspring"
@@ -2852,6 +3016,7 @@
    "cm:npc11287:vendor185:1082:-2574"
   ],
   "name": "The Hinterlands - Baker Masterson",
+  "town": "The Hinterlands",
   "wx": 1081.9,
   "wy": -2574.0,
   "zone": "The Hinterlands"
@@ -2873,7 +3038,8 @@
    "cm:npc1148:vendor202:-12412:134",
    "cm:npc1148:vendor333:-12412:134"
   ],
-  "name": "Stranglethorn Vale - Nerrist",
+  "name": "Grom'gol - Nerrist",
+  "town": "Grom'gol",
   "wx": -12412.3,
   "wy": 134.0,
   "zone": "Stranglethorn Vale"
@@ -2889,7 +3055,8 @@
    "cm:npc1149:vendor185:-12358:207",
    "cm:npc1382:trainer185:-12359:221"
   ],
-  "name": "Stranglethorn Vale - Mudduk",
+  "name": "Grom'gol - Mudduk",
+  "town": "Grom'gol",
   "wx": -12358.4,
   "wy": 214.1,
   "zone": "Stranglethorn Vale"
@@ -2907,6 +3074,7 @@
    "cm:npc11874:vendor197:-10102:-2830"
   ],
   "name": "Swamp of Sorrows - Masat T'andr",
+  "town": "Swamp of Sorrows",
   "wx": -10102.1,
   "wy": -2829.8,
   "zone": "Swamp of Sorrows"
@@ -2921,7 +3089,8 @@
   "members": [
    "cm:npc12019:vendor185:7889:-2509"
   ],
-  "name": "Moonglade - Dargon",
+  "name": "Nighthaven - Dargon",
+  "town": "Nighthaven",
   "wx": 7888.8,
   "wy": -2509.4,
   "zone": "Moonglade"
@@ -2936,7 +3105,8 @@
   "members": [
    "cm:npc12021:vendor185:7957:-2424"
   ],
-  "name": "Moonglade - Daeolyn Summerleaf",
+  "name": "Nighthaven - Daeolyn Summerleaf",
+  "town": "Nighthaven",
   "wx": 7956.8,
   "wy": -2424.4,
   "zone": "Moonglade"
@@ -2958,7 +3128,8 @@
    "cm:npc12022:vendor202:7874:-2495",
    "cm:npc12022:vendor333:7874:-2495"
   ],
-  "name": "Moonglade - Lorelae Wintersong",
+  "name": "Nighthaven - Lorelae Wintersong",
+  "town": "Nighthaven",
   "wx": 7873.7,
   "wy": -2494.8,
   "zone": "Moonglade"
@@ -2973,7 +3144,8 @@
   "members": [
    "cm:npc12025:trainer182:7769:-2430"
   ],
-  "name": "Moonglade - Malvor",
+  "name": "Nighthaven - Malvor",
+  "town": "Nighthaven",
   "wx": 7768.6,
   "wy": -2429.7,
   "zone": "Moonglade"
@@ -2988,7 +3160,8 @@
   "members": [
    "cm:npc12026:vendor185:7970:-2409"
   ],
-  "name": "Moonglade - My'lanna",
+  "name": "Nighthaven - My'lanna",
+  "town": "Nighthaven",
   "wx": 7970.0,
   "wy": -2408.7,
   "zone": "Moonglade"
@@ -3003,7 +3176,8 @@
   "members": [
    "cm:npc12027:vendor185:-1702:3113"
   ],
-  "name": "Desolace - Tukk",
+  "name": "Shadowprey Village - Tukk",
+  "town": "Shadowprey Village",
   "wx": -1701.8,
   "wy": 3112.6,
   "zone": "Desolace"
@@ -3025,7 +3199,8 @@
    "cm:npc12028:vendor202:-1695:3195",
    "cm:npc12028:vendor333:-1695:3195"
   ],
-  "name": "Desolace - Lah'Mawhani",
+  "name": "Shadowprey Village - Lah'Mawhani",
+  "town": "Shadowprey Village",
   "wx": -1694.7,
   "wy": 3195.3,
   "zone": "Desolace"
@@ -3040,7 +3215,8 @@
   "members": [
    "cm:npc12030:trainer393:-1638:3189"
   ],
-  "name": "Desolace - Malux",
+  "name": "Shadowprey Village - Malux",
+  "town": "Shadowprey Village",
   "wx": -1638.0,
   "wy": 3188.7,
   "zone": "Desolace"
@@ -3055,7 +3231,8 @@
   "members": [
    "cm:npc12032:trainer356:-1719:3213"
   ],
-  "name": "Desolace - Lui'Mala",
+  "name": "Shadowprey Village - Lui'Mala",
+  "town": "Shadowprey Village",
   "wx": -1719.0,
   "wy": 3212.9,
   "zone": "Desolace"
@@ -3071,7 +3248,8 @@
    "cm:npc12033:vendor129:-1636:3057",
    "cm:npc12033:vendor185:-1636:3057"
   ],
-  "name": "Desolace - Wulan",
+  "name": "Shadowprey Village - Wulan",
+  "town": "Shadowprey Village",
   "wx": -1635.9,
   "wy": 3056.9,
   "zone": "Desolace"
@@ -3089,7 +3267,8 @@
    "cm:npc12043:vendor197:985:1029",
    "cm:npc12043:vendor333:985:1029"
   ],
-  "name": "Stonetalon Mountains - Kulwia",
+  "name": "Sun Rock Retreat - Kulwia",
+  "town": "Sun Rock Retreat",
   "wx": 984.6,
   "wy": 1029.3,
   "zone": "Stonetalon Mountains"
@@ -3106,6 +3285,7 @@
    "cm:npc1218:trainer182:-9060:149"
   ],
   "name": "Stormwind City - Alchemist Mallory",
+  "town": "Stormwind City",
   "wx": -9058.0,
   "wy": 150.6,
   "zone": "Stormwind City"
@@ -3120,7 +3300,8 @@
   "members": [
    "cm:npc12196:vendor185:2342:-2567"
   ],
-  "name": "Ashenvale - Innkeeper Kaylisk",
+  "name": "Splintertree Post",
+  "town": "Splintertree Post",
   "wx": 2341.9,
   "wy": -2567.0,
   "zone": "Ashenvale"
@@ -3137,6 +3318,7 @@
    "cm:npc1355:trainer185:-5666:-1565"
   ],
   "name": "Dun Morogh - Cook Ghilm",
+  "town": "Dun Morogh",
   "wx": -5668.7,
   "wy": -1571.3,
   "zone": "Dun Morogh"
@@ -3156,6 +3338,7 @@
    "cm:npc5178:vendor333:-4857:-1237"
   ],
   "name": "Ironforge - Tally Berryfizz",
+  "town": "Ironforge",
   "wx": -4859.3,
   "wy": -1238.0,
   "zone": "Ironforge"
@@ -3175,6 +3358,7 @@
    "cm:npc1250:vendor333:-9483:-1356"
   ],
   "name": "Elwynn Forest - Drake Lindgren",
+  "town": "Elwynn Forest",
   "wx": -9483.1,
   "wy": -1356.2,
   "zone": "Elwynn Forest"
@@ -3192,6 +3376,7 @@
    "cm:npc1257:vendor333:-8865:632"
   ],
   "name": "Stormwind City - Keldric Boucher",
+  "town": "Stormwind City",
   "wx": -8865.0,
   "wy": 631.8,
   "zone": "Stormwind City"
@@ -3215,6 +3400,7 @@
    "cm:npc1286:vendor333:-8821:598"
   ],
   "name": "Stormwind City - Edna Mullby",
+  "town": "Stormwind City",
   "wx": -8822.4,
   "wy": 598.0,
   "zone": "Stormwind City"
@@ -3229,7 +3415,8 @@
   "members": [
    "cm:npc12920:trainer129:-1019:-3510"
   ],
-  "name": "Arathi Highlands - Doctor Gregory Victor",
+  "name": "Hammerfall - Doctor Gregory Victor",
+  "town": "Hammerfall",
   "wx": -1018.8,
   "wy": -3509.5,
   "zone": "Arathi Highlands"
@@ -3244,7 +3431,8 @@
   "members": [
    "cm:npc12939:trainer129:-3747:-4532"
   ],
-  "name": "Dustwallow Marsh - Doctor Gustaf VanHowzen",
+  "name": "Theramore - Doctor Gustaf VanHowzen",
+  "town": "Theramore",
   "wx": -3747.3,
   "wy": -4532.2,
   "zone": "Dustwallow Marsh"
@@ -3266,7 +3454,8 @@
    "cm:npc12941:vendor202:2314:-5305",
    "cm:npc12941:vendor333:2314:-5305"
   ],
-  "name": "Eastern Plaguelands - Jase Farlane",
+  "name": "Light's Hope Chapel - Jase Farlane",
+  "town": "Light's Hope Chapel",
   "wx": 2313.9,
   "wy": -5305.0,
   "zone": "Eastern Plaguelands"
@@ -3283,7 +3472,8 @@
    "cm:npc12942:vendor165:950:-1436",
    "cm:npc12942:vendor197:950:-1436"
   ],
-  "name": "Alterac Mountains - Leonard Porter",
+  "name": "Chillwind Camp",
+  "town": "Chillwind Camp",
   "wx": 949.9,
   "wy": -1435.7,
   "zone": "Alterac Mountains"
@@ -3301,6 +3491,7 @@
    "cm:npc12943:vendor197:1737:-731"
   ],
   "name": "Western Plaguelands - Werg Thickblade",
+  "town": "Western Plaguelands",
   "wx": 1737.1,
   "wy": -730.9,
   "zone": "Western Plaguelands"
@@ -3317,7 +3508,8 @@
    "cm:npc12956:vendor165:-6370:-319",
    "cm:npc12956:vendor197:-6370:-319"
   ],
-  "name": "Silithus - Zannok Hidepiercer",
+  "name": "Silithus",
+  "town": "Silithus",
   "wx": -6370.4,
   "wy": -319.0,
   "zone": "Silithus"
@@ -3341,6 +3533,7 @@
    "cm:npc8678:vendor202:2266:-5573"
   ],
   "name": "Azshara - Blimo Gadgetspring",
+  "town": "Azshara",
   "wx": 2269.6,
   "wy": -5570.0,
   "zone": "Azshara"
@@ -3363,6 +3556,7 @@
    "cm:npc12958:vendor333:476:-2902"
   ],
   "name": "The Hinterlands - Gigget Zipcoil",
+  "town": "The Hinterlands",
   "wx": 476.3,
   "wy": -2901.6,
   "zone": "The Hinterlands"
@@ -3377,7 +3571,8 @@
   "members": [
    "cm:npc12959:vendor185:-6157:-1068"
   ],
-  "name": "Un'Goro Crater",
+  "name": "Marshal's Refuge",
+  "town": "Marshal's Refuge",
   "wx": -6157.4,
   "wy": -1067.7,
   "zone": "Un'Goro Crater"
@@ -3392,7 +3587,8 @@
   "members": [
    "cm:npc12960:vendor185:243:1239"
   ],
-  "name": "Desolace - Christi Galvanis",
+  "name": "Nijel's Point - Christi Galvanis",
+  "town": "Nijel's Point",
   "wx": 243.0,
   "wy": 1238.6,
   "zone": "Desolace"
@@ -3407,7 +3603,8 @@
   "members": [
    "cm:npc12961:trainer356:3379:1076"
   ],
-  "name": "Felwood - Kil'Hiwana",
+  "name": "Zoram'gar Outpost",
+  "town": "Zoram'gar Outpost",
   "wx": 3379.2,
   "wy": 1075.5,
   "zone": "Felwood"
@@ -3427,6 +3624,7 @@
    "cm:npc1347:vendor197:-8943:800"
   ],
   "name": "Stormwind City - Georgio Bolero",
+  "town": "Stormwind City",
   "wx": -8941.2,
   "wy": 798.6,
   "zone": "Stormwind City"
@@ -3443,6 +3641,7 @@
    "cm:npc277:vendor129:-8886:680"
   ],
   "name": "Stormwind City - Julia Gallina",
+  "town": "Stormwind City",
   "wx": -8891.0,
   "wy": 680.8,
   "zone": "Stormwind City"
@@ -3458,6 +3657,7 @@
    "cm:npc1305:vendor129:-8954:994"
   ],
   "name": "Stormwind City - Jarel Moor",
+  "town": "Stormwind City",
   "wx": -8954.0,
   "wy": 993.7,
   "zone": "Stormwind City"
@@ -3473,6 +3673,7 @@
    "cm:npc1311:vendor129:-9086:829"
   ],
   "name": "Stormwind City - Joachim Brenlow",
+  "town": "Stormwind City",
   "wx": -9085.9,
   "wy": 829.0,
   "zone": "Stormwind City"
@@ -3497,6 +3698,7 @@
    "cm:npc5503:vendor333:-8984:754"
   ],
   "name": "Stormwind City - Lilyssia Nightbreeze",
+  "town": "Stormwind City",
   "wx": -8987.1,
   "wy": 753.5,
   "zone": "Stormwind City"
@@ -3514,6 +3716,7 @@
    "cm:npc1325:vendor333:-8808:328"
   ],
   "name": "Stormwind City - Jasper Fel",
+  "town": "Stormwind City",
   "wx": -8807.6,
   "wy": 328.2,
   "zone": "Stormwind City"
@@ -3531,6 +3734,7 @@
    "cm:npc1326:vendor333:-8817:357"
   ],
   "name": "Stormwind City - Sloan McCoy",
+  "town": "Stormwind City",
   "wx": -8816.6,
   "wy": 356.7,
   "zone": "Stormwind City"
@@ -3547,6 +3751,7 @@
    "cm:npc1328:vendor185:-8610:388"
   ],
   "name": "Stormwind City - Elly Langston",
+  "town": "Stormwind City",
   "wx": -8609.9,
   "wy": 388.0,
   "zone": "Stormwind City"
@@ -3561,7 +3766,8 @@
   "members": [
    "cm:npc1385:trainer165:-12398:195"
   ],
-  "name": "Stranglethorn Vale - Brawn",
+  "name": "Grom'gol - Brawn",
+  "town": "Grom'gol",
   "wx": -12398.2,
   "wy": 195.2,
   "zone": "Stranglethorn Vale"
@@ -3576,7 +3782,8 @@
   "members": [
    "cm:npc1386:trainer171:-10475:-3336"
   ],
-  "name": "Swamp of Sorrows - Rogvar",
+  "name": "Stonard - Rogvar",
+  "town": "Stonard",
   "wx": -10474.8,
   "wy": -3336.0,
   "zone": "Swamp of Sorrows"
@@ -3596,6 +3803,7 @@
    "cm:npc465:vendor185:-9460:8"
   ],
   "name": "Elwynn Forest - Michelle Belle",
+  "town": "Elwynn Forest",
   "wx": -9461.3,
   "wy": 11.6,
   "zone": "Elwynn Forest"
@@ -3611,7 +3819,8 @@
    "cm:npc1448:vendor185:-3712:-834",
    "cm:npc1448:vendor202:-3712:-834"
   ],
-  "name": "Wetlands - Neal Allen",
+  "name": "Menethil Harbor - Neal Allen",
+  "town": "Menethil Harbor",
   "wx": -3712.2,
   "wy": -834.1,
   "zone": "Wetlands"
@@ -3626,7 +3835,8 @@
   "members": [
    "cm:npc1452:vendor185:-3746:-889"
   ],
-  "name": "Wetlands - Gruham Rumdnul",
+  "name": "Menethil Harbor - Gruham Rumdnul",
+  "town": "Menethil Harbor",
   "wx": -3746.0,
   "wy": -888.6,
   "zone": "Wetlands"
@@ -3647,7 +3857,8 @@
    "cm:npc1454:vendor197:-3687:-725",
    "cm:npc1458:trainer182:-3687:-720"
   ],
-  "name": "Wetlands - Telurinon Moonshadow",
+  "name": "Menethil Harbor - Telurinon Moonshadow",
+  "town": "Menethil Harbor",
   "wx": -3693.0,
   "wy": -721.8,
   "zone": "Wetlands"
@@ -3671,7 +3882,8 @@
    "cm:npc1457:vendor171:-3807:-824",
    "cm:npc1457:vendor333:-3807:-824"
   ],
-  "name": "Wetlands - Kersok Prond",
+  "name": "Menethil Harbor - Kersok Prond",
+  "town": "Menethil Harbor",
   "wx": -3815.2,
   "wy": -820.2,
   "zone": "Wetlands"
@@ -3687,6 +3899,7 @@
    "cm:npc14637:vendor202:-4379:2327"
   ],
   "name": "Feralas - Zorbin Fandazzle",
+  "town": "Feralas",
   "wx": -4378.6,
   "wy": 2327.3,
   "zone": "Feralas"
@@ -3702,7 +3915,8 @@
    "cm:npc1464:vendor185:-3828:-832",
    "cm:npc3181:trainer129:-3840:-837"
   ],
-  "name": "Wetlands - Fremal Doohickey",
+  "name": "Menethil Harbor - Fremal Doohickey",
+  "town": "Menethil Harbor",
   "wx": -3834.1,
   "wy": -834.6,
   "zone": "Wetlands"
@@ -3723,6 +3937,7 @@
    "cm:npc6291:trainer393:-4741:-1029"
   ],
   "name": "Ironforge - Balthus Stoneflayer",
+  "town": "Ironforge",
   "wx": -4747.3,
   "wy": -1026.9,
   "zone": "Ironforge"
@@ -3737,7 +3952,8 @@
   "members": [
    "cm:npc1470:trainer171:-5396:-3016"
   ],
-  "name": "Loch Modan - Ghak Healtouch",
+  "name": "Thelsamar - Ghak Healtouch",
+  "town": "Thelsamar",
   "wx": -5395.9,
   "wy": -3016.2,
   "zone": "Loch Modan"
@@ -3752,7 +3968,8 @@
   "members": [
    "cm:npc14731:vendor185:-622:-4583"
   ],
-  "name": "The Hinterlands - Lard",
+  "name": "Revantusk Village - Lard",
+  "town": "Revantusk Village",
   "wx": -622.0,
   "wy": -4583.4,
   "zone": "The Hinterlands"
@@ -3768,7 +3985,8 @@
    "cm:npc14738:vendor129:-563:-4631",
    "cm:npc14738:vendor185:-563:-4631"
   ],
-  "name": "The Hinterlands - Otho Moji'ko",
+  "name": "Revantusk Village - Otho Moji'ko",
+  "town": "Revantusk Village",
   "wx": -563.2,
   "wy": -4631.1,
   "zone": "The Hinterlands"
@@ -3783,7 +4001,8 @@
   "members": [
    "cm:npc1473:trainer182:-5380:-3000"
   ],
-  "name": "Loch Modan - Kali Healtouch",
+  "name": "Thelsamar - Kali Healtouch",
+  "town": "Thelsamar",
   "wx": -5380.5,
   "wy": -2999.8,
   "zone": "Loch Modan"
@@ -3798,7 +4017,8 @@
   "members": [
    "cm:npc14740:trainer356:-626:-4668"
   ],
-  "name": "The Hinterlands - Katoom the Angler",
+  "name": "Revantusk Village - Katoom the Angler",
+  "town": "Revantusk Village",
   "wx": -626.1,
   "wy": -4667.7,
   "zone": "The Hinterlands"
@@ -3823,6 +4043,7 @@
    "cm:npc14847:vendor333:-1579:176"
   ],
   "name": "Desolace - Lhara",
+  "town": "Desolace",
   "wx": -1576.5,
   "wy": 177.4,
   "zone": "Desolace"
@@ -3847,6 +4068,7 @@
    "cm:npc14847:vendor333:-9561:104"
   ],
   "name": "Elwynn Forest - Lhara",
+  "town": "Elwynn Forest",
   "wx": -9558.5,
   "wy": 104.9,
   "zone": "Elwynn Forest"
@@ -3862,6 +4084,7 @@
    "cm:npc14963:vendor185:1488:-1880"
   ],
   "name": "Ashenvale - Gapp Jinglepocket",
+  "town": "Ashenvale",
   "wx": 1488.5,
   "wy": -1879.9,
   "zone": "Ashenvale"
@@ -3877,6 +4100,7 @@
    "cm:npc14964:vendor185:1051:-2113"
   ],
   "name": "Durotar - Hecht Copperpinch",
+  "town": "Durotar",
   "wx": 1050.7,
   "wy": -2112.7,
   "zone": "Durotar"
@@ -3891,7 +4115,8 @@
   "members": [
    "cm:npc15124:vendor185:-1221:-2540"
   ],
-  "name": "Arathi Highlands - Targot Jinglepocket",
+  "name": "Refuge Pointe - Targot Jinglepocket",
+  "town": "Refuge Pointe",
   "wx": -1221.4,
   "wy": -2539.8,
   "zone": "Arathi Highlands"
@@ -3906,7 +4131,8 @@
   "members": [
    "cm:npc15125:vendor185:-836:-3538"
   ],
-  "name": "Arathi Highlands - Kosco Copperpinch",
+  "name": "Hammerfall - Kosco Copperpinch",
+  "town": "Hammerfall",
   "wx": -836.2,
   "wy": -3538.1,
   "zone": "Arathi Highlands"
@@ -3925,6 +4151,7 @@
    "cm:npc8137:vendor185:-6890:-4817"
   ],
   "name": "Thousand Needles - Gikkix",
+  "town": "Thousand Needles",
   "wx": -6897.0,
   "wy": -4812.8,
   "zone": "Thousand Needles"
@@ -3940,7 +4167,8 @@
    "cm:npc15174:vendor185:-6868:730",
    "cm:npc15419:vendor333:-6880:727"
   ],
-  "name": "Silithus - Calandrath",
+  "name": "Cenarion Hold - Calandrath",
+  "town": "Cenarion Hold",
   "wx": -6874.2,
   "wy": 728.5,
   "zone": "Silithus"
@@ -3957,7 +4185,8 @@
    "cm:npc15175:vendor171:-6818:842",
    "cm:npc15175:vendor333:-6818:842"
   ],
-  "name": "Silithus - Khur Hornstriker",
+  "name": "Cenarion Hold - Khur Hornstriker",
+  "town": "Cenarion Hold",
   "wx": -6817.9,
   "wy": 842.3,
   "zone": "Silithus"
@@ -3979,7 +4208,8 @@
    "cm:npc15179:vendor202:-6802:800",
    "cm:npc15179:vendor333:-6802:800"
   ],
-  "name": "Silithus - Mishta",
+  "name": "Cenarion Hold - Mishta",
+  "town": "Cenarion Hold",
   "wx": -6802.3,
   "wy": 800.0,
   "zone": "Silithus"
@@ -3994,7 +4224,8 @@
   "members": [
    "cm:npc16256:vendor185:2301:-5345"
   ],
-  "name": "Eastern Plaguelands - Jessica Chambers",
+  "name": "Light's Hope Chapel - Jessica Chambers",
+  "town": "Light's Hope Chapel",
   "wx": 2300.9,
   "wy": -5345.1,
   "zone": "Eastern Plaguelands"
@@ -4011,6 +4242,7 @@
    "cm:npc6306:trainer393:-9380:-70"
   ],
   "name": "Elwynn Forest - Adele Fielder",
+  "town": "Elwynn Forest",
   "wx": -9378.0,
   "wy": -72.0,
   "zone": "Elwynn Forest"
@@ -4025,7 +4257,8 @@
   "members": [
    "cm:npc16458:vendor185:2730:1498"
   ],
-  "name": "Stonetalon Mountains - Innkeeper Faralia",
+  "name": "Stonetalon Peak - Innkeeper Faralia",
+  "town": "Stonetalon Peak",
   "wx": 2729.9,
   "wy": 1498.1,
   "zone": "Stonetalon Mountains"
@@ -4041,6 +4274,7 @@
    "cm:npc1651:trainer356:-9382:-117"
   ],
   "name": "Elwynn Forest - Lee Brown",
+  "town": "Elwynn Forest",
   "wx": -9382.1,
   "wy": -117.0,
   "zone": "Elwynn Forest"
@@ -4057,7 +4291,8 @@
    "cm:npc1672:vendor165:-10519:-1211",
    "cm:npc1672:vendor197:-10519:-1211"
   ],
-  "name": "Deadwind Pass - Lohgan Eva",
+  "name": "Darkshire - Lohgan Eva",
+  "town": "Darkshire",
   "wx": -10518.8,
   "wy": -1210.9,
   "zone": "Deadwind Pass"
@@ -4072,7 +4307,8 @@
   "members": [
    "cm:npc1676:trainer202:-10596:-1256"
   ],
-  "name": "Deadwind Pass - Finbus Geargrind",
+  "name": "Darkshire - Finbus Geargrind",
+  "town": "Darkshire",
   "wx": -10595.5,
   "wy": -1256.0,
   "zone": "Deadwind Pass"
@@ -4087,7 +4323,8 @@
   "members": [
    "cm:npc1680:trainer356:-9315:-2157"
   ],
-  "name": "Redridge Mountains - Matthew Hooper",
+  "name": "Lakeshire - Matthew Hooper",
+  "town": "Lakeshire",
   "wx": -9315.4,
   "wy": -2156.7,
   "zone": "Redridge Mountains"
@@ -4102,7 +4339,8 @@
   "members": [
    "cm:npc1681:trainer186:-5367:-3015"
   ],
-  "name": "Loch Modan - Brock Stoneseeker",
+  "name": "Thelsamar - Brock Stoneseeker",
+  "town": "Thelsamar",
   "wx": -5366.9,
   "wy": -3014.9,
   "zone": "Loch Modan"
@@ -4117,7 +4355,8 @@
   "members": [
    "cm:npc1683:trainer356:-5218:-3112"
   ],
-  "name": "Loch Modan - Warg Deepwater",
+  "name": "Thelsamar - Warg Deepwater",
+  "town": "Thelsamar",
   "wx": -5217.7,
   "wy": -3112.4,
   "zone": "Loch Modan"
@@ -4133,6 +4372,7 @@
    "cm:npc1685:vendor185:-5653:-4269"
   ],
   "name": "Loch Modan - Xandar Goodbeard",
+  "town": "Loch Modan",
   "wx": -5652.9,
   "wy": -4268.6,
   "zone": "Loch Modan"
@@ -4149,6 +4389,7 @@
    "cm:npc1692:vendor197:-5633:-496"
   ],
   "name": "Dun Morogh - Golorn Frostbeard",
+  "town": "Dun Morogh",
   "wx": -5633.4,
   "wy": -496.5,
   "zone": "Dun Morogh"
@@ -4164,6 +4405,7 @@
    "cm:npc1694:vendor202:-5500:-665"
   ],
   "name": "Dun Morogh - Loslor Rudge",
+  "town": "Dun Morogh",
   "wx": -5499.7,
   "wy": -664.6,
   "zone": "Dun Morogh"
@@ -4180,6 +4422,7 @@
    "cm:npc1697:vendor185:-5388:302"
   ],
   "name": "Dun Morogh - Keeg Gibn",
+  "town": "Dun Morogh",
   "wx": -5387.6,
   "wy": 302.3,
   "zone": "Dun Morogh"
@@ -4195,6 +4438,7 @@
    "cm:npc1700:trainer356:-5198:55"
   ],
   "name": "Dun Morogh - Paxton Ganter",
+  "town": "Dun Morogh",
   "wx": -5197.7,
   "wy": 54.8,
   "zone": "Dun Morogh"
@@ -4210,6 +4454,7 @@
    "cm:npc1701:trainer186:-5698:-1612"
   ],
   "name": "Dun Morogh - Dank Drizzlecut",
+  "town": "Dun Morogh",
   "wx": -5697.9,
   "wy": -1612.2,
   "zone": "Dun Morogh"
@@ -4226,6 +4471,7 @@
    "cm:npc5392:trainer186:-5529:-661"
   ],
   "name": "Dun Morogh - Bronk Guzzlegear",
+  "town": "Dun Morogh",
   "wx": -5530.0,
   "wy": -664.9,
   "zone": "Dun Morogh"
@@ -4248,6 +4494,7 @@
    "cm:npc8681:vendor197:-4724:-1056"
   ],
   "name": "Ironforge - Jormund Stonebrow",
+  "town": "Ironforge",
   "wx": -4721.0,
   "wy": -1055.4,
   "zone": "Ironforge"
@@ -4263,6 +4510,7 @@
    "cm:npc2084:vendor185:7074:-3970"
   ],
   "name": "Felwood - Natheril Raincaller",
+  "town": "Felwood",
   "wx": 7073.9,
   "wy": -3969.7,
   "zone": "Felwood"
@@ -4278,6 +4526,7 @@
    "cm:npc2114:trainer182:2267:332"
   ],
   "name": "Western Plaguelands - Faruza",
+  "town": "Western Plaguelands",
   "wx": 2267.3,
   "wy": 331.6,
   "zone": "Western Plaguelands"
@@ -4294,6 +4543,7 @@
    "cm:npc2118:vendor197:2260:276"
   ],
   "name": "Western Plaguelands - Abigail Shiel",
+  "town": "Western Plaguelands",
   "wx": 2259.7,
   "wy": 275.6,
   "zone": "Western Plaguelands"
@@ -4309,6 +4559,7 @@
    "cm:npc2132:trainer171:2265:348"
   ],
   "name": "Western Plaguelands - Carolai Anise",
+  "town": "Western Plaguelands",
   "wx": 2265.2,
   "wy": 347.6,
   "zone": "Western Plaguelands"
@@ -4323,7 +4574,8 @@
   "members": [
    "cm:npc2140:vendor185:550:1603"
   ],
-  "name": "Silverpine Forest - Edwin Harly",
+  "name": "The Sepulcher - Edwin Harly",
+  "town": "The Sepulcher",
   "wx": 549.6,
   "wy": 1603.0,
   "zone": "Silverpine Forest"
@@ -4344,6 +4596,7 @@
    "cm:npc7087:trainer393:1499:200"
   ],
   "name": "Undercity - Arthur Moore",
+  "town": "Undercity",
   "wx": 1504.2,
   "wy": 199.3,
   "zone": "Undercity"
@@ -4367,7 +4620,8 @@
    "cm:npc960:vendor202:-10528:-1159",
    "cm:npc960:vendor333:-10528:-1159"
   ],
-  "name": "Deadwind Pass - Barkeep Hann",
+  "name": "Darkshire - Barkeep Hann",
+  "town": "Darkshire",
   "wx": -10525.7,
   "wy": -1158.7,
   "zone": "Deadwind Pass"
@@ -4382,7 +4636,8 @@
   "members": [
    "cm:npc2303:vendor185:7147:-4006"
   ],
-  "name": "Winterspring - Lyranne Feathersong",
+  "name": "Winterspring",
+  "town": "Winterspring",
   "wx": 7147.0,
   "wy": -4005.6,
   "zone": "Winterspring"
@@ -4398,6 +4653,7 @@
    "cm:npc2327:trainer129:-8513:802"
   ],
   "name": "Stormwind City - Shaina Fuller",
+  "town": "Stormwind City",
   "wx": -8513.3,
   "wy": 802.1,
   "zone": "Stormwind City"
@@ -4417,7 +4673,8 @@
    "cm:npc3542:vendor171:-859:-560",
    "cm:npc3542:vendor333:-859:-560"
   ],
-  "name": "Hillsbrad Foothills - Barkeep Kelly",
+  "name": "Southshore Ferry - Barkeep Kelly",
+  "town": "Southshore Ferry",
   "wx": -857.9,
   "wy": -567.1,
   "zone": "Hillsbrad Foothills"
@@ -4432,7 +4689,8 @@
   "members": [
    "cm:npc2367:trainer356:-902:-558"
   ],
-  "name": "Hillsbrad Foothills - Donald Rabonne",
+  "name": "Southshore Ferry - Donald Rabonne",
+  "town": "Southshore Ferry",
   "wx": -902.1,
   "wy": -558.3,
   "zone": "Hillsbrad Foothills"
@@ -4454,7 +4712,8 @@
    "cm:npc2381:vendor333:-774:-499",
    "cm:npc3541:vendor185:-774:-506"
   ],
-  "name": "Hillsbrad Foothills - Micha Yance",
+  "name": "Southshore - Micha Yance",
+  "town": "Southshore",
   "wx": -774.0,
   "wy": -500.1,
   "zone": "Hillsbrad Foothills"
@@ -4471,7 +4730,8 @@
    "cm:npc2397:vendor129:-14:-952",
    "cm:npc2397:vendor185:-14:-952"
   ],
-  "name": "Alterac Mountains - Derak Nightfall",
+  "name": "Tarren Mill - Derak Nightfall",
+  "town": "Tarren Mill",
   "wx": -11.3,
   "wy": -948.9,
   "zone": "Alterac Mountains"
@@ -4487,7 +4747,8 @@
    "cm:npc2390:trainer182:-16:-908",
    "cm:npc2391:trainer171:-9:-906"
   ],
-  "name": "Alterac Mountains - Aranae Venomblood",
+  "name": "Tarren Mill - Aranae Venomblood",
+  "town": "Tarren Mill",
   "wx": -12.8,
   "wy": -906.8,
   "zone": "Alterac Mountains"
@@ -4508,7 +4769,8 @@
    "cm:npc2393:vendor202:-6:-927",
    "cm:npc2393:vendor333:-6:-927"
   ],
-  "name": "Alterac Mountains - Christoph Jeffcoat",
+  "name": "Tarren Mill - Christoph Jeffcoat",
+  "town": "Tarren Mill",
   "wx": -6.2,
   "wy": -926.6,
   "zone": "Alterac Mountains"
@@ -4525,7 +4787,8 @@
    "cm:npc2394:vendor165:-48:-914",
    "cm:npc2394:vendor197:-48:-914"
   ],
-  "name": "Alterac Mountains - Mallen Swain",
+  "name": "Tarren Mill - Mallen Swain",
+  "town": "Tarren Mill",
   "wx": -47.6,
   "wy": -914.2,
   "zone": "Alterac Mountains"
@@ -4540,7 +4803,8 @@
   "members": [
    "cm:npc2399:trainer197:-43:-973"
   ],
-  "name": "Alterac Mountains - Daryl Stack",
+  "name": "Tarren Mill - Daryl Stack",
+  "town": "Tarren Mill",
   "wx": -43.4,
   "wy": -973.3,
   "zone": "Alterac Mountains"
@@ -4555,7 +4819,8 @@
   "members": [
    "cm:npc2401:vendor185:-25:-935"
   ],
-  "name": "Alterac Mountains - Kayren Soothallow",
+  "name": "Tarren Mill - Kayren Soothallow",
+  "town": "Tarren Mill",
   "wx": -24.8,
   "wy": -935.2,
   "zone": "Alterac Mountains"
@@ -4573,6 +4838,7 @@
    "cm:npc2480:vendor333:774:-287"
   ],
   "name": "Alterac Mountains - Bro'kin",
+  "town": "Alterac Mountains",
   "wx": 774.5,
   "wy": -287.3,
   "zone": "Alterac Mountains"
@@ -4590,6 +4856,7 @@
    "cm:npc2481:vendor333:-10695:346"
   ],
   "name": "Duskwood - Bliztik",
+  "town": "Duskwood",
   "wx": -10695.1,
   "wy": 346.3,
   "zone": "Duskwood"
@@ -4606,6 +4873,7 @@
    "cm:npc258:vendor185:-10008:65"
   ],
   "name": "Duskwood - Joshua Maclure",
+  "town": "Duskwood",
   "wx": -10008.3,
   "wy": 65.2,
   "zone": "Duskwood"
@@ -4622,7 +4890,8 @@
    "cm:npc2622:vendor171:-14437:408",
    "cm:npc2622:vendor333:-14437:408"
   ],
-  "name": "Stranglethorn Vale - Sly Garrett",
+  "name": "Booty Bay - Sly Garrett",
+  "town": "Booty Bay",
   "wx": -14437.3,
   "wy": 408.2,
   "zone": "Stranglethorn Vale"
@@ -4640,7 +4909,8 @@
    "cm:npc2670:vendor165:-14440:389",
    "cm:npc2670:vendor197:-14440:389"
   ],
-  "name": "Stranglethorn Vale - Grarnik Goodstitch",
+  "name": "Booty Bay - Grarnik Goodstitch",
+  "town": "Booty Bay",
   "wx": -14439.1,
   "wy": 387.9,
   "zone": "Stranglethorn Vale"
@@ -4656,7 +4926,8 @@
    "cm:npc2664:vendor129:-14331:419",
    "cm:npc2664:vendor185:-14331:419"
   ],
-  "name": "Stranglethorn Vale - Kelsey Yance",
+  "name": "Booty Bay - Kelsey Yance",
+  "town": "Booty Bay",
   "wx": -14331.2,
   "wy": 419.3,
   "zone": "Stranglethorn Vale"
@@ -4676,7 +4947,8 @@
    "cm:npc2669:vendor165:-10537:-1210",
    "cm:npc2669:vendor197:-10537:-1210"
   ],
-  "name": "Deadwind Pass - Danielle Zipstitch",
+  "name": "Darkshire - Danielle Zipstitch",
+  "town": "Darkshire",
   "wx": -10536.8,
   "wy": -1212.6,
   "zone": "Deadwind Pass"
@@ -4693,7 +4965,8 @@
    "cm:npc2672:vendor165:-14678:498",
    "cm:npc2672:vendor197:-14678:498"
   ],
-  "name": "Stranglethorn Vale - Cowardly Crosby",
+  "name": "Booty Bay - Cowardly Crosby",
+  "town": "Booty Bay",
   "wx": -14677.5,
   "wy": 497.9,
   "zone": "Stranglethorn Vale"
@@ -4709,6 +4982,7 @@
    "cm:npc2682:vendor202:-2858:-1481"
   ],
   "name": "Wetlands - Fradd Swiftgear",
+  "town": "Wetlands",
   "wx": -2857.9,
   "wy": -1481.3,
   "zone": "Wetlands"
@@ -4724,6 +4998,7 @@
    "cm:npc2683:vendor202:-4923:726"
   ],
   "name": "Dun Morogh - Namdo Bizzfizzle",
+  "town": "Dun Morogh",
   "wx": -4923.1,
   "wy": 725.5,
   "zone": "Dun Morogh"
@@ -4739,6 +5014,7 @@
    "cm:npc2684:vendor202:844:-541"
   ],
   "name": "Alterac Mountains - Rizz Loosebolt",
+  "town": "Alterac Mountains",
   "wx": 843.6,
   "wy": -541.1,
   "zone": "Alterac Mountains"
@@ -4753,7 +5029,8 @@
   "members": [
    "cm:npc2685:vendor202:-14364:402"
   ],
-  "name": "Stranglethorn Vale - Mazk Snipeshot",
+  "name": "Booty Bay - Mazk Snipeshot",
+  "town": "Booty Bay",
   "wx": -14364.5,
   "wy": 402.1,
   "zone": "Stranglethorn Vale"
@@ -4770,6 +5047,7 @@
    "cm:npc8679:vendor202:-12668:-1037"
   ],
   "name": "Stranglethorn Vale - Gnaz Blunderflame",
+  "town": "Stranglethorn Vale",
   "wx": -12667.1,
   "wy": -1034.5,
   "zone": "Stranglethorn Vale"
@@ -4785,6 +5063,7 @@
    "cm:npc2688:vendor202:498:-2897"
   ],
   "name": "The Hinterlands - Ruppo Zipcoil",
+  "town": "The Hinterlands",
   "wx": 497.5,
   "wy": -2896.6,
   "zone": "The Hinterlands"
@@ -4803,6 +5082,7 @@
    "cm:npc6295:trainer393:-9607:-3499"
   ],
   "name": "Redridge Mountains - Wilma Ranthal",
+  "town": "Redridge Mountains",
   "wx": -9602.7,
   "wy": -3502.2,
   "zone": "Redridge Mountains"
@@ -4820,6 +5100,7 @@
    "cm:npc2698:vendor197:-416:-1878"
   ],
   "name": "Hillsbrad Foothills - George Candarte",
+  "town": "Hillsbrad Foothills",
   "wx": -415.5,
   "wy": -1878.0,
   "zone": "Hillsbrad Foothills"
@@ -4836,7 +5117,8 @@
    "cm:npc2699:vendor165:-14404:403",
    "cm:npc2699:vendor197:-14404:403"
   ],
-  "name": "Stranglethorn Vale - Rikqiz",
+  "name": "Booty Bay - Rikqiz",
+  "town": "Booty Bay",
   "wx": -14404.0,
   "wy": 402.9,
   "zone": "Stranglethorn Vale"
@@ -4852,6 +5134,7 @@
    "cm:npc2798:trainer129:-997:207"
   ],
   "name": "Thunder Bluff - Pand Stonebinder",
+  "town": "Thunder Bluff",
   "wx": -997.3,
   "wy": 206.7,
   "zone": "Thunder Bluff"
@@ -4866,7 +5149,8 @@
   "members": [
    "cm:npc2803:vendor185:6150:-1942"
   ],
-  "name": "Felwood - Malygen",
+  "name": "Talonbranch Glade",
+  "town": "Talonbranch Glade",
   "wx": 6150.4,
   "wy": -1941.8,
   "zone": "Felwood"
@@ -4881,7 +5165,8 @@
   "members": [
    "cm:npc2806:vendor185:5093:-356"
   ],
-  "name": "Felwood - Bale",
+  "name": "Bloodvenom Post - Bale",
+  "town": "Bloodvenom Post",
   "wx": 5093.0,
   "wy": -356.5,
   "zone": "Felwood"
@@ -4907,7 +5192,8 @@
    "cm:npc2812:vendor171:-1262:-2534",
    "cm:npc2812:vendor333:-1262:-2534"
   ],
-  "name": "Arathi Highlands - Drovnar Strongbrew",
+  "name": "Refuge Pointe - Drovnar Strongbrew",
+  "town": "Refuge Pointe",
   "wx": -1269.5,
   "wy": -2538.5,
   "zone": "Arathi Highlands"
@@ -4924,7 +5210,8 @@
    "cm:npc2816:vendor165:-1257:-2489",
    "cm:npc2816:vendor197:-1257:-2489"
   ],
-  "name": "Arathi Highlands - Androd Fadran",
+  "name": "Refuge Pointe - Androd Fadran",
+  "town": "Refuge Pointe",
   "wx": -1257.2,
   "wy": -2489.4,
   "zone": "Arathi Highlands"
@@ -4939,7 +5226,8 @@
   "members": [
    "cm:npc2818:trainer185:-945:-3534"
   ],
-  "name": "Arathi Highlands - Slagg",
+  "name": "Hammerfall - Slagg",
+  "town": "Hammerfall",
   "wx": -944.9,
   "wy": -3533.6,
   "zone": "Arathi Highlands"
@@ -4956,7 +5244,8 @@
    "cm:npc2819:vendor165:-964:-3561",
    "cm:npc2819:vendor197:-964:-3561"
   ],
-  "name": "Arathi Highlands - Tunkk",
+  "name": "Hammerfall - Tunkk",
+  "town": "Hammerfall",
   "wx": -963.5,
   "wy": -3560.8,
   "zone": "Arathi Highlands"
@@ -4980,7 +5269,8 @@
    "cm:npc2821:vendor333:-919:-3534",
    "cm:npc9501:vendor185:-912:-3525"
   ],
-  "name": "Arathi Highlands - Graud",
+  "name": "Hammerfall - Graud",
+  "town": "Hammerfall",
   "wx": -917.4,
   "wy": -3533.0,
   "zone": "Arathi Highlands"
@@ -4997,7 +5287,8 @@
    "cm:npc2832:vendor185:-14452:495",
    "cm:npc6807:vendor185:-14458:495"
   ],
-  "name": "Stranglethorn Vale - Innkeeper Skindle",
+  "name": "Booty Bay - Innkeeper Skindle",
+  "town": "Booty Bay",
   "wx": -14453.7,
   "wy": 495.4,
   "zone": "Stranglethorn Vale"
@@ -5012,7 +5303,8 @@
   "members": [
    "cm:npc2834:trainer356:-14449:468"
   ],
-  "name": "Stranglethorn Vale - Myizz Luckycatch",
+  "name": "Booty Bay - Myizz Luckycatch",
+  "town": "Booty Bay",
   "wx": -14449.2,
   "wy": 468.4,
   "zone": "Stranglethorn Vale"
@@ -5030,7 +5322,8 @@
    "cm:npc2848:vendor171:-14492:425",
    "cm:npc2848:vendor333:-14492:425"
   ],
-  "name": "Stranglethorn Vale - Jaxin Chong",
+  "name": "Booty Bay - Jaxin Chong",
+  "town": "Booty Bay",
   "wx": -14490.4,
   "wy": 426.8,
   "zone": "Stranglethorn Vale"
@@ -5045,7 +5338,8 @@
   "members": [
    "cm:npc2844:vendor164:-14362:372"
   ],
-  "name": "Stranglethorn Vale - Hurklor",
+  "name": "Booty Bay - Hurklor",
+  "town": "Booty Bay",
   "wx": -14361.9,
   "wy": 372.2,
   "zone": "Stranglethorn Vale"
@@ -5062,7 +5356,8 @@
    "cm:npc2846:vendor165:-14468:418",
    "cm:npc2846:vendor197:-14468:418"
   ],
-  "name": "Stranglethorn Vale - Blixrez Goodstitch",
+  "name": "Booty Bay - Blixrez Goodstitch",
+  "town": "Booty Bay",
   "wx": -14467.5,
   "wy": 418.3,
   "zone": "Stranglethorn Vale"
@@ -5079,6 +5374,7 @@
    "cm:npc3363:trainer197:1807:-4573"
   ],
   "name": "Orgrimmar - Magar",
+  "town": "Orgrimmar",
   "wx": 1810.0,
   "wy": -4568.3,
   "zone": "Orgrimmar"
@@ -5094,7 +5390,8 @@
    "cm:npc2908:vendor185:-6651:-2157",
    "cm:npc9356:vendor185:-6650:-2149"
   ],
-  "name": "Searing Gorge - Grawl",
+  "name": "Kargath - Grawl",
+  "town": "Kargath",
   "wx": -6650.7,
   "wy": -2153.2,
   "zone": "Searing Gorge"
@@ -5110,6 +5407,7 @@
    "cm:npc3001:trainer186:-1253:158"
   ],
   "name": "Thunder Bluff - Brek Stonehoof",
+  "town": "Thunder Bluff",
   "wx": -1252.9,
   "wy": 158.0,
   "zone": "Thunder Bluff"
@@ -5128,6 +5426,7 @@
    "cm:npc3014:vendor333:-1125:-1"
   ],
   "name": "Thunder Bluff - Komin Winterhoof",
+  "town": "Thunder Bluff",
   "wx": -1126.8,
   "wy": -1.7,
   "zone": "Thunder Bluff"
@@ -5145,6 +5444,7 @@
    "cm:npc3027:vendor185:-1215:-16"
   ],
   "name": "Thunder Bluff - Aska Mistrunner",
+  "town": "Thunder Bluff",
   "wx": -1216.5,
   "wy": -14.6,
   "zone": "Thunder Bluff"
@@ -5160,6 +5460,7 @@
    "cm:npc3028:trainer356:-1173:-69"
   ],
   "name": "Thunder Bluff - Kah Mistrunner",
+  "town": "Thunder Bluff",
   "wx": -1172.8,
   "wy": -69.2,
   "zone": "Thunder Bluff"
@@ -5177,6 +5478,7 @@
    "cm:npc6290:trainer393:-2252:-288"
   ],
   "name": "Mulgore - Chaw Stronghide",
+  "town": "Mulgore",
   "wx": -2256.6,
   "wy": -286.6,
   "zone": "Mulgore"
@@ -5193,6 +5495,7 @@
    "cm:npc3081:vendor197:-2266:-324"
   ],
   "name": "Mulgore - Wunna Darkmane",
+  "town": "Mulgore",
   "wx": -2265.6,
   "wy": -324.4,
   "zone": "Mulgore"
@@ -5213,7 +5516,8 @@
    "cm:npc5620:vendor185:-9211:-2151",
    "cm:npc6727:vendor185:-9224:-2157"
   ],
-  "name": "Redridge Mountains - Bartender Wental",
+  "name": "Lakeshire - Bartender Wental",
+  "town": "Lakeshire",
   "wx": -9221.0,
   "wy": -2155.5,
   "zone": "Redridge Mountains"
@@ -5229,7 +5533,8 @@
    "cm:npc3086:vendor185:-9216:-2067",
    "cm:npc3087:trainer185:-9204:-2065"
   ],
-  "name": "Redridge Mountains - Crystal Boughman",
+  "name": "Lakeshire - Crystal Boughman",
+  "town": "Lakeshire",
   "wx": -9210.1,
   "wy": -2066.1,
   "zone": "Redridge Mountains"
@@ -5246,7 +5551,8 @@
    "cm:npc3090:vendor171:-9171:-2115",
    "cm:npc3090:vendor333:-9171:-2115"
   ],
-  "name": "Redridge Mountains - Gerald Crawley",
+  "name": "Lakeshire - Gerald Crawley",
+  "town": "Lakeshire",
   "wx": -9170.7,
   "wy": -2115.4,
   "zone": "Redridge Mountains"
@@ -5264,6 +5570,7 @@
    "cm:npc3096:vendor197:-9726:-3187"
   ],
   "name": "Redridge Mountains - Captured Servant of Azora",
+  "town": "Redridge Mountains",
   "wx": -9726.2,
   "wy": -3187.3,
   "zone": "Redridge Mountains"
@@ -5278,7 +5585,8 @@
   "members": [
    "cm:npc3133:vendor202:-10587:-1272"
   ],
-  "name": "Deadwind Pass - Herble Baubbletump",
+  "name": "Darkshire - Herble Baubbletump",
+  "town": "Darkshire",
   "wx": -10586.6,
   "wy": -1272.5,
   "zone": "Deadwind Pass"
@@ -5295,7 +5603,8 @@
    "cm:npc3135:vendor171:-10515:-1312",
    "cm:npc3135:vendor333:-10515:-1312"
   ],
-  "name": "Deadwind Pass - Malissa",
+  "name": "Darkshire - Malissa",
+  "town": "Darkshire",
   "wx": -10514.6,
   "wy": -1311.5,
   "zone": "Deadwind Pass"
@@ -5312,6 +5621,7 @@
    "cm:npc3168:vendor197:329:-4764"
   ],
   "name": "Durotar - Flakk",
+  "town": "Durotar",
   "wx": 328.7,
   "wy": -4763.8,
   "zone": "Durotar"
@@ -5326,7 +5636,8 @@
   "members": [
    "cm:npc3179:trainer356:-3763:-724"
   ],
-  "name": "Wetlands - Harold Riggs",
+  "name": "Menethil Harbor - Harold Riggs",
+  "town": "Menethil Harbor",
   "wx": -3762.8,
   "wy": -723.9,
   "zone": "Wetlands"
@@ -5342,6 +5653,7 @@
    "cm:npc3184:trainer171:-798:-4892"
   ],
   "name": "Durotar - Miao'zan",
+  "town": "Durotar",
   "wx": -798.3,
   "wy": -4892.3,
   "zone": "Durotar"
@@ -5357,6 +5669,7 @@
    "cm:npc3185:trainer182:-838:-4894"
   ],
   "name": "Durotar - Mishiki",
+  "town": "Durotar",
   "wx": -838.4,
   "wy": -4894.0,
   "zone": "Durotar"
@@ -5373,6 +5686,7 @@
    "cm:npc3187:vendor197:-793:-4945"
   ],
   "name": "Durotar - Tai'tasi",
+  "town": "Durotar",
   "wx": -792.6,
   "wy": -4945.0,
   "zone": "Durotar"
@@ -5388,6 +5702,7 @@
    "cm:npc3290:trainer202:-4735:-3260"
   ],
   "name": "Loch Modan - Deek Fizzlebizz",
+  "town": "Loch Modan",
   "wx": -4734.8,
   "wy": -3260.2,
   "zone": "Loch Modan"
@@ -5402,7 +5717,8 @@
   "members": [
    "cm:npc3298:vendor185:-8354:-2734"
   ],
-  "name": "Burning Steppes - Gabrielle Chase",
+  "name": "Morgan's Vigil",
+  "town": "Morgan's Vigil",
   "wx": -8354.4,
   "wy": -2734.1,
   "zone": "Burning Steppes"
@@ -5426,6 +5742,7 @@
    "cm:npc5817:vendor333:1522:-4352"
   ],
   "name": "Orgrimmar - Shimra",
+  "town": "Orgrimmar",
   "wx": 1522.1,
   "wy": -4352.8,
   "zone": "Orgrimmar"
@@ -5441,6 +5758,7 @@
    "cm:npc3332:trainer356:2001:-4660"
   ],
   "name": "Orgrimmar - Lumak",
+  "town": "Orgrimmar",
   "wx": 2000.6,
   "wy": -4659.7,
   "zone": "Orgrimmar"
@@ -5458,6 +5776,7 @@
    "cm:npc3334:vendor333:1811:-4271"
   ],
   "name": "Orgrimmar - Rekkul",
+  "town": "Orgrimmar",
   "wx": 1811.0,
   "wy": -4270.9,
   "zone": "Orgrimmar"
@@ -5473,6 +5792,7 @@
    "cm:npc3350:vendor185:1892:-4327"
   ],
   "name": "Orgrimmar - Asoran",
+  "town": "Orgrimmar",
   "wx": 1891.6,
   "wy": -4326.8,
   "zone": "Orgrimmar"
@@ -5488,6 +5808,7 @@
    "cm:npc3357:trainer186:2030:-4706"
   ],
   "name": "Orgrimmar - Makaru",
+  "town": "Orgrimmar",
   "wx": 2029.9,
   "wy": -4706.2,
   "zone": "Orgrimmar"
@@ -5505,6 +5826,7 @@
    "cm:npc3364:vendor197:1793:-4565"
   ],
   "name": "Orgrimmar - Borya",
+  "town": "Orgrimmar",
   "wx": 1792.7,
   "wy": -4565.4,
   "zone": "Orgrimmar"
@@ -5525,6 +5847,7 @@
    "cm:npc7088:trainer393:1849:-4569"
   ],
   "name": "Orgrimmar - Kamari",
+  "town": "Orgrimmar",
   "wx": 1851.5,
   "wy": -4565.6,
   "zone": "Orgrimmar"
@@ -5547,6 +5870,7 @@
    "cm:npc3367:vendor333:1816:-4530"
   ],
   "name": "Orgrimmar - Felika",
+  "town": "Orgrimmar",
   "wx": 1816.2,
   "wy": -4530.5,
   "zone": "Orgrimmar"
@@ -5562,6 +5886,7 @@
    "cm:npc3373:trainer129:1483:-4160"
   ],
   "name": "Orgrimmar - Arnok",
+  "town": "Orgrimmar",
   "wx": 1482.7,
   "wy": -4159.9,
   "zone": "Orgrimmar"
@@ -5579,6 +5904,7 @@
    "cm:npc3400:vendor185:1779:-4488"
   ],
   "name": "Orgrimmar - Zamja",
+  "town": "Orgrimmar",
   "wx": 1775.8,
   "wy": -4487.3,
   "zone": "Orgrimmar"
@@ -5597,6 +5923,7 @@
    "cm:npc3405:vendor333:1905:-4452"
   ],
   "name": "Orgrimmar - Jandi",
+  "town": "Orgrimmar",
   "wx": 1904.9,
   "wy": -4453.9,
   "zone": "Orgrimmar"
@@ -5612,6 +5939,7 @@
    "cm:npc3411:vendor185:-188:-348"
   ],
   "name": "Stonetalon Mountains - Denni'ka",
+  "town": "Stonetalon Mountains",
   "wx": -188.4,
   "wy": -347.6,
   "zone": "Stonetalon Mountains"
@@ -5630,7 +5958,8 @@
    "cm:npc3482:vendor165:-417:-2614",
    "cm:npc3482:vendor197:-417:-2614"
   ],
-  "name": "Mulgore - Barg",
+  "name": "Crossroads - Barg",
+  "town": "Crossroads",
   "wx": -415.7,
   "wy": -2614.1,
   "zone": "Mulgore"
@@ -5648,7 +5977,8 @@
    "cm:npc3485:vendor165:-529:-2672",
    "cm:npc3485:vendor197:-529:-2672"
   ],
-  "name": "Mulgore - Kil'hala",
+  "name": "Crossroads - Kil'hala",
+  "town": "Crossroads",
   "wx": -528.9,
   "wy": -2670.5,
   "zone": "Mulgore"
@@ -5666,7 +5996,8 @@
    "cm:npc3490:vendor182:-428:-2585",
    "cm:npc3490:vendor333:-428:-2585"
   ],
-  "name": "Mulgore - Hula'mahi",
+  "name": "Crossroads - Hula'mahi",
+  "town": "Crossroads",
   "wx": -428.2,
   "wy": -2584.9,
   "zone": "Mulgore"
@@ -5683,7 +6014,8 @@
    "cm:npc3495:vendor202:-838:-3725",
    "cm:npc8738:trainer202:-837:-3730"
   ],
-  "name": "Durotar - Tinkerwiz",
+  "name": "Ratchet - Tinkerwiz",
+  "town": "Ratchet",
   "wx": -838.6,
   "wy": -3727.3,
   "zone": "Durotar"
@@ -5702,7 +6034,8 @@
    "cm:npc3499:vendor197:-1002:-3652",
    "cm:npc3499:vendor333:-1002:-3652"
   ],
-  "name": "Durotar - Jazzik",
+  "name": "Ratchet - Jazzik",
+  "town": "Ratchet",
   "wx": -1003.4,
   "wy": -3652.3,
   "zone": "Durotar"
@@ -5718,6 +6051,7 @@
    "cm:npc3523:trainer197:2165:657"
   ],
   "name": "Tirisfal Glades",
+  "town": "Tirisfal Glades",
   "wx": 2164.9,
   "wy": 656.9,
   "zone": "Tirisfal Glades"
@@ -5733,6 +6067,7 @@
    "cm:npc3530:trainer197:-329:1531"
   ],
   "name": "Silverpine Forest - Pyrewood Tailor",
+  "town": "Silverpine Forest",
   "wx": -329.0,
   "wy": 1531.2,
   "zone": "Silverpine Forest"
@@ -5747,7 +6082,8 @@
   "members": [
    "cm:npc3546:vendor185:-10947:-3369"
   ],
-  "name": "Swamp of Sorrows - Bernie Heisten",
+  "name": "Nethergarde Keep - Bernie Heisten",
+  "town": "Nethergarde Keep",
   "wx": -10946.6,
   "wy": -3369.3,
   "zone": "Swamp of Sorrows"
@@ -5766,6 +6102,7 @@
    "cm:npc3548:vendor333:2330:242"
   ],
   "name": "Western Plaguelands - Selina Weston",
+  "town": "Western Plaguelands",
   "wx": 2330.4,
   "wy": 242.5,
   "zone": "Western Plaguelands"
@@ -5782,6 +6119,7 @@
    "cm:npc6289:trainer393:2029:70"
   ],
   "name": "Western Plaguelands - Rand Rhobart",
+  "town": "Western Plaguelands",
   "wx": 2027.7,
   "wy": 73.2,
   "zone": "Western Plaguelands"
@@ -5798,7 +6136,8 @@
    "cm:npc3551:vendor171:496:1648",
    "cm:npc3551:vendor333:496:1648"
   ],
-  "name": "Silverpine Forest - Patrice Dwyer",
+  "name": "The Sepulcher - Patrice Dwyer",
+  "town": "The Sepulcher",
   "wx": 496.0,
   "wy": 1647.9,
   "zone": "Silverpine Forest"
@@ -5819,7 +6158,8 @@
    "cm:npc3557:trainer164:516:1636",
    "cm:npc6739:vendor185:511:1636"
   ],
-  "name": "Silverpine Forest - Guillaume Sorouy",
+  "name": "The Sepulcher - Guillaume Sorouy",
+  "town": "The Sepulcher",
   "wx": 524.8,
   "wy": 1633.9,
   "zone": "Silverpine Forest"
@@ -5837,6 +6177,7 @@
    "cm:npc3561:vendor333:10099:2594"
   ],
   "name": "Darnassus - Kyrai",
+  "town": "Darnassus",
   "wx": 10099.1,
   "wy": 2594.0,
   "zone": "Darnassus"
@@ -5852,6 +6193,7 @@
    "cm:npc3577:vendor185:-155:820"
   ],
   "name": "Hillsbrad Foothills - Dalaran Brewmaster",
+  "town": "Hillsbrad Foothills",
   "wx": -154.8,
   "wy": 820.2,
   "zone": "Hillsbrad Foothills"
@@ -5868,6 +6210,7 @@
    "cm:npc3604:trainer182:9773:876"
   ],
   "name": "Teldrassil - Cyndra Kindwhisper",
+  "town": "Teldrassil",
   "wx": 9770.5,
   "wy": 877.7,
   "zone": "Teldrassil"
@@ -5883,6 +6226,7 @@
    "cm:npc3605:trainer165:10153:1682"
   ],
   "name": "Teldrassil - Nadyia Maneweaver",
+  "town": "Teldrassil",
   "wx": 10153.3,
   "wy": 1682.3,
   "zone": "Teldrassil"
@@ -5898,6 +6242,7 @@
    "cm:npc3606:trainer333:10672:1946"
   ],
   "name": "Teldrassil - Alanna Raveneye",
+  "town": "Teldrassil",
   "wx": 10671.9,
   "wy": 1945.5,
   "zone": "Teldrassil"
@@ -5912,7 +6257,8 @@
   "members": [
    "cm:npc3607:trainer356:8658:970"
   ],
-  "name": "Teldrassil - Androl Oakhand",
+  "name": "Fishing Village",
+  "town": "Fishing Village",
   "wx": 8657.6,
   "wy": 969.6,
   "zone": "Teldrassil"
@@ -5931,6 +6277,7 @@
    "cm:npc6094:trainer129:9903:1000"
   ],
   "name": "Teldrassil - Byancie",
+  "town": "Teldrassil",
   "wx": 9894.1,
   "wy": 998.7,
   "zone": "Teldrassil"
@@ -5945,7 +6292,8 @@
   "members": [
    "cm:npc3621:vendor185:3580:-4384"
   ],
-  "name": "Azshara - Kurll",
+  "name": "Valormok",
+  "town": "Valormok",
   "wx": 3579.9,
   "wy": -4383.5,
   "zone": "Azshara"
@@ -5961,6 +6309,7 @@
    "cm:npc3689:vendor185:-4902:-1360"
   ],
   "name": "Thousand Needles - Laer Stepperunner",
+  "town": "Thousand Needles",
   "wx": -4901.5,
   "wy": -1360.0,
   "zone": "Thousand Needles"
@@ -5979,7 +6328,8 @@
    "cm:npc5944:vendor165:-2396:-1938",
    "cm:npc5944:vendor197:-2396:-1938"
   ],
-  "name": "Mulgore - Krulmoo Fullmoon",
+  "name": "Camp Taurajo - Krulmoo Fullmoon",
+  "town": "Camp Taurajo",
   "wx": -2398.7,
   "wy": -1932.9,
   "zone": "Mulgore"
@@ -5994,7 +6344,8 @@
   "members": [
    "cm:npc3708:vendor185:-7498:-2191"
   ],
-  "name": "Searing Gorge - Gruna",
+  "name": "Flame Crest - Gruna",
+  "town": "Flame Crest",
   "wx": -7498.1,
   "wy": -2191.4,
   "zone": "Searing Gorge"
@@ -6017,6 +6368,7 @@
    "cm:npc3779:vendor333:7122:-3978"
   ],
   "name": "Felwood - Syurana",
+  "town": "Felwood",
   "wx": 7122.5,
   "wy": -3977.7,
   "zone": "Felwood"
@@ -6032,6 +6384,7 @@
    "cm:npc3881:vendor185:306:-4666"
   ],
   "name": "Durotar - Grimtak",
+  "town": "Durotar",
   "wx": 305.7,
   "wy": -4665.9,
   "zone": "Durotar"
@@ -6047,6 +6400,7 @@
    "cm:npc3882:vendor185:-560:-4217"
   ],
   "name": "Durotar - Zlagk",
+  "town": "Durotar",
   "wx": -560.1,
   "wy": -4217.2,
   "zone": "Durotar"
@@ -6062,6 +6416,7 @@
    "cm:npc3883:vendor185:-2941:-246"
   ],
   "name": "Mulgore - Moodan Sungrain",
+  "town": "Mulgore",
   "wx": -2940.8,
   "wy": -246.0,
   "zone": "Mulgore"
@@ -6077,6 +6432,7 @@
    "cm:npc3884:vendor185:-2379:-399"
   ],
   "name": "Mulgore - Jhawna Oatwind",
+  "town": "Mulgore",
   "wx": -2379.0,
   "wy": -399.3,
   "zone": "Mulgore"
@@ -6092,7 +6448,8 @@
    "cm:npc3934:vendor185:-407:-2645",
    "cm:npc5871:vendor185:-393:-2642"
   ],
-  "name": "Mulgore - Innkeeper Boorand Plainswind",
+  "name": "Crossroads - Innkeeper Boorand Plainswind",
+  "town": "Crossroads",
   "wx": -400.2,
   "wy": -2643.3,
   "zone": "Mulgore"
@@ -6108,6 +6465,7 @@
    "cm:npc3937:vendor185:-9468:62"
   ],
   "name": "Elwynn Forest - Kira Songshine",
+  "town": "Elwynn Forest",
   "wx": -9468.4,
   "wy": 61.7,
   "zone": "Elwynn Forest"
@@ -6129,7 +6487,8 @@
    "cm:npc3954:vendor202:2670:-325",
    "cm:npc3954:vendor333:2670:-325"
   ],
-  "name": "Stonetalon Mountains - Dalria",
+  "name": "Astranaar - Dalria",
+  "town": "Astranaar",
   "wx": 2669.6,
   "wy": -325.3,
   "zone": "Stonetalon Mountains"
@@ -6152,6 +6511,7 @@
    "cm:npc3955:vendor333:2094:-1153"
   ],
   "name": "Stonetalon Mountains - Shandrina",
+  "town": "Stonetalon Mountains",
   "wx": 2094.2,
   "wy": -1153.4,
   "zone": "Stonetalon Mountains"
@@ -6171,6 +6531,7 @@
    "cm:npc3965:trainer182:2091:-1223"
   ],
   "name": "Stonetalon Mountains - Cylania Rootstalker",
+  "town": "Stonetalon Mountains",
   "wx": 2095.5,
   "wy": -1230.1,
   "zone": "Stonetalon Mountains"
@@ -6187,7 +6548,8 @@
    "cm:npc3958:vendor165:2757:-306",
    "cm:npc3958:vendor197:2757:-306"
   ],
-  "name": "Stonetalon Mountains - Lardan",
+  "name": "Astranaar - Lardan",
+  "town": "Astranaar",
   "wx": 2757.3,
   "wy": -306.5,
   "zone": "Stonetalon Mountains"
@@ -6202,7 +6564,8 @@
   "members": [
    "cm:npc3959:vendor185:2755:-442"
   ],
-  "name": "Stonetalon Mountains - Nantar",
+  "name": "Astranaar - Nantar",
+  "town": "Astranaar",
   "wx": 2754.8,
   "wy": -441.9,
   "zone": "Stonetalon Mountains"
@@ -6217,7 +6580,8 @@
   "members": [
    "cm:npc3961:vendor185:2752:-412"
   ],
-  "name": "Stonetalon Mountains - Maliynn",
+  "name": "Astranaar - Maliynn",
+  "town": "Astranaar",
   "wx": 2751.8,
   "wy": -412.0,
   "zone": "Stonetalon Mountains"
@@ -6232,7 +6596,8 @@
   "members": [
    "cm:npc3962:vendor185:2718:-310"
   ],
-  "name": "Stonetalon Mountains - Haljan Oakheart",
+  "name": "Astranaar - Haljan Oakheart",
+  "town": "Astranaar",
   "wx": 2717.7,
   "wy": -309.7,
   "zone": "Stonetalon Mountains"
@@ -6247,7 +6612,8 @@
   "members": [
    "cm:npc3967:trainer165:2670:-375"
   ],
-  "name": "Stonetalon Mountains - Aayndia Floralwind",
+  "name": "Astranaar - Aayndia Floralwind",
+  "town": "Astranaar",
   "wx": 2670.3,
   "wy": -374.7,
   "zone": "Stonetalon Mountains"
@@ -6264,7 +6630,8 @@
    "cm:npc3969:vendor171:2772:-404",
    "cm:npc3969:vendor333:2772:-404"
   ],
-  "name": "Stonetalon Mountains - Fahran Silentblade",
+  "name": "Astranaar - Fahran Silentblade",
+  "town": "Astranaar",
   "wx": 2771.8,
   "wy": -404.3,
   "zone": "Stonetalon Mountains"
@@ -6279,7 +6646,8 @@
   "members": [
    "cm:npc4082:vendor185:1006:1006"
   ],
-  "name": "Stonetalon Mountains - Grawnal",
+  "name": "Sun Rock Retreat - Grawnal",
+  "town": "Sun Rock Retreat",
   "wx": 1006.4,
   "wy": 1005.5,
   "zone": "Stonetalon Mountains"
@@ -6295,7 +6663,8 @@
    "cm:npc4083:vendor171:911:921",
    "cm:npc4083:vendor333:911:921"
   ],
-  "name": "Stonetalon Mountains - Jeeda",
+  "name": "Sun Rock Retreat - Jeeda",
+  "town": "Sun Rock Retreat",
   "wx": 911.1,
   "wy": 920.7,
   "zone": "Stonetalon Mountains"
@@ -6310,7 +6679,8 @@
   "members": [
    "cm:npc4084:vendor185:2716:1513"
   ],
-  "name": "Stonetalon Mountains - Chylina",
+  "name": "Stonetalon Peak - Chylina",
+  "town": "Stonetalon Peak",
   "wx": 2715.9,
   "wy": 1513.0,
   "zone": "Stonetalon Mountains"
@@ -6326,6 +6696,7 @@
    "cm:npc4156:trainer356:9838:2432"
   ],
   "name": "Darnassus - Astaia",
+  "town": "Darnassus",
   "wx": 9838.5,
   "wy": 2431.6,
   "zone": "Darnassus"
@@ -6341,6 +6712,7 @@
    "cm:npc4167:vendor185:10126:2582"
   ],
   "name": "Darnassus - Dendrythis",
+  "town": "Darnassus",
   "wx": 10126.0,
   "wy": 2582.5,
   "zone": "Darnassus"
@@ -6356,6 +6728,7 @@
    "cm:npc4169:vendor185:9733:2255"
   ],
   "name": "Darnassus - Jaeana",
+  "town": "Darnassus",
   "wx": 9732.6,
   "wy": 2255.2,
   "zone": "Darnassus"
@@ -6371,6 +6744,7 @@
    "cm:npc4170:vendor185:9864:2253"
   ],
   "name": "Darnassus - Ellandrieth",
+  "town": "Darnassus",
   "wx": 9864.5,
   "wy": 2253.3,
   "zone": "Darnassus"
@@ -6387,6 +6761,7 @@
    "cm:npc4241:vendor185:9918:2190"
   ],
   "name": "Darnassus - Fyrenna",
+  "town": "Darnassus",
   "wx": 9919.4,
   "wy": 2197.4,
   "zone": "Darnassus"
@@ -6401,7 +6776,8 @@
   "members": [
    "cm:npc4182:vendor185:6565:489"
   ],
-  "name": "Felwood - Dalmond",
+  "name": "Auberdine - Dalmond",
+  "town": "Auberdine",
   "wx": 6565.0,
   "wy": 488.9,
   "zone": "Felwood"
@@ -6416,7 +6792,8 @@
   "members": [
    "cm:npc4190:vendor185:6386:524"
   ],
-  "name": "Felwood - Kyndri",
+  "name": "Auberdine - Kyndri",
+  "town": "Auberdine",
   "wx": 6385.8,
   "wy": 524.5,
   "zone": "Felwood"
@@ -6431,7 +6808,8 @@
   "members": [
    "cm:npc4191:vendor185:6429:510"
   ],
-  "name": "Felwood - Allyndia",
+  "name": "Auberdine - Allyndia",
+  "town": "Auberdine",
   "wx": 6428.8,
   "wy": 510.3,
   "zone": "Felwood"
@@ -6446,7 +6824,8 @@
   "members": [
    "cm:npc4192:vendor185:6416:529"
   ],
-  "name": "Felwood - Taldan",
+  "name": "Auberdine - Taldan",
+  "town": "Auberdine",
   "wx": 6416.0,
   "wy": 529.1,
   "zone": "Felwood"
@@ -6466,6 +6845,7 @@
    "cm:npc4195:vendor185:4987:80"
   ],
   "name": "Felwood - Tiyani",
+  "town": "Felwood",
   "wx": 4996.6,
   "wy": 74.3,
   "zone": "Felwood"
@@ -6484,6 +6864,7 @@
    "cm:npc4216:vendor333:9751:2425"
   ],
   "name": "Darnassus - Firodren Mooncaller",
+  "town": "Darnassus",
   "wx": 9753.1,
   "wy": 2426.3,
   "zone": "Darnassus"
@@ -6501,6 +6882,7 @@
    "cm:npc4223:vendor185:10086:2425"
   ],
   "name": "Darnassus - Alegorn",
+  "town": "Darnassus",
   "wx": 10086.7,
   "wy": 2422.9,
   "zone": "Darnassus"
@@ -6516,6 +6898,7 @@
    "cm:npc4211:trainer129:10152:2391"
   ],
   "name": "Darnassus - Dannelor",
+  "town": "Darnassus",
   "wx": 10152.1,
   "wy": 2391.1,
   "zone": "Darnassus"
@@ -6538,6 +6921,7 @@
    "cm:npc4229:vendor333:10114:2293"
   ],
   "name": "Darnassus - Mythrin'dir",
+  "town": "Darnassus",
   "wx": 10113.6,
   "wy": 2293.2,
   "zone": "Darnassus"
@@ -6553,6 +6937,7 @@
    "cm:npc4254:trainer186:-4708:-1109"
   ],
   "name": "Ironforge - Geofram Bouldertoe",
+  "town": "Ironforge",
   "wx": -4708.0,
   "wy": -1108.9,
   "zone": "Ironforge"
@@ -6570,6 +6955,7 @@
    "cm:npc6286:trainer185:9751:906"
   ],
   "name": "Teldrassil - Zarrin",
+  "town": "Teldrassil",
   "wx": 9751.7,
   "wy": 903.9,
   "zone": "Teldrassil"
@@ -6585,6 +6971,7 @@
    "cm:npc4453:vendor202:-6229:-3872"
   ],
   "name": "Thousand Needles - Wizzle Brassbolts",
+  "town": "Thousand Needles",
   "wx": -6228.9,
   "wy": -3871.6,
   "zone": "Thousand Needles"
@@ -6602,6 +6989,7 @@
    "cm:npc4553:vendor185:1602:275"
   ],
   "name": "Undercity - Eunice Burch",
+  "town": "Undercity",
   "wx": 1598.2,
   "wy": 275.9,
   "zone": "Undercity"
@@ -6625,6 +7013,7 @@
    "cm:npc4775:vendor333:1554:258"
   ],
   "name": "Undercity - Felicia Doan",
+  "town": "Undercity",
   "wx": 1554.8,
   "wy": 256.9,
   "zone": "Undercity"
@@ -6640,6 +7029,7 @@
    "cm:npc4555:vendor185:1565:210"
   ],
   "name": "Undercity - Eleanor Rusk",
+  "town": "Undercity",
   "wx": 1564.8,
   "wy": 209.6,
   "zone": "Undercity"
@@ -6662,6 +7052,7 @@
    "cm:npc4561:vendor333:1639:259"
   ],
   "name": "Undercity - Daniel Bartlett",
+  "town": "Undercity",
   "wx": 1638.7,
   "wy": 258.7,
   "zone": "Undercity"
@@ -6677,6 +7068,7 @@
    "cm:npc4571:vendor185:1707:174"
   ],
   "name": "Undercity - Morley Bates",
+  "town": "Undercity",
   "wx": 1706.9,
   "wy": 173.5,
   "zone": "Undercity"
@@ -6692,6 +7084,7 @@
    "cm:npc4573:trainer356:1678:99"
   ],
   "name": "Undercity - Armand Cromwell",
+  "town": "Undercity",
   "wx": 1677.8,
   "wy": 99.0,
   "zone": "Undercity"
@@ -6707,6 +7100,7 @@
    "cm:npc4578:trainer197:1737:42"
   ],
   "name": "Undercity - Josephine Lister",
+  "town": "Undercity",
   "wx": 1736.6,
   "wy": 41.9,
   "zone": "Undercity"
@@ -6724,6 +7118,7 @@
    "cm:npc4585:vendor333:1550:152"
   ],
   "name": "Undercity - Ezekiel Graves",
+  "town": "Undercity",
   "wx": 1550.3,
   "wy": 151.7,
   "zone": "Undercity"
@@ -6739,6 +7134,7 @@
    "cm:npc4591:trainer129:1525:171"
   ],
   "name": "Undercity - Mary Edras",
+  "town": "Undercity",
   "wx": 1525.0,
   "wy": 171.4,
   "zone": "Undercity"
@@ -6754,6 +7150,7 @@
    "cm:npc4598:trainer186:1638:336"
   ],
   "name": "Undercity - Brom Killian",
+  "town": "Undercity",
   "wx": 1638.2,
   "wy": 335.6,
   "zone": "Undercity"
@@ -6772,6 +7169,7 @@
    "cm:npc4610:vendor333:1400:377"
   ],
   "name": "Undercity - Doctor Marsh",
+  "town": "Undercity",
   "wx": 1400.2,
   "wy": 379.0,
   "zone": "Undercity"
@@ -6790,6 +7188,7 @@
    "cm:npc4615:vendor333:1565:348"
   ],
   "name": "Undercity - Martha Alliestar",
+  "town": "Undercity",
   "wx": 1563.8,
   "wy": 349.9,
   "zone": "Undercity"
@@ -6804,7 +7203,8 @@
   "members": [
    "cm:npc4782:vendor185:381:-2128"
   ],
-  "name": "Hillsbrad Foothills - Truk Wildbeard",
+  "name": "Aerie Peak - Truk Wildbeard",
+  "town": "Aerie Peak",
   "wx": 380.8,
   "wy": -2128.1,
   "zone": "Hillsbrad Foothills"
@@ -6819,7 +7219,8 @@
   "members": [
    "cm:npc4875:vendor185:-5468:-2433"
   ],
-  "name": "Thousand Needles - Turhaw",
+  "name": "Freewind Post - Turhaw",
+  "town": "Freewind Post",
   "wx": -5467.5,
   "wy": -2432.6,
   "zone": "Thousand Needles"
@@ -6835,7 +7236,8 @@
    "cm:npc4878:vendor171:-5456:-2420",
    "cm:npc4878:vendor333:-5456:-2420"
   ],
-  "name": "Thousand Needles - Montarr",
+  "name": "Freewind Post - Montarr",
+  "town": "Freewind Post",
   "wx": -5456.4,
   "wy": -2419.9,
   "zone": "Thousand Needles"
@@ -6850,7 +7252,8 @@
   "members": [
    "cm:npc4879:vendor185:-3117:-2902"
   ],
-  "name": "Mulgore - Ogg'marr",
+  "name": "Brackenwall Village - Ogg'marr",
+  "town": "Brackenwall Village",
   "wx": -3117.4,
   "wy": -2902.0,
   "zone": "Mulgore"
@@ -6866,7 +7269,8 @@
    "cm:npc4893:vendor185:-3616:-4475",
    "cm:npc6272:vendor185:-3616:-4471"
   ],
-  "name": "Dustwallow Marsh - Bartender Lillian",
+  "name": "Theramore - Bartender Lillian",
+  "town": "Theramore",
   "wx": -3615.9,
   "wy": -4473.0,
   "zone": "Dustwallow Marsh"
@@ -6881,7 +7285,8 @@
   "members": [
    "cm:npc4896:vendor185:-3844:-4516"
   ],
-  "name": "Dustwallow Marsh - Charity Mipsy",
+  "name": "Theramore - Charity Mipsy",
+  "town": "Theramore",
   "wx": -3843.5,
   "wy": -4516.1,
   "zone": "Dustwallow Marsh"
@@ -6903,7 +7308,8 @@
    "cm:npc4897:vendor202:-3834:-4463",
    "cm:npc4897:vendor333:-3834:-4463"
   ],
-  "name": "Dustwallow Marsh - Helenia Olden",
+  "name": "Theramore - Helenia Olden",
+  "town": "Theramore",
   "wx": -3834.5,
   "wy": -4462.9,
   "zone": "Dustwallow Marsh"
@@ -6922,7 +7328,8 @@
    "cm:npc4899:vendor333:-3702:-4339",
    "cm:npc4900:trainer171:-3701:-4332"
   ],
-  "name": "Dustwallow Marsh - Alchemist Narett",
+  "name": "Theramore - Alchemist Narett",
+  "town": "Theramore",
   "wx": -3700.6,
   "wy": -4336.7,
   "zone": "Dustwallow Marsh"
@@ -6937,7 +7344,8 @@
   "members": [
    "cm:npc491:vendor185:-10501:1022"
   ],
-  "name": "Westfall - Quartermaster Lewis",
+  "name": "Sentinel Hill - Quartermaster Lewis",
+  "town": "Sentinel Hill",
   "wx": -10500.6,
   "wy": 1021.6,
   "zone": "Westfall"
@@ -6953,6 +7361,7 @@
    "cm:npc4981:vendor185:-8847:570"
   ],
   "name": "Stormwind City - Ben Trias",
+  "town": "Stormwind City",
   "wx": -8847.3,
   "wy": 570.0,
   "zone": "Stormwind City"
@@ -6975,6 +7384,7 @@
    "cm:npc5101:vendor185:-4962:-1024"
   ],
   "name": "Ironforge - Bryllia Ironbrand",
+  "town": "Ironforge",
   "wx": -4958.6,
   "wy": -1016.2,
   "zone": "Ironforge"
@@ -6993,6 +7403,7 @@
    "cm:npc5112:vendor185:-4842:-861"
   ],
   "name": "Ironforge - Gwenna Firebrew",
+  "town": "Ironforge",
   "wx": -4841.5,
   "wy": -859.0,
   "zone": "Ironforge"
@@ -7012,6 +7423,7 @@
    "cm:npc5150:trainer129:-4877:-1149"
   ],
   "name": "Ironforge - Nissa Firestone",
+  "town": "Ironforge",
   "wx": -4881.5,
   "wy": -1150.4,
   "zone": "Ironforge"
@@ -7029,6 +7441,7 @@
    "cm:npc5570:vendor129:-4975:-1287"
   ],
   "name": "Ironforge - Bruuk Barleybeard",
+  "town": "Ironforge",
   "wx": -4971.1,
   "wy": -1285.5,
   "zone": "Ironforge"
@@ -7046,6 +7459,7 @@
    "cm:npc5160:vendor185:-4766:-1187"
   ],
   "name": "Ironforge - Daryl Riknussun",
+  "town": "Ironforge",
   "wx": -4764.8,
   "wy": -1187.5,
   "zone": "Ironforge"
@@ -7061,6 +7475,7 @@
    "cm:npc5161:trainer356:-4606:-1094"
   ],
   "name": "Ironforge - Grimnur Stonebrand",
+  "town": "Ironforge",
   "wx": -4605.7,
   "wy": -1093.6,
   "zone": "Ironforge"
@@ -7083,6 +7498,7 @@
    "cm:npc5163:vendor333:-4711:-1080"
   ],
   "name": "Ironforge - Burbik Gearspanner",
+  "town": "Ironforge",
   "wx": -4711.1,
   "wy": -1080.5,
   "zone": "Ironforge"
@@ -7100,6 +7516,7 @@
    "cm:npc5169:vendor333:-4642:-1132"
   ],
   "name": "Ironforge - Tynnus Venomsprout",
+  "town": "Ironforge",
   "wx": -4641.6,
   "wy": -1132.2,
   "zone": "Ironforge"
@@ -7117,6 +7534,7 @@
    "cm:npc5483:vendor185:-8608:358"
   ],
   "name": "Stormwind City - Stephen Ryback",
+  "town": "Stormwind City",
   "wx": -8609.2,
   "wy": 360.5,
   "zone": "Stormwind City"
@@ -7132,6 +7550,7 @@
    "cm:npc5493:trainer356:-8803:768"
   ],
   "name": "Stormwind City - Arnold Leland",
+  "town": "Stormwind City",
   "wx": -8802.6,
   "wy": 767.5,
   "zone": "Stormwind City"
@@ -7147,6 +7566,7 @@
    "cm:npc5502:trainer182:-8721:1176"
   ],
   "name": "Stormwind City - Shylamiir",
+  "town": "Stormwind City",
   "wx": -8721.0,
   "wy": 1175.5,
   "zone": "Stormwind City"
@@ -7162,6 +7582,7 @@
    "cm:npc5513:trainer186:-8434:693"
   ],
   "name": "Stormwind City - Gelman Stonehand",
+  "town": "Stormwind City",
   "wx": -8434.0,
   "wy": 693.4,
   "zone": "Stormwind City"
@@ -7177,6 +7598,7 @@
    "cm:npc5566:trainer182:-8970:780"
   ],
   "name": "Stormwind City - Tannysa",
+  "town": "Stormwind City",
   "wx": -8970.0,
   "wy": 779.6,
   "zone": "Stormwind City"
@@ -7192,6 +7614,7 @@
    "cm:npc5567:trainer197:-8959:816"
   ],
   "name": "Stormwind City - Sellandus",
+  "town": "Stormwind City",
   "wx": -8958.8,
   "wy": 816.4,
   "zone": "Stormwind City"
@@ -7208,7 +7631,8 @@
    "cm:npc5594:vendor171:-7115:-3730",
    "cm:npc5594:vendor333:-7115:-3730"
   ],
-  "name": "Tanaris - Alchemist Pestlezugg",
+  "name": "Gadgetzan - Alchemist Pestlezugg",
+  "town": "Gadgetzan",
   "wx": -7115.3,
   "wy": -3729.9,
   "zone": "Tanaris"
@@ -7226,6 +7650,7 @@
    "cm:npc6929:vendor185:1634:-4439"
   ],
   "name": "Orgrimmar - Barkeep Morag",
+  "town": "Orgrimmar",
   "wx": 1638.5,
   "wy": -4444.5,
   "zone": "Orgrimmar"
@@ -7242,6 +7667,7 @@
    "cm:npc5695:trainer333:2284:242"
   ],
   "name": "Western Plaguelands - Vance Undergloom",
+  "town": "Western Plaguelands",
   "wx": 2276.8,
   "wy": 243.5,
   "zone": "Western Plaguelands"
@@ -7257,6 +7683,7 @@
    "cm:npc5690:trainer356:2302:-2"
   ],
   "name": "Western Plaguelands - Clyde Kellen",
+  "town": "Western Plaguelands",
   "wx": 2301.5,
   "wy": -1.9,
   "zone": "Western Plaguelands"
@@ -7271,7 +7698,8 @@
   "members": [
    "cm:npc5757:vendor333:244:1643"
   ],
-  "name": "Silverpine Forest - Lilly",
+  "name": "The Sepulcher - Lilly",
+  "town": "The Sepulcher",
   "wx": 243.8,
   "wy": 1643.3,
   "zone": "Silverpine Forest"
@@ -7287,6 +7715,7 @@
    "cm:npc5758:vendor333:-635:1187"
   ],
   "name": "Silverpine Forest - Leo Sarn",
+  "town": "Silverpine Forest",
   "wx": -635.2,
   "wy": 1186.7,
   "zone": "Silverpine Forest"
@@ -7302,6 +7731,7 @@
    "cm:npc5759:trainer129:2246:240"
   ],
   "name": "Western Plaguelands - Nurse Neela",
+  "town": "Western Plaguelands",
   "wx": 2246.1,
   "wy": 239.8,
   "zone": "Western Plaguelands"
@@ -7320,6 +7750,7 @@
    "cm:npc5784:trainer165:-810:-2035"
   ],
   "name": "Mulgore - Waldor",
+  "town": "Mulgore",
   "wx": -801.8,
   "wy": -2029.6,
   "zone": "Mulgore"
@@ -7334,7 +7765,8 @@
   "members": [
    "cm:npc5814:vendor185:-12434:212"
   ],
-  "name": "Stranglethorn Vale - Innkeeper Thulbek",
+  "name": "Grom'gol - Innkeeper Thulbek",
+  "town": "Grom'gol",
   "wx": -12434.4,
   "wy": 211.6,
   "zone": "Stranglethorn Vale"
@@ -7350,6 +7782,7 @@
    "cm:npc5848:vendor129:-4083:-2402"
   ],
   "name": "Thousand Needles - Malgin Barleybrew",
+  "town": "Thousand Needles",
   "wx": -4082.7,
   "wy": -2402.4,
   "zone": "Thousand Needles"
@@ -7365,6 +7798,7 @@
    "cm:npc5938:trainer356:-2350:-239"
   ],
   "name": "Desolace - Uthan Stillwater",
+  "town": "Desolace",
   "wx": -2350.5,
   "wy": -238.7,
   "zone": "Desolace"
@@ -7381,6 +7815,7 @@
    "cm:npc6747:vendor185:-2365:-347"
   ],
   "name": "Mulgore - Vira Younghoof",
+  "town": "Mulgore",
   "wx": -2361.2,
   "wy": -352.0,
   "zone": "Mulgore"
@@ -7396,6 +7831,7 @@
    "cm:npc5941:trainer356:-1068:-4778"
   ],
   "name": "Durotar - Lau'Tiki",
+  "town": "Durotar",
   "wx": -1067.9,
   "wy": -4778.1,
   "zone": "Durotar"
@@ -7411,6 +7847,7 @@
    "cm:npc5943:trainer129:330:-4827"
   ],
   "name": "Durotar - Rawrk",
+  "town": "Durotar",
   "wx": 330.4,
   "wy": -4826.9,
   "zone": "Durotar"
@@ -7426,6 +7863,7 @@
    "cm:npc6091:vendor185:10450:780"
   ],
   "name": "Teldrassil - Dellylah",
+  "town": "Teldrassil",
   "wx": 10450.2,
   "wy": 779.9,
   "zone": "Teldrassil"
@@ -7441,6 +7879,7 @@
    "cm:npc6287:trainer393:10136:1672"
   ],
   "name": "Teldrassil - Radnaal Maneweaver",
+  "town": "Teldrassil",
   "wx": 10135.7,
   "wy": 1671.5,
   "zone": "Teldrassil"
@@ -7456,6 +7895,7 @@
    "cm:npc6288:trainer393:2086:-1182"
   ],
   "name": "Stonetalon Mountains - Jayla",
+  "town": "Stonetalon Mountains",
   "wx": 2086.5,
   "wy": -1182.1,
   "zone": "Stonetalon Mountains"
@@ -7470,7 +7910,8 @@
   "members": [
    "cm:npc6387:trainer393:-2380:-1944"
   ],
-  "name": "Mulgore - Dranh",
+  "name": "Camp Taurajo - Dranh",
+  "town": "Camp Taurajo",
   "wx": -2380.1,
   "wy": -1944.5,
   "zone": "Mulgore"
@@ -7486,6 +7927,7 @@
    "cm:npc6495:vendor185:-6203:-3955"
   ],
   "name": "Thousand Needles - Riznek",
+  "town": "Thousand Needles",
   "wx": -6203.1,
   "wy": -3954.7,
   "zone": "Thousand Needles"
@@ -7502,7 +7944,8 @@
    "cm:npc6567:vendor165:-3112:-2820",
    "cm:npc6567:vendor197:-3112:-2820"
   ],
-  "name": "Mulgore - Ghok'kah",
+  "name": "Brackenwall Village - Ghok'kah",
+  "town": "Brackenwall Village",
   "wx": -3112.5,
   "wy": -2820.1,
   "zone": "Mulgore"
@@ -7519,7 +7962,8 @@
    "cm:npc6568:vendor165:-7134:-3739",
    "cm:npc6568:vendor197:-7134:-3739"
   ],
-  "name": "Tanaris - Vizzklick",
+  "name": "Gadgetzan - Vizzklick",
+  "town": "Gadgetzan",
   "wx": -7133.5,
   "wy": -3738.6,
   "zone": "Tanaris"
@@ -7536,7 +7980,8 @@
    "cm:npc6574:vendor165:-1008:-3484",
    "cm:npc6574:vendor197:-1008:-3484"
   ],
-  "name": "Arathi Highlands - Jun'ha",
+  "name": "Hammerfall - Jun'ha",
+  "town": "Hammerfall",
   "wx": -1008.1,
   "wy": -3483.5,
   "zone": "Arathi Highlands"
@@ -7553,7 +7998,8 @@
    "cm:npc6576:vendor165:-4496:-741",
    "cm:npc6576:vendor197:-4496:-741"
   ],
-  "name": "Thousand Needles - Brienna Starglow",
+  "name": "Thalanaar - Brienna Starglow",
+  "town": "Thalanaar",
   "wx": -4495.8,
   "wy": -740.7,
   "zone": "Thousand Needles"
@@ -7570,6 +8016,7 @@
    "cm:npc66:vendor197:-9494:84"
   ],
   "name": "Elwynn Forest - Tharynn Bouden",
+  "town": "Elwynn Forest",
   "wx": -9494.1,
   "wy": 83.9,
   "zone": "Elwynn Forest"
@@ -7585,6 +8032,7 @@
    "cm:npc6730:vendor202:-6252:-3851"
   ],
   "name": "Thousand Needles - Jinky Twizzlefixxit",
+  "town": "Thousand Needles",
   "wx": -6251.8,
   "wy": -3851.1,
   "zone": "Thousand Needles"
@@ -7602,6 +8050,7 @@
    "cm:npc6731:vendor197:2365:649"
   ],
   "name": "Stonetalon Mountains - Harlown Darkweave",
+  "town": "Stonetalon Mountains",
   "wx": 2365.0,
   "wy": 649.0,
   "zone": "Stonetalon Mountains"
@@ -7617,6 +8066,7 @@
    "cm:npc6735:vendor185:10128:2225"
   ],
   "name": "Darnassus - Innkeeper Saelienne",
+  "town": "Darnassus",
   "wx": 10127.9,
   "wy": 2224.8,
   "zone": "Darnassus"
@@ -7632,6 +8082,7 @@
    "cm:npc6736:vendor185:9802:983"
   ],
   "name": "Teldrassil - Innkeeper Keldamyr",
+  "town": "Teldrassil",
   "wx": 9802.2,
   "wy": 982.6,
   "zone": "Teldrassil"
@@ -7646,7 +8097,8 @@
   "members": [
    "cm:npc6737:vendor185:6406:515"
   ],
-  "name": "Felwood - Innkeeper Shaussiy",
+  "name": "Auberdine - Innkeeper Shaussiy",
+  "town": "Auberdine",
   "wx": 6406.5,
   "wy": 515.4,
   "zone": "Felwood"
@@ -7661,7 +8113,8 @@
   "members": [
    "cm:npc6738:vendor185:2781:-433"
   ],
-  "name": "Stonetalon Mountains - Innkeeper Kimlya",
+  "name": "Astranaar - Innkeeper Kimlya",
+  "town": "Astranaar",
   "wx": 2781.2,
   "wy": -433.0,
   "zone": "Stonetalon Mountains"
@@ -7677,6 +8130,7 @@
    "cm:npc6740:vendor185:-8868:674"
   ],
   "name": "Stormwind City - Innkeeper Allison",
+  "town": "Stormwind City",
   "wx": -8867.8,
   "wy": 673.7,
   "zone": "Stormwind City"
@@ -7692,6 +8146,7 @@
    "cm:npc6741:vendor185:1635:223"
   ],
   "name": "Undercity - Innkeeper Norman",
+  "town": "Undercity",
   "wx": 1635.4,
   "wy": 223.3,
   "zone": "Undercity"
@@ -7707,6 +8162,7 @@
    "cm:npc6746:vendor185:-1300:38"
   ],
   "name": "Thunder Bluff - Innkeeper Pala",
+  "town": "Thunder Bluff",
   "wx": -1300.3,
   "wy": 38.5,
   "zone": "Thunder Bluff"
@@ -7725,6 +8181,7 @@
    "cm:npc6779:vendor333:14:-1628"
   ],
   "name": "Alterac Mountains - Smudge Thunderwood",
+  "town": "Alterac Mountains",
   "wx": 12.7,
   "wy": -1626.8,
   "zone": "Alterac Mountains"
@@ -7739,7 +8196,8 @@
   "members": [
    "cm:npc6791:vendor185:-1050:-3665"
   ],
-  "name": "Durotar - Innkeeper Wiley",
+  "name": "Ratchet - Innkeeper Wiley",
+  "town": "Ratchet",
   "wx": -1050.0,
   "wy": -3664.8,
   "zone": "Durotar"
@@ -7755,6 +8213,7 @@
    "cm:npc6928:vendor185:340:-4686"
   ],
   "name": "Durotar - Innkeeper Grosk",
+  "town": "Durotar",
   "wx": 340.4,
   "wy": -4686.3,
   "zone": "Durotar"
@@ -7780,7 +8239,8 @@
    "cm:npc989:vendor202:-10487:-3250",
    "cm:npc989:vendor333:-10487:-3250"
   ],
-  "name": "Swamp of Sorrows - Banalash",
+  "name": "Stonard - Banalash",
+  "town": "Stonard",
   "wx": -10487.8,
   "wy": -3254.2,
   "zone": "Swamp of Sorrows"
@@ -7796,6 +8256,7 @@
    "cm:npc734:vendor185:-11296:-201"
   ],
   "name": "Duskwood - Corporal Bluth",
+  "town": "Duskwood",
   "wx": -11295.8,
   "wy": -201.3,
   "zone": "Duskwood"
@@ -7810,7 +8271,8 @@
   "members": [
    "cm:npc7406:trainer202:-14417:411"
   ],
-  "name": "Stranglethorn Vale - Oglethorpe Obnoticus",
+  "name": "Booty Bay - Oglethorpe Obnoticus",
+  "town": "Booty Bay",
   "wx": -14417.0,
   "wy": 411.3,
   "zone": "Stranglethorn Vale"
@@ -7825,7 +8287,8 @@
   "members": [
    "cm:npc7485:vendor185:-12414:166"
   ],
-  "name": "Stranglethorn Vale - Nargatt",
+  "name": "Grom'gol - Nargatt",
+  "town": "Grom'gol",
   "wx": -12414.0,
   "wy": 166.2,
   "zone": "Stranglethorn Vale"
@@ -7840,7 +8303,8 @@
   "members": [
    "cm:npc7714:vendor185:-2376:-1996"
   ],
-  "name": "Mulgore - Innkeeper Byula",
+  "name": "Camp Taurajo - Innkeeper Byula",
+  "town": "Camp Taurajo",
   "wx": -2376.3,
   "wy": -1995.7,
   "zone": "Mulgore"
@@ -7855,7 +8319,8 @@
   "members": [
    "cm:npc7731:vendor185:894:928"
   ],
-  "name": "Stonetalon Mountains - Innkeeper Jayka",
+  "name": "Sun Rock Retreat - Innkeeper Jayka",
+  "town": "Sun Rock Retreat",
   "wx": 893.7,
   "wy": 927.9,
   "zone": "Stonetalon Mountains"
@@ -7872,7 +8337,8 @@
    "cm:npc8125:vendor185:-7168:-3850",
    "cm:npc8736:trainer202:-7150:-3830"
   ],
-  "name": "Tanaris - Buzzek Bracketswing",
+  "name": "Gadgetzan - Buzzek Bracketswing",
+  "town": "Gadgetzan",
   "wx": -7159.2,
   "wy": -3840.7,
   "zone": "Tanaris"
@@ -7887,7 +8353,8 @@
   "members": [
    "cm:npc7736:vendor185:-4382:3289"
   ],
-  "name": "Feralas - Innkeeper Shyria",
+  "name": "Feathermoon - Innkeeper Shyria",
+  "town": "Feathermoon",
   "wx": -4381.6,
   "wy": 3289.4,
   "zone": "Feralas"
@@ -7902,7 +8369,8 @@
   "members": [
    "cm:npc7737:vendor185:-4460:243"
   ],
-  "name": "Feralas - Innkeeper Greul",
+  "name": "Camp Mojache - Innkeeper Greul",
+  "town": "Camp Mojache",
   "wx": -4460.1,
   "wy": 242.7,
   "zone": "Feralas"
@@ -7917,7 +8385,8 @@
   "members": [
    "cm:npc7744:vendor185:400:-2120"
   ],
-  "name": "Hillsbrad Foothills - Innkeeper Thulfram",
+  "name": "Aerie Peak - Innkeeper Thulfram",
+  "town": "Aerie Peak",
   "wx": 399.7,
   "wy": -2119.7,
   "zone": "Hillsbrad Foothills"
@@ -7936,7 +8405,8 @@
    "cm:npc777:vendor333:-9260:-2203",
    "cm:npc791:vendor185:-9260:-2195"
   ],
-  "name": "Redridge Mountains - Amy Davenport",
+  "name": "Lakeshire - Amy Davenport",
+  "town": "Lakeshire",
   "wx": -9260.2,
   "wy": -2201.6,
   "zone": "Redridge Mountains"
@@ -7953,7 +8423,8 @@
    "cm:npc7852:vendor165:-4345:3313",
    "cm:npc7852:vendor197:-4345:3313"
   ],
-  "name": "Feralas - Pratt McGrubben",
+  "name": "Feathermoon - Pratt McGrubben",
+  "town": "Feathermoon",
   "wx": -4345.4,
   "wy": 3312.8,
   "zone": "Feralas"
@@ -7969,6 +8440,7 @@
    "cm:npc7866:trainer165:3130:-5183"
   ],
   "name": "Azshara - Peter Galen",
+  "town": "Azshara",
   "wx": 3129.7,
   "wy": -5183.0,
   "zone": "Azshara"
@@ -7984,6 +8456,7 @@
    "cm:npc7867:trainer165:-6842:-3639"
   ],
   "name": "Badlands - Thorkaf Dragoneye",
+  "town": "Badlands",
   "wx": -6841.5,
   "wy": -3638.9,
   "zone": "Badlands"
@@ -7998,7 +8471,8 @@
   "members": [
    "cm:npc7868:trainer165:-7230:-1741"
   ],
-  "name": "Searing Gorge - Sarah Tanner",
+  "name": "Searing Gorge",
+  "town": "Searing Gorge",
   "wx": -7230.1,
   "wy": -1741.1,
   "zone": "Searing Gorge"
@@ -8014,6 +8488,7 @@
    "cm:npc7869:trainer165:-1216:-1884"
   ],
   "name": "Hillsbrad Foothills - Brumn Winterhoof",
+  "town": "Hillsbrad Foothills",
   "wx": -1215.5,
   "wy": -1884.3,
   "zone": "Hillsbrad Foothills"
@@ -8029,6 +8504,7 @@
    "cm:npc7871:trainer165:-12619:-111"
   ],
   "name": "Stranglethorn Vale - Se'Jib",
+  "town": "Stranglethorn Vale",
   "wx": -12619.0,
   "wy": -111.2,
   "zone": "Stranglethorn Vale"
@@ -8045,7 +8521,8 @@
    "cm:npc7940:vendor165:7980:-2569",
    "cm:npc7940:vendor197:7980:-2569"
   ],
-  "name": "Moonglade - Darnall",
+  "name": "Nighthaven - Darnall",
+  "town": "Nighthaven",
   "wx": 7979.7,
   "wy": -2569.3,
   "zone": "Moonglade"
@@ -8060,7 +8537,8 @@
   "members": [
    "cm:npc7941:vendor185:-4364:3284"
   ],
-  "name": "Feralas - Mardrack Greenwell",
+  "name": "Feathermoon - Mardrack Greenwell",
+  "town": "Feathermoon",
   "wx": -4364.4,
   "wy": 3284.2,
   "zone": "Feralas"
@@ -8075,7 +8553,8 @@
   "members": [
    "cm:npc7942:vendor185:-4379:3312"
   ],
-  "name": "Feralas - Faralorn",
+  "name": "Feathermoon - Faralorn",
+  "town": "Feathermoon",
   "wx": -4379.0,
   "wy": 3311.8,
   "zone": "Feralas"
@@ -8090,7 +8569,8 @@
   "members": [
    "cm:npc7943:vendor185:-4510:3285"
   ],
-  "name": "Feralas - Harklane",
+  "name": "Feathermoon - Harklane",
+  "town": "Feathermoon",
   "wx": -4509.7,
   "wy": 3285.2,
   "zone": "Feralas"
@@ -8106,6 +8586,7 @@
    "cm:npc7944:trainer202:-4835:-1264"
   ],
   "name": "Ironforge - Tinkmaster Overspark",
+  "town": "Ironforge",
   "wx": -4834.8,
   "wy": -1263.5,
   "zone": "Ironforge"
@@ -8120,7 +8601,8 @@
   "members": [
    "cm:npc7946:trainer356:-4294:3200"
   ],
-  "name": "Feralas - Brannock",
+  "name": "Feathermoon - Brannock",
+  "town": "Feathermoon",
   "wx": -4294.4,
   "wy": 3200.0,
   "zone": "Feralas"
@@ -8142,7 +8624,8 @@
    "cm:npc7947:vendor202:-4380:3266",
    "cm:npc7947:vendor333:-4380:3266"
   ],
-  "name": "Feralas - Vivianna",
+  "name": "Feathermoon - Vivianna",
+  "town": "Feathermoon",
   "wx": -4380.1,
   "wy": 3266.1,
   "zone": "Feralas"
@@ -8157,7 +8640,8 @@
   "members": [
    "cm:npc7949:trainer333:-4417:3249"
   ],
-  "name": "Feralas - Xylinnia Starshine",
+  "name": "Feathermoon - Xylinnia Starshine",
+  "town": "Feathermoon",
   "wx": -4417.0,
   "wy": 3249.0,
   "zone": "Feralas"
@@ -8172,7 +8656,8 @@
   "members": [
    "cm:npc8126:trainer202:-7132:-3840"
   ],
-  "name": "Tanaris - Nixx Sprocketspring",
+  "name": "Gadgetzan - Nixx Sprocketspring",
+  "town": "Gadgetzan",
   "wx": -7132.0,
   "wy": -3839.7,
   "zone": "Tanaris"
@@ -8187,7 +8672,8 @@
   "members": [
    "cm:npc8128:trainer186:-7168:-3743"
   ],
-  "name": "Tanaris - Pikkle",
+  "name": "Gadgetzan - Pikkle",
+  "town": "Gadgetzan",
   "wx": -7167.7,
   "wy": -3743.1,
   "zone": "Tanaris"
@@ -8202,7 +8688,8 @@
   "members": [
    "cm:npc812:trainer182:-9238:-2042"
   ],
-  "name": "Redridge Mountains - Alma Jainrose",
+  "name": "Lakeshire - Alma Jainrose",
+  "town": "Lakeshire",
   "wx": -9237.8,
   "wy": -2041.7,
   "zone": "Redridge Mountains"
@@ -8218,6 +8705,7 @@
    "cm:npc8139:vendor185:-6886:-4842"
   ],
   "name": "Tanaris - Jabbey",
+  "town": "Tanaris",
   "wx": -6886.5,
   "wy": -4842.3,
   "zone": "Tanaris"
@@ -8232,7 +8720,8 @@
   "members": [
    "cm:npc8143:vendor185:-4400:194"
   ],
-  "name": "Feralas - Loorana",
+  "name": "Camp Mojache - Loorana",
+  "town": "Camp Mojache",
   "wx": -4400.1,
   "wy": 194.3,
   "zone": "Feralas"
@@ -8250,7 +8739,8 @@
    "cm:npc8158:vendor171:-4372:156",
    "cm:npc8158:vendor333:-4372:156"
   ],
-  "name": "Feralas - Ruw",
+  "name": "Camp Mojache - Ruw",
+  "town": "Camp Mojache",
   "wx": -4372.7,
   "wy": 157.0,
   "zone": "Feralas"
@@ -8273,6 +8763,7 @@
    "cm:npc9636:vendor333:-1153:1942"
   ],
   "name": "Desolace - Harnor",
+  "town": "Desolace",
   "wx": -1152.2,
   "wy": 1940.2,
   "zone": "Desolace"
@@ -8288,6 +8779,7 @@
    "cm:npc8153:trainer165:-1237:1750"
   ],
   "name": "Desolace - Narv Hidecrafter",
+  "town": "Desolace",
   "wx": -1236.9,
   "wy": 1749.6,
   "zone": "Desolace"
@@ -8302,7 +8794,8 @@
   "members": [
    "cm:npc8161:vendor164:334:-2092"
   ],
-  "name": "Hillsbrad Foothills - Harggan",
+  "name": "Aerie Peak - Harggan",
+  "town": "Aerie Peak",
   "wx": 333.7,
   "wy": -2091.5,
   "zone": "Hillsbrad Foothills"
@@ -8319,7 +8812,8 @@
    "cm:npc8178:vendor171:-10974:-3482",
    "cm:npc8178:vendor333:-10974:-3482"
   ],
-  "name": "Swamp of Sorrows - Nina Lightbrew",
+  "name": "Nethergarde Keep - Nina Lightbrew",
+  "town": "Nethergarde Keep",
   "wx": -10974.0,
   "wy": -3481.8,
   "zone": "Swamp of Sorrows"
@@ -8337,6 +8831,7 @@
    "cm:npc8305:vendor333:-3188:-2466"
   ],
   "name": "Wetlands - Kixxle",
+  "town": "Wetlands",
   "wx": -3188.0,
   "wy": -2465.6,
   "zone": "Wetlands"
@@ -8352,6 +8847,7 @@
    "cm:npc8306:trainer185:-535:-2980"
   ],
   "name": "Mulgore - Duhng",
+  "town": "Mulgore",
   "wx": -534.6,
   "wy": -2979.6,
   "zone": "Mulgore"
@@ -8368,6 +8864,7 @@
    "cm:npc8307:vendor185:-555:-2967"
   ],
   "name": "Mulgore - Tarban Hearthgrain",
+  "town": "Mulgore",
   "wx": -555.1,
   "wy": -2966.6,
   "zone": "Mulgore"
@@ -8383,6 +8880,7 @@
    "cm:npc8362:vendor185:-1300:110"
   ],
   "name": "Thunder Bluff - Kuruk",
+  "town": "Thunder Bluff",
   "wx": -1300.2,
   "wy": 110.5,
   "zone": "Thunder Bluff"
@@ -8405,6 +8903,7 @@
    "cm:npc8363:vendor333:-1295:92"
   ],
   "name": "Thunder Bluff - Shadi Mistrunner",
+  "town": "Thunder Bluff",
   "wx": -1295.3,
   "wy": 92.5,
   "zone": "Thunder Bluff"
@@ -8422,7 +8921,8 @@
    "cm:npc843:vendor165:-10661:999",
    "cm:npc843:vendor197:-10661:999"
   ],
-  "name": "Westfall - Gina MacGregor",
+  "name": "Sentinel Hill - Gina MacGregor",
+  "town": "Sentinel Hill",
   "wx": -10661.2,
   "wy": 999.4,
   "zone": "Westfall"
@@ -8440,6 +8940,7 @@
    "cm:npc844:vendor333:-9628:-1176"
   ],
   "name": "Elwynn Forest - Antonio Perelli",
+  "town": "Elwynn Forest",
   "wx": -9628.3,
   "wy": -1176.1,
   "zone": "Elwynn Forest"
@@ -8454,7 +8955,8 @@
   "members": [
    "cm:npc8931:vendor185:-10653:1166"
   ],
-  "name": "Westfall - Innkeeper Heather",
+  "name": "Sentinel Hill - Innkeeper Heather",
+  "town": "Sentinel Hill",
   "wx": -10653.3,
   "wy": 1166.4,
   "zone": "Westfall"
@@ -8476,7 +8978,8 @@
    "cm:npc8934:vendor202:-10633:1189",
    "cm:npc8934:vendor333:-10633:1189"
   ],
-  "name": "Westfall - Christopher Hewen",
+  "name": "Sentinel Hill - Christopher Hewen",
+  "town": "Sentinel Hill",
   "wx": -10632.6,
   "wy": 1188.8,
   "zone": "Westfall"
@@ -8491,7 +8994,8 @@
   "members": [
    "cm:npc908:trainer182:-14481:452"
   ],
-  "name": "Stranglethorn Vale - Flora Silverwind",
+  "name": "Booty Bay - Flora Silverwind",
+  "town": "Booty Bay",
   "wx": -14481.1,
   "wy": 451.7,
   "zone": "Stranglethorn Vale"
@@ -8506,7 +9010,8 @@
   "members": [
    "cm:npc9544:vendor202:-7460:-2202"
   ],
-  "name": "Searing Gorge - Yuka Screwspigot",
+  "name": "Flame Crest - Yuka Screwspigot",
+  "town": "Flame Crest",
   "wx": -7459.8,
   "wy": -2201.6,
   "zone": "Searing Gorge"
@@ -8523,6 +9028,7 @@
    "cm:npc955:vendor185:-9634:700"
   ],
   "name": "Elwynn Forest - Sergeant De Vries",
+  "town": "Elwynn Forest",
   "wx": -9633.8,
   "wy": 699.5,
   "zone": "Elwynn Forest"
@@ -8538,6 +9044,7 @@
    "cm:npc9584:trainer197:-8976:1022"
   ],
   "name": "Stormwind City - Jalane Ayrole",
+  "town": "Stormwind City",
   "wx": -8976.0,
   "wy": 1021.8,
   "zone": "Stormwind City"
@@ -8555,6 +9062,7 @@
    "cm:npc958:vendor333:-9541:-716"
   ],
   "name": "Elwynn Forest - Dawn Brightstar",
+  "town": "Elwynn Forest",
   "wx": -9541.1,
   "wy": -716.5,
   "zone": "Elwynn Forest"
@@ -8569,7 +9077,8 @@
   "members": [
    "cm:npc982:vendor185:-10451:-3290"
   ],
-  "name": "Swamp of Sorrows - Thultash",
+  "name": "Stonard - Thultash",
+  "town": "Stonard",
   "wx": -10451.0,
   "wy": -3290.1,
   "zone": "Swamp of Sorrows"
@@ -8586,7 +9095,8 @@
    "cm:npc983:vendor171:-10429:-3273",
    "cm:npc983:vendor333:-10429:-3273"
   ],
-  "name": "Swamp of Sorrows - Thultazor",
+  "name": "Stonard - Thultazor",
+  "town": "Stonard",
   "wx": -10428.6,
   "wy": -3273.0,
   "zone": "Swamp of Sorrows"

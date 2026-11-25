@@ -1,6 +1,6 @@
 {
  "Arathi Highlands": [
-  "hostile-camp: Arathi Highlands - 46, 93"
+  "hostile-camp: Arathi Highlands"
  ],
  "Ashenvale": [
   "hostile-camp: Ashenvale - 60, 73"
@@ -19,7 +19,7 @@
   "hostile-camp: Eastern Plaguelands - 83, 87"
  ],
  "Felwood": [
-  "hostile-camp: Felwood - 35, 60"
+  "hostile-camp: Bloodvenom Post - 35, 60"
  ],
  "Feralas": [
   "hostile-camp: Feralas - 58, 45",
@@ -31,10 +31,10 @@
   "hostile-camp: Mulgore - 61, 47"
  ],
  "Searing Gorge": [
-  "hostile-camp: Searing Gorge - 25, 25"
+  "hostile-camp: Thorium Point - 25, 25"
  ],
  "Swamp of Sorrows": [
-  "contested-outpost: Swamp of Sorrows - Banalash"
+  "contested-outpost: Stonard - Banalash"
  ],
  "Tanaris": [
   "hostile-camp: Tanaris - 65, 33",

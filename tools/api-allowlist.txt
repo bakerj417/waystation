@@ -29,6 +29,7 @@ UnitFactionGroup
 GetProfessions
 GetProfessionInfo
 InCombatLockdown
+GetTime
 MenuUtil.CreateContextMenu
 
 [ui-widgets]
@@ -39,6 +40,8 @@ date
 MenuUtil.CreateContextMenu
 UIParent
 GameTooltip
+IsShiftKeyDown
+GetCursorPosition
 
 [extra-globals]
 LibStub

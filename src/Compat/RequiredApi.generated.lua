@@ -23,5 +23,6 @@ ns.Compat.requiredApi = {
   "GetProfessions",
   "GetProfessionInfo",
   "InCombatLockdown",
+  "GetTime",
   "MenuUtil.CreateContextMenu",
 }

@@ -9,6 +9,7 @@ Output (data/raw/wago.json):
   factionTemplates      {templateId: [factionGroup, friendGroup, enemyGroup]}
   maps                  {mapId: {name, instanceType}}
   areaTriggers          {triggerId: [continentId, x, y]}      dungeon entrances join areatrigger_teleport
+  taxiNodes             [[continentId, x, y, town]]           flight points, used to name towns
 """
 import csv
 import sys
@@ -86,6 +87,12 @@ def extract(folder: Path) -> dict:
             row["ID"]: [int(row["ContinentID"]), round(float(row["Pos_0"]), 1), round(float(row["Pos_1"]), 1)]
             for row in rows(folder, "AreaTrigger")
         },
+        "taxiNodes": [
+            [int(row["ContinentID"]), round(float(row["Pos_0"]), 1), round(float(row["Pos_1"]), 1),
+             row["Name_lang"].split(",")[0].strip()]
+            for row in rows(folder, "TaxiNodes")
+            if row["Name_lang"] and not row["Name_lang"].startswith(("Transport", "Quest"))
+        ],
         "factionTemplates": {
             row["ID"]: [int(row["FactionGroup"]), int(row["FriendGroup"]), int(row["EnemyGroup"])]
             for row in rows(folder, "FactionTemplate")

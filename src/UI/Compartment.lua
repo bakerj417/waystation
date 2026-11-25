@@ -1,6 +1,8 @@
 local _, ns = ...
 
 ---Addon compartment entry named in the TOC (`AddonCompartmentFunc`); the one allowed global function.
-function Waystation_OnCompartmentClick()
-  ns.UI.StatusLine.show()
+---@param _ string addon name
+---@param button string mouse button
+function Waystation_OnCompartmentClick(_, button)
+  ns.UI.MinimapButton.click(nil, button)
 end
