@@ -10,7 +10,7 @@ Status: plan v1, 2026-11-21. Everything marked **Verified** was checked against 
 
 ### Goals
 1. Get from "where is the anvil?" to an arrow on screen in at most two clicks (minimap button, then "Nearest Anvil") or one command (`/ws anvil`).
-2. Offer only what the character's professions need. Station types are data-driven: a string `focusId` resolved through `data/curated/kinds.json`, so any profession's station can be added without code. Blacksmithing gets anvil and forge, Mining gets forge, Cooking gets a Basic Campfire hint only, First Aid gets nothing. NPC services (trainers, vendors) share the same data model (§6.7).
+2. Offer only what the character's professions need. Station types are data-driven: a string `focusId` resolved through `data/curated/kinds.json`, so any profession's station can be added without code. Every profession also gets its trainer and supplies vendor, so a profession with no station (Leatherworking, Tailoring, Enchanting) still has useful rows. Cooking gets a Basic Campfire hint only. NPC services (trainers, vendors) share the same data model and the same Nearest/menu/pins code (§6.7, ADR-18).
 3. Show world-map pins for station sites, togglable per category, plus a small quick-action strip on the map.
 4. Search by name (`/ws find anvil`, or the search box in the strip).
 5. Be faction-aware. Never route a character into a hostile city by default, and flag contested sites.
@@ -240,7 +240,7 @@ Waystation/
 | Coords | Axis handling and distance | `Coords.distance(a, b)`, `Coords.toHbd(wx, wy)`, `Coords.fromHbd(x, y)` |
 | StationIndex | In-memory index | `StationIndex.load(generated, learned)`, `byKind(kind, instanceId)`, `site(id)`, `allSites()` |
 | Sites | Clustering | `Sites.cluster(stations, radius)` |
-| ProfessionRules | Relevance | `ProfessionRules.kindsFor(skillLines, learnedReqs)` returns focusIds |
+| ProfessionRules | Relevance | `ProfessionRules.needsFor(skillLines, learnedReqs)` returns needs: station focusIds plus `trainer:<skillLine>` / `vendor:<skillLine>` (ADR-18) |
 | FactionPolicy | Filtering | `FactionPolicy.allows(site, playerFaction, prefs)` and `FactionPolicy.warning(site, playerFaction)` |
 | Nearest | Selection | `Nearest.find(ctx, kind, index, policy)` returns `{site, distance, sameInstance}` or `{site, crossInstance=true, hub}` |
 | Search | Name search | `Search.query(text, index, ctx)` returns ranked sites |
@@ -300,17 +300,23 @@ ns.Generated.meta = { build = "1.60.1.71037", generated = "2026-11-21", sources 
 ```
 About 300 stations at 5 numbers each comes to under 30 KB in memory.
 
-### 6.3 Profession → station kinds (defaults, overridden by ETL then learning)
-| SkillLine | Profession | Default kinds | Confidence |
-|---|---|---|---|
-| 164 | Blacksmithing | anvil, forge | High (vanilla smithing needs an anvil, and some plans need a forge) — ETL confirms |
-| 186 | Mining | forge (smelting) | High — ETL confirms |
-| 202 | Engineering | none by default | Unverified (Q7). Add only if ETL finds focus requirements |
-| 185 | Cooking | none routed; Basic Campfire hint only (§6.4) | High |
-| 129 | First Aid | none | High |
-| other | Alchemy, Tailoring, LW, Enchanting, Herbalism, Skinning, Fishing | none in v1 | Forever camp stations are hints only |
+### 6.3 Profession → needs (defaults, overridden by ETL then learning)
+`ProfessionRules.needsFor(skillLines, ...)` returns station kinds plus `trainer:<skillLine>` and `vendor:<skillLine>` for every profession the character has (ADR-18). Station kinds below are only defaults; ETL `requirements.json` and runtime learning replace them. Trainer and vendor needs come from `services.json` and exist for every skill line that has data.
+| SkillLine | Profession | Default station kinds | Services | Confidence (stations) |
+|---|---|---|---|---|
+| 164 | Blacksmithing | anvil, forge | trainer, supplies vendor | High — ETL confirms |
+| 186 | Mining | forge (smelting) | trainer, supplies vendor | High — ETL confirms |
+| 202 | Engineering | none by default | trainer, supplies vendor | Unverified (Q7). Add only if ETL finds focus requirements |
+| 165 | Leatherworking | none | trainer, supplies vendor | ETL confirms (expected none) |
+| 197 | Tailoring | none | trainer, supplies vendor | ETL confirms (expected none) |
+| 171 | Alchemy | from ETL (for example an Alchemy Lab, if recipes require one) | trainer, supplies vendor | ETL decides |
+| 333 | Enchanting | from ETL | trainer, supplies vendor | ETL decides |
+| 185 | Cooking | none routed; Basic Campfire hint only (§6.4) | trainer, supplies vendor | High |
+| 129 | First Aid | none | trainer | High |
+| 182, 393, 356 | Herbalism, Skinning, Fishing | none | trainer, supplies vendor | High |
 
-The skillLine IDs are the long-standing Classic values. Prompt 02 confirms them in game with `GetProfessionInfo`.
+The skillLine IDs are the long-standing Classic values; the probe confirmed 186, 202, 129, 356, 185 in game (ENVIRONMENT.md). A skill line the table does not list still gets its trainer and vendor rows if `services.json` has them.
+
 
 ### 6.4 Camping and blueprints
 - Forever camp stations are placed by players and are temporary, and the client does not let addons enumerate them, so Waystation cannot pin them.
@@ -346,7 +352,8 @@ Learned keys are rounded to 1 yd. Merging uses the 15 yd site radius.
 ### 6.7 NPC services (trainers, vendors)
 - Same pipeline, a second source: `extract_npc_services.py` reads CMaNGOS `creature_template` (npcflag trainer/vendor bits), `creature` spawns and trainer/vendor tables, and emits `data/normalized/services.json` records `{id, serviceType, npcEntry, name, subtype (for example a skill line or vendor class), instanceId, wx, wy, siteId, faction, access, confidence}`.
 - Generated as `Data/Services.generated.lua`. Services reuse sites, faction policy, Nearest and Search; `serviceType` and `subtype` are strings resolved through the registry like station kinds.
-- Only the data model and pipeline are in M1; UI rows for services come after stations work (non-goal until then).
+- Data model and pipeline are in M1. Services are consumed by Nearest and shown in the quick menu (M2), on the map as pins (M3) and in search, alongside stations (ADR-18).
+- Supplies vendors: ETL tags a vendor with `subtype = <skillLine>` when it sells at least 3 distinct reagents used by that skill line's recipes (reagents from wago `SpellReagents` joined to `SkillLineAbility`). A vendor can carry several skill lines. Trainers use the trainer's skill line from CMaNGOS trainer tables.
 
 ---
 
@@ -370,7 +377,7 @@ If nothing matches on the player's instance (for example a Horde Mount Hyjal vis
 3. Otherwise set the station waypoint anyway (TomTom shows a "different continent" state, and the native waypoint pins it on the map) and print the hub name plus the advice "Take the boat or zeppelin".
 
 ### 7.3 Profession relevance
-`kindsFor(skillLines)` is the union of default rules, ETL requirements and `learnedRequirements`, minus the kinds the user disabled. If the character has no relevant professions, the menu still shows "All stations…", a submenu covering every kind.
+`needsFor(skillLines)` is the union of default rules, ETL requirements and `learnedRequirements`, plus the trainer and supplies vendor of each profession, minus the needs the user disabled. If the character has no relevant professions, the menu still shows "All stations…", a submenu covering every kind.
 
 ### 7.4 Faction policy
 | access \ player | same faction | other faction |

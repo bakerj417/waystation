@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: WS_EnvProbe
+## Notes: One-shot environment probe for Waystation development. Delete after use.
+## SavedVariables: WS_EnvProbeDB
+
+WS_EnvProbe.lua

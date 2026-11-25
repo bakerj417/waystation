@@ -3,7 +3,7 @@
 Read this first. It is the compact brief for the coding agent on JB's laptop. `PLAN.md` has the full design, `DECISIONS.md` has the reasoning, `ENVIRONMENT.md` (written by prompt 00) has facts about JB's machine.
 
 ## The problem
-JB plays WoW: Forever (Blizzard's Classic+ client, launched 2026-11-04, patch 1.60.1, level cap 60). He has Blacksmithing, Mining and First Aid and keeps losing time finding the nearest anvil or forge in town. Waystation is a small display-only addon. It has a minimap button with a quick-action popup ("Nearest Anvil", "Nearest Forge", and so on), world-map pins per station category, a small quick-action strip on the world map, and name search. It sets a TomTom waypoint, or falls back to Blizzard's native user waypoint plus super-tracking. It never automates gameplay.
+JB plays WoW: Forever (Blizzard's Classic+ client, launched 2026-11-04, patch 1.60.1, level cap 60). He has Engineering and Mining (plus First Aid, Cooking, Fishing) and keeps losing time finding the nearest forge, trainer or supplies vendor in town. Waystation must work for **any profession**: for each of the character's professions it offers whatever that profession needs nearby — a crafting station (anvil, forge, ...), the profession trainer, or a supplies vendor. A Leatherworker gets the nearest Leatherworking trainer and supplies vendor even though Leatherworking has no station. Waystation is a small display-only addon. It has a minimap button with a quick-action popup ("Nearest Anvil", "Nearest Forge", and so on), world-map pins per station category, a small quick-action strip on the world map, and name search. It sets a TomTom waypoint, or falls back to Blizzard's native user waypoint plus super-tracking. It never automates gameplay.
 
 ## Owner preferences (apply to all code)
 - Modular. One responsibility per file, files around 200 lines at most, self-documenting names, no comments that restate code.
@@ -21,6 +21,7 @@ JB plays WoW: Forever (Blizzard's Classic+ client, launched 2026-11-04, patch 1.
 7. License: GPL-3.0-or-later for the whole addon. This is compatible with the upstream data lineage: pfQuest is MIT, VMaNGOS is GPL-2.0, CMaNGOS classic-db is GPL-3.0.
 8. Packaging uses the BigWigsMods packager v2. The TOC uses `## Interface: 16001`. The packager maps 16xxx to the CurseForge "forever" game-version type (id 88568).
 9. Automation runs on GitHub Actions on a schedule. Detection comes from the `forever` branches of Gethe/wow-ui-source and Ketho/BlizzardInterfaceResources (both verified). Auto-publish happens only when every gate is green.
+10. **Profession needs, not just stations** (ADR-18). Every profession maps to a list of needs: station kinds (from recipe spell-focus data), `trainer:<skillLine>` and `vendor:<skillLine>` (supplies vendors, derived from which NPCs sell that profession's reagents). Nearest, the quick menu, pins and search treat stations and services the same way. No profession is hardcoded.
 
 ## Verified platform facts (with source)
 | Fact | Source |

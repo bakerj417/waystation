@@ -40,7 +40,7 @@ src/UI/SlashCommands.lua          (extend) /ws (alias /waystation), /ws <kind al
 Cross-instance results (`sameInstance=false`) are passed through untouched here. The AzNav handoff arrives in M4. Until then, set the waypoint and print "On another continent — travel to <hub>".
 
 ### Quick menu (MenuUtil)
-- Rows are built from the Kinds registry, one per relevant kind (`ProfessionRules.kindsFor`): `Nearest <label> — <site>, <n> yd`. No kind is hardcoded in the menu. Dim the row with the reason when `Nearest` returns nothing.
+- Rows are built from `ProfessionRules.needsFor`, grouped under one header per profession: `Nearest <label> — <site>, <n> yd`, where label is the station kind ("Forge") or the service ("Engineering Trainer", "Engineering Supplies"). No kind, profession or service is hardcoded in the menu. Dim the row with the reason when `Nearest` returns nothing.
 - `Find…`: an EditBox popup of 160 px anchored to the button. Enter runs `Search.query` and shows the top 5 as a second menu.
 - `All stations ▸`: a submenu per kind listing the 10 nearest sites.
 - `Clear waypoint`.

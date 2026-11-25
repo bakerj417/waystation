@@ -16,6 +16,7 @@
 src/UI/PinFrame.lua    pool of 14px Buttons (CreateFramePool), icon per kind from the registry's game texture (`SetTexture(kind.icon)`), count badge when a site has several pinned types; OnEnter tooltip; OnClick → WaypointService.goTo(site); Shift-click → AzNav handoff hook (no-op until M4)
 src/UI/MapPins.lua     refresh(): RemoveAllWorldMapIcons(self) then add one pin per visible site; visibility = profile.pins.byKind[focusId] ~= false and (not profile.pins.onlyRelevant or relevant(focusId)) and FactionPolicy.allows
 (no shipped icon art; icons are game textures named in kinds.json)
+Services are pinned the same way (ADR-18): a need such as `trainer:202` or `vendor:165` is a key in `pins.byKind` like a station kind, `relevant(need)` comes from `ProfessionRules.needsFor`, and the Pins submenu lists services per profession. Service pins get the profession's icon with a small trainer or vendor badge.
 ```
 - Refresh triggers: login, toggle changes (internal `WS_PINS_CHANGED`), `SKILL_LINES_CHANGED`, data reload after learning (M5). Never refresh per frame.
 - Tooltip: site name, kinds, faction (colored), access warning ("Contested" or "Hostile city — hidden by default"), confidence ("verified", "name-only", "learned"), and source line (`pfQuest/CMaNGOS`, `learned`).
