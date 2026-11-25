@@ -1,0 +1,9 @@
+{
+  "_comment": "PLAN Q1: stand next to each anvil and run /ws debug nearest anvil (M2). Pass when the reported distance is under 5 yd. Record the printed yards in observedYards.",
+  "checks": [
+    { "site": "Stormwind City - Dane Lindgren", "kind": "anvil", "observedYards": null },
+    { "site": "Ironforge - Bengus Deepforge", "kind": "anvil", "observedYards": null },
+    { "site": "Orgrimmar - Borgosh Corebender", "kind": "anvil", "observedYards": null }
+  ],
+  "status": "pending in-game check"
+}

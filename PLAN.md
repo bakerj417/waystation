@@ -304,16 +304,16 @@ About 300 stations at 5 numbers each comes to under 30 KB in memory.
 `ProfessionRules.needsFor(skillLines, ...)` returns station kinds plus `trainer:<skillLine>` and `vendor:<skillLine>` for every profession the character has (ADR-18). Station kinds below are only defaults; ETL `requirements.json` and runtime learning replace them. Trainer and vendor needs come from `services.json` and exist for every skill line that has data.
 | SkillLine | Profession | Default station kinds | Services | Confidence (stations) |
 |---|---|---|---|---|
-| 164 | Blacksmithing | anvil, forge | trainer, supplies vendor | High — ETL confirms |
-| 186 | Mining | forge (smelting) | trainer, supplies vendor | High — ETL confirms |
-| 202 | Engineering | none by default | trainer, supplies vendor | Unverified (Q7). Add only if ETL finds focus requirements |
-| 165 | Leatherworking | none | trainer, supplies vendor | ETL confirms (expected none) |
-| 197 | Tailoring | none | trainer, supplies vendor | ETL confirms (expected none) |
-| 171 | Alchemy | from ETL (for example an Alchemy Lab, if recipes require one) | trainer, supplies vendor | ETL decides |
-| 333 | Enchanting | from ETL | trainer, supplies vendor | ETL decides |
-| 185 | Cooking | none routed; Basic Campfire hint only (§6.4) | trainer, supplies vendor | High |
-| 129 | First Aid | none | trainer | High |
-| 182, 393, 356 | Herbalism, Skinning, Fishing | none | trainer, supplies vendor | High |
+| 164 | Blacksmithing | anvil (385 recipes), masterForge (65), blackAnvil (22), radiantForge (8), icebellowAnvil (6) | trainer, supplies vendor | Verified, Forever DB2 1.60.1.71139 |
+| 186 | Mining | forge (13), blackForge (1), moltenFoundry (1) | trainer | Verified |
+| 202 | Engineering | anvil (141), anarchistsWorkbench (19), forge (1), blackAnvil (1) | trainer, supplies vendor | Verified (resolves Q7) |
+| 165 | Leatherworking | sewingMachine (91), tanningRack (48), crusadersTanningRack (16) | trainer, supplies vendor | Verified. Forever-only stations: no Classic spawn data, filled by learning |
+| 197 | Tailoring | spinningWheel (74), loom (43), crusadersLoom (8), moonwell (1) | trainer, supplies vendor | Verified. Same note |
+| 171 | Alchemy | alchemyLab (14), fermenter (5) | trainer, supplies vendor | Verified |
+| 333 | Enchanting | arcaneForge (10), blackForge (4) | trainer, supplies vendor | Verified |
+| 185 | Cooking | ironOven (19); Cooking Fire not routed, Basic Campfire hint only (§6.4) | trainer, supplies vendor | Verified |
+| 129 | First Aid | none | trainer, supplies vendor | Verified |
+| 182, 393, 356 | Herbalism, Skinning, Fishing | none | trainer (Herbalism also a few vendors) | Verified |
 
 The skillLine IDs are the long-standing Classic values; the probe confirmed 186, 202, 129, 356, 185 in game (ENVIRONMENT.md). A skill line the table does not list still gets its trainer and vendor rows if `services.json` has them.
 

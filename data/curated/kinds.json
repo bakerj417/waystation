@@ -1,0 +1,26 @@
+{
+  "_comment": "Station kinds. id is the focusId used everywhere; spellFocusObjectIds are SpellFocusObject.db2 IDs (wago, Forever build in sources.lock.json). Only kinds whose IDs appear in recipe requirements are emitted. routed=false kinds get no stations (Cooking Fire: a Basic Campfire hint only). Icons are game textures; nothing is shipped. Aliases must not equal a reserved subcommand (find, pins, mark, export, check, debug, report).",
+  "kinds": [
+    { "id": "anvil", "spellFocusObjectIds": [1], "label": "Anvil", "icon": "Interface\\Icons\\Trade_BlackSmithing", "aliases": ["anvil", "smith"], "routed": true },
+    { "id": "forge", "spellFocusObjectIds": [3], "label": "Forge", "icon": "Interface\\Icons\\Trade_Mining", "aliases": ["forge", "smelt"], "routed": true },
+    { "id": "blackAnvil", "spellFocusObjectIds": [623], "label": "Black Anvil", "icon": "Interface\\Icons\\Trade_BlackSmithing", "aliases": ["black anvil", "blackanvil"], "routed": true },
+    { "id": "blackForge", "spellFocusObjectIds": [543], "label": "Black Forge", "icon": "Interface\\Icons\\Trade_Mining", "aliases": ["black forge", "blackforge"], "routed": true },
+    { "id": "masterForge", "spellFocusObjectIds": [2261], "label": "Master Forge", "icon": "Interface\\Icons\\Trade_BlackSmithing", "aliases": ["master forge", "masterforge"], "routed": true },
+    { "id": "icebellowAnvil", "spellFocusObjectIds": [1362], "label": "Icebellow Anvil", "icon": "Interface\\Icons\\Trade_BlackSmithing", "aliases": ["icebellow"], "routed": true },
+    { "id": "radiantForge", "spellFocusObjectIds": [2232], "label": "Radiant Forge", "icon": "Interface\\Icons\\Trade_BlackSmithing", "aliases": ["radiant forge", "radiant"], "routed": true },
+    { "id": "moltenFoundry", "spellFocusObjectIds": [2259], "label": "Molten Foundry", "icon": "Interface\\Icons\\Trade_Mining", "aliases": ["foundry", "molten foundry"], "routed": true },
+    { "id": "tanningRack", "spellFocusObjectIds": [2249], "label": "Tanning Rack", "icon": "Interface\\Icons\\Trade_LeatherWorking", "aliases": ["tanning rack", "tanning", "tanner", "rack"], "routed": true },
+    { "id": "crusadersTanningRack", "spellFocusObjectIds": [2231], "label": "Crusader's Tanning Rack", "icon": "Interface\\Icons\\Trade_LeatherWorking", "aliases": ["crusader's tanning rack", "crusader rack"], "routed": true },
+    { "id": "sewingMachine", "spellFocusObjectIds": [2264], "label": "Sewing Machine", "icon": "Interface\\Icons\\Trade_LeatherWorking", "aliases": ["sewing machine", "sewing"], "routed": true },
+    { "id": "spinningWheel", "spellFocusObjectIds": [2250], "label": "Spinning Wheel", "icon": "Interface\\Icons\\Trade_Tailoring", "aliases": ["spinning wheel", "spinning", "wheel"], "routed": true },
+    { "id": "loom", "spellFocusObjectIds": [2265], "label": "Loom", "icon": "Interface\\Icons\\Trade_Tailoring", "aliases": ["loom"], "routed": true },
+    { "id": "crusadersLoom", "spellFocusObjectIds": [2230], "label": "Crusader's Loom", "icon": "Interface\\Icons\\Trade_Tailoring", "aliases": ["crusader's loom", "crusader loom"], "routed": true },
+    { "id": "moonwell", "spellFocusObjectIds": [883], "label": "Moonwell", "icon": "Interface\\Icons\\Trade_Tailoring", "aliases": ["moonwell", "moon well", "mooncloth"], "routed": true },
+    { "id": "alchemyLab", "spellFocusObjectIds": [663], "label": "Alchemy Lab", "icon": "Interface\\Icons\\Trade_Alchemy", "aliases": ["alchemy lab", "lab"], "routed": true },
+    { "id": "fermenter", "spellFocusObjectIds": [2248], "label": "Fermenter", "icon": "Interface\\Icons\\Trade_Alchemy", "aliases": ["fermenter"], "routed": true },
+    { "id": "anarchistsWorkbench", "spellFocusObjectIds": [2267], "label": "Anarchist's Workbench", "icon": "Interface\\Icons\\Trade_Engineering", "aliases": ["workbench", "anarchist's workbench"], "routed": true },
+    { "id": "arcaneForge", "spellFocusObjectIds": [2266], "label": "Arcane Forge", "icon": "Interface\\Icons\\Trade_Engraving", "aliases": ["arcane forge"], "routed": true },
+    { "id": "ironOven", "spellFocusObjectIds": [2257], "label": "Iron Oven", "icon": "Interface\\Icons\\INV_Misc_Food_15", "aliases": ["iron oven", "oven"], "routed": true },
+    { "id": "cookingFire", "spellFocusObjectIds": [4], "label": "Cooking Fire", "icon": "Interface\\Icons\\INV_Misc_Food_15", "aliases": ["fire", "campfire", "cooking fire"], "routed": false }
+  ]
+}

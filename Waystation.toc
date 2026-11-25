@@ -14,6 +14,11 @@
 embeds.xml
 Locale\enUS.lua
 src\Core\Namespace.lua
+src\Data\Kinds.generated.lua
+src\Data\Requirements.generated.lua
+src\Data\Sites.generated.lua
+src\Data\Stations.generated.lua
+src\Data\Services.generated.lua
 src\Compat\Api.lua
 src\Compat\RequiredApi.generated.lua
 src\Compat\SelfCheck.lua

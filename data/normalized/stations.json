@@ -1,0 +1,4922 @@
+[
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go2574:63",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 34,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -14378.6,
+  "wy": 364.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go176894:81",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 52,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8097.0,
+  "wy": -1508.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go176895:82",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 52,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8100.4,
+  "wy": -1507.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go1685:95",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 33,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4816.3,
+  "wy": -1250.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go50983:435",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 121,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8099.9,
+  "wy": -1524.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51703:436",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 121,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8093.3,
+  "wy": -1528.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51702:437",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 121,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8106.0,
+  "wy": -1524.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147786:1036",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 22,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5608.2,
+  "wy": -549.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147787:1077",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 23,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5608.0,
+  "wy": -529.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go1748:1084",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 45,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5581.0,
+  "wy": -429.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go1749:1091",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 45,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5579.0,
+  "wy": -428.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go19874:1098",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 45,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5577.4,
+  "wy": -429.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32571:1104",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 45,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5583.5,
+  "wy": -432.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32572:1109",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 45,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5577.9,
+  "wy": -430.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32574:1112",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 45,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5574.8,
+  "wy": -432.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32580:1114",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 45,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5570.3,
+  "wy": -424.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32581:1118",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 45,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5573.7,
+  "wy": -422.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32570:1119",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 45,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5584.6,
+  "wy": -422.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go34571:1126",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 45,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5579.2,
+  "wy": -435.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32578:1154",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 45,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5588.5,
+  "wy": -424.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32849:1216",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 110,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6103.5,
+  "wy": 382.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32850:1217",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 110,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6098.5,
+  "wy": 390.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32848:1223",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 110,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6098.5,
+  "wy": 377.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32851:1235",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 110,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6103.5,
+  "wy": 386.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32852:1236",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 110,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6101.9,
+  "wy": 388.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32847:1239",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 110,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6101.9,
+  "wy": 379.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go104555:1692",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 1,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -812.9,
+  "wy": -4941.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go175743:4548",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 49,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2104.8,
+  "wy": -4831.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go175744:4549",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 49,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2099.8,
+  "wy": -4835.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go171716:5258",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 37,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4763.0,
+  "wy": -1117.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go171717:5430",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 36,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4807.9,
+  "wy": -1130.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go171713:5453",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 36,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4789.2,
+  "wy": -1128.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go171714:5459",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 36,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4792.5,
+  "wy": -1127.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go171715:6866",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 36,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4799.4,
+  "wy": -1107.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go179844:6880",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 83,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6526,
+  "wy": -1188.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go152034:6881",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 27,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6831.7,
+  "wy": -1222.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go152046:6890",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 29,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6689.9,
+  "wy": -1426.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go152042:6927",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 28,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6745.5,
+  "wy": -1249.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go179862:6928",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 83,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6524.3,
+  "wy": -1185.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go153240:6932",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 30,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6471.1,
+  "wy": -884.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go152045:6935",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 29,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6686.6,
+  "wy": -1428.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go152032:6937",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 27,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6831.8,
+  "wy": -1226.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go152033:6940",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 27,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6828.1,
+  "wy": -1220.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go152041:6941",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 28,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6744.2,
+  "wy": -1246.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go173094:6981",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 42,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2056.7,
+  "wy": -4836.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go186631:7032",
+  "instanceId": 1,
+  "singleSource": true,
+  "siteId": 92,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -3148.2,
+  "wy": -2855.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go186630:7591",
+  "instanceId": 1,
+  "singleSource": true,
+  "siteId": 92,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -3150.4,
+  "wy": -2857.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go4089:8805",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 7,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -3800.8,
+  "wy": -4368.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go123244:8816",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 7,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -3788.1,
+  "wy": -4365.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go4088:8817",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 7,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -3796.4,
+  "wy": -4364.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go4090:8821",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 7,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -3792.8,
+  "wy": -4369.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go4087:8822",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 7,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -3789.3,
+  "wy": -4375.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go142078:9937",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 13,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -12040.3,
+  "wy": -1006.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go142077:9946",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 13,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -12041.5,
+  "wy": -1009.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go173063:10054",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 40,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2021.6,
+  "wy": -4688.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go2575:10118",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 34,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -14378.8,
+  "wy": 379.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go173065:10187",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 41,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2057.7,
+  "wy": -4798.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go173066:10189",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 41,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2052.8,
+  "wy": -4806.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51702:10718",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 118,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -12355.2,
+  "wy": 144.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go50983:10720",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 118,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -12351.7,
+  "wy": 149.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51703:10721",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 118,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -12344.8,
+  "wy": 152.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32595:10733",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 107,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5509.4,
+  "wy": -1282.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go19902:10826",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 94,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6763.7,
+  "wy": -3125.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go179924:10828",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 86,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6671.0,
+  "wy": -2155.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go181596:10829",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 86,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6670.1,
+  "wy": -2152.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go34034:10893",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 19,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5493.7,
+  "wy": -2423.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go34035:10894",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 19,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5490.9,
+  "wy": -2426.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go34037:10895",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 19,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5493.2,
+  "wy": -2424.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147044:10897",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 19,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5489.7,
+  "wy": -2427.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147045:10898",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 19,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5489.6,
+  "wy": -2426.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147043:10902",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 19,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5491.8,
+  "wy": -2425.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go34033:10907",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 20,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5205.9,
+  "wy": -2356.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147046:10908",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 20,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5210.7,
+  "wy": -2352.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147047:10909",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 20,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5207.5,
+  "wy": -2352.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147049:10911",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 20,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5209.4,
+  "wy": -2352.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147048:10937",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 20,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5210.5,
+  "wy": -2351.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go34036:10938",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 20,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5210.8,
+  "wy": -2355.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go34032:10942",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 20,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5208.5,
+  "wy": -2351.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go21679:11000",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 34,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -14380.5,
+  "wy": 371.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go169966:11001",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 34,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -14381.7,
+  "wy": 374.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go173095:11324",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 42,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2051.6,
+  "wy": -4839.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go61035:11343",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 126,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6370.1,
+  "wy": -3130.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go61036:11354",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 126,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6372.3,
+  "wy": -3128.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go173064:11598",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 41,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2048.7,
+  "wy": -4812.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go144132:11773",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 14,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5344.3,
+  "wy": -2945.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go144133:11819",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 14,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5340.1,
+  "wy": -2940.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147036:11838",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 17,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4810.1,
+  "wy": -2681.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147037:11839",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 17,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4806.6,
+  "wy": -2679.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147038:11840",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 17,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4809.1,
+  "wy": -2681.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147041:11842",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 17,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4805.4,
+  "wy": -2678.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147040:11848",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 17,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4807.6,
+  "wy": -2680
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32596:11856",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 108,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5281.1,
+  "wy": -2967.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32596:11989",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 109,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5316.7,
+  "wy": -2983.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go34031:12010",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 111,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5856.6,
+  "wy": -2646.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go34026:12011",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 111,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5855.5,
+  "wy": -2642.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go34027:12024",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 111,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5852.8,
+  "wy": -2644.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go34028:12025",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 111,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5854.6,
+  "wy": -2643.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go34030:12026",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 111,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5852.0,
+  "wy": -2647.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go34029:12030",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 111,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5853.5,
+  "wy": -2643.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147279:12031",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 21,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5398.9,
+  "wy": -2956.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147792:12034",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 24,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5375.6,
+  "wy": -2960
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147793:12035",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 24,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -5385.4,
+  "wy": -2972.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51702:12067",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 119,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 379.9,
+  "wy": -4710.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go50983:12079",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 119,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 374.2,
+  "wy": -4708.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51703:12083",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 119,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 369.1,
+  "wy": -4702.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go153460:12641",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 31,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10896,
+  "wy": -3187.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go153459:12642",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 31,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10894.9,
+  "wy": -3185.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go20738:12687",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 97,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 787.8,
+  "wy": -1821.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go20739:12689",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 97,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 785.5,
+  "wy": -1821.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go146441:12705",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 15,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1990.5,
+  "wy": -3611.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go147285:12799",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 16,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10950.9,
+  "wy": -3456.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147282:12802",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 16,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10944.5,
+  "wy": -3461.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147283:12809",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 16,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10951.6,
+  "wy": -3450.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go146441:12810",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 16,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10950.2,
+  "wy": -3463.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147284:12827",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 16,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10957.2,
+  "wy": -3458.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go50983:13155",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 120,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -341.1,
+  "wy": -2567.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go56897:13261",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 98,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1068.0,
+  "wy": -3534.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go138316:13301",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 10,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -2287.6,
+  "wy": -1934.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go138317:13306",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 10,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -2287.2,
+  "wy": -1943.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147282:13352",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 15,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1989.1,
+  "wy": -3605.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147283:13354",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 15,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -2002.5,
+  "wy": -3605.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147284:13356",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 15,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1998.0,
+  "wy": -3614.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go147285:13360",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 15,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1996.6,
+  "wy": -3608.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go61035:13441",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 127,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4081.5,
+  "wy": -2355.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go61036:13444",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 127,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4078.9,
+  "wy": -2354.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go2010:13765",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 4,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -3790.3,
+  "wy": -870.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go20986:13766",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 4,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -3795.0,
+  "wy": -862.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go23302:13810",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 100,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8421,
+  "wy": 616.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go23303:13812",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 100,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8425,
+  "wy": 614.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go23304:13813",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 100,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8421,
+  "wy": 613.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go23305:13814",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 100,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8425,
+  "wy": 618.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go24745:13968",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 100,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8420,
+  "wy": 633.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go24746:13970",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 100,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8427.6,
+  "wy": 631.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go3187:14068",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 103,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10618.6,
+  "wy": -1153.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go20689:14076",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 96,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10357,
+  "wy": -1251.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go92419:14118",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 131,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10331.6,
+  "wy": 382.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go175383:14264",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 48,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -2369.4,
+  "wy": -2512.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32582:14271",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 105,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -2607.8,
+  "wy": -2280.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32584:14272",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 105,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -2604.6,
+  "wy": -2279.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go34572:14273",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 105,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -2603.5,
+  "wy": -2284.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32585:14274",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 105,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -2599.1,
+  "wy": -2281.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32583:14275",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 105,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -2602.1,
+  "wy": -2279.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go123244:14350",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 4,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -3792.3,
+  "wy": -859.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go4088:14351",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 4,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -3798.6,
+  "wy": -864.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go4090:14352",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 4,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -3792.0,
+  "wy": -865.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go4087:14353",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 4,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -3785.6,
+  "wy": -866.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go4089:14443",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 4,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -3798.5,
+  "wy": -870.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177280:14536",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 74,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10315.8,
+  "wy": -495.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go175078:14554",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 46,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4202.6,
+  "wy": -2367.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go21678:14774",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 98,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1067.0,
+  "wy": -3530.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go38491:14796",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 112,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10594.3,
+  "wy": -1159.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go38493:14797",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 112,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10593.5,
+  "wy": -1165.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go38494:14798",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 112,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10600.7,
+  "wy": -1154.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go38495:14799",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 112,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10595.1,
+  "wy": -1152.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go38492:14800",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 112,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10588,
+  "wy": -1157.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go92011:14962",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 130,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8388,
+  "wy": 684.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go2728:15217",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 102,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1252.4,
+  "wy": -2548.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go2727:15396",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 101,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -937.0,
+  "wy": -3482.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51948:15726",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 125,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -425.7,
+  "wy": -3163.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go51949:15728",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 125,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -426.5,
+  "wy": -3162.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go169968:15732",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 35,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -925.5,
+  "wy": -3690.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go169969:15733",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 35,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -923.1,
+  "wy": -3686.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51702:15739",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 120,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -339.2,
+  "wy": -2573.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51703:15741",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 120,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -340.1,
+  "wy": -2560.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go2726:16559",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 101,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -933.5,
+  "wy": -3480.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go2729:16566",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 102,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1256.3,
+  "wy": -2549.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go2572:17010",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 5,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -563.7,
+  "wy": 38.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go2573:17011",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 5,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -574.5,
+  "wy": 45.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go1796:17013",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 82,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -551.6,
+  "wy": -1434.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go1797:17014",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 82,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -550.3,
+  "wy": -1437.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go1897:17016",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 93,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -822.0,
+  "wy": -572.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go1896:17141",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 93,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -819.3,
+  "wy": -571.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go141838:17240",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 11,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -7199.1,
+  "wy": -3766.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go141839:17243",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 11,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -7197.1,
+  "wy": -3764.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go141840:17248",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 12,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -7387.5,
+  "wy": -4726.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go141841:17252",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 12,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -7390.0,
+  "wy": -4725.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go186218:17328",
+  "instanceId": 1,
+  "singleSource": true,
+  "siteId": 91,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -8236.7,
+  "wy": -4312.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go184617:17426",
+  "instanceId": 0,
+  "singleSource": true,
+  "siteId": 90,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -160.1,
+  "wy": -866.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go184616:17761",
+  "instanceId": 0,
+  "singleSource": true,
+  "siteId": 90,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -158.7,
+  "wy": -864.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go50468:18124",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 116,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1240.2,
+  "wy": 112.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go50469:18126",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 116,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1240.5,
+  "wy": 104.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go123244:18561",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 5,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -565.5,
+  "wy": 41.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go4088:18567",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 5,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -572.3,
+  "wy": 46.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go4090:18568",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 5,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -571.9,
+  "wy": 39.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go4087:18585",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 5,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -571.6,
+  "wy": 33.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go4089:18598",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 5,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -578.0,
+  "wy": 45.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go61035:20399",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 128,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1296.7,
+  "wy": -1220.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go61036:20469",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 128,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1294.8,
+  "wy": -1222.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go3222:20560",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 104,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1890.7,
+  "wy": -1092.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go3223:20562",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 104,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1887.0,
+  "wy": -1093.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go4089:26787",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 6,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -9459.5,
+  "wy": 102.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go4087:26788",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 6,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -9465.0,
+  "wy": 90.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go123244:26789",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 6,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -9454.9,
+  "wy": 90.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go4088:26790",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 6,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -9455,
+  "wy": 98.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go4090:26791",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 6,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -9460.0,
+  "wy": 94.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51706:29667",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 124,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10404,
+  "wy": -3257.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go50985:29668",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 124,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10398.6,
+  "wy": -3260.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51707:29669",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 124,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10394.2,
+  "wy": -3267.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go17190:30166",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 38,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1981.1,
+  "wy": 442.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go17191:30168",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 38,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1978.8,
+  "wy": 443.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go175144:30172",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 47,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 196.7,
+  "wy": 1173.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go50984:30175",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 123,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1890.8,
+  "wy": 620.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go175145:30177",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 47,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 200.8,
+  "wy": 1175.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go1745:31085",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 44,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -11042.4,
+  "wy": 1452.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go21701:31954",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 99,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10123.2,
+  "wy": 1058.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177278:32012",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 65,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 157.0,
+  "wy": 1190.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go130666:32297",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 8,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10267.1,
+  "wy": 1394.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go130668:32298",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 9,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10651.6,
+  "wy": 1106.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go130667:32336",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 9,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -10650.1,
+  "wy": 1104.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go175851:32655",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 50,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1689.6,
+  "wy": 3082.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go175852:32658",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 50,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1698.9,
+  "wy": 3083.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51704:32667",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 123,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1891.9,
+  "wy": 626.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51705:32669",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 123,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -1892.9,
+  "wy": 612.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go38491:34300",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 113,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -344.8,
+  "wy": 1502.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go38493:34301",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 113,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -350.6,
+  "wy": 1505.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go38494:34302",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 113,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -337.1,
+  "wy": 1504.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go38495:34303",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 113,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -338.9,
+  "wy": 1498.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go38492:34304",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 113,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -346.7,
+  "wy": 1495.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go2014:42484",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 95,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -9257.0,
+  "wy": -2232.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go2015:42510",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 95,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -9261.3,
+  "wy": -2228.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:42907",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 53,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8753.3,
+  "wy": 1106.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:42908",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 53,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8760.0,
+  "wy": 1106.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:42909",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 53,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8759.2,
+  "wy": 1111.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:42910",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 53,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -8755.3,
+  "wy": 1103.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go1743:44762",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 43,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2039.0,
+  "wy": 150.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go1744:44763",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 43,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2038.6,
+  "wy": 147.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go38491:44871",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 114,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2230.7,
+  "wy": 313.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go38493:44872",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 114,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2230.6,
+  "wy": 307.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go38494:44873",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 114,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2225.0,
+  "wy": 319.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go38495:44874",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 114,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2230.8,
+  "wy": 320.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go38492:44875",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 114,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2237.2,
+  "wy": 314.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go113753:44908",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 2,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 1693.9,
+  "wy": 282.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go52175:44916",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 115,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 1392.6,
+  "wy": 148.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go52176:44917",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 2,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 1684.7,
+  "wy": 276.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go77813:44941",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 2,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 1681.8,
+  "wy": 286.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go113754:44949",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 2,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 1694.1,
+  "wy": 294.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go40303:44988",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 115,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 1395.3,
+  "wy": 140.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go148957:45333",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 25,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2974.2,
+  "wy": -1495.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go148960:45334",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 25,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2979.0,
+  "wy": -1491.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go148958:45335",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 25,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2979.5,
+  "wy": -1483.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go148959:45336",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 25,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2984.0,
+  "wy": -1486.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go148956:45337",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 25,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2984.2,
+  "wy": -1495.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go181130:45606",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 88,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2261.4,
+  "wy": -5322.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go181131:45607",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 88,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2264.1,
+  "wy": -5316.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go148957:45688",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 26,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 1548.4,
+  "wy": -5393.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go148960:45689",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 26,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 1548.7,
+  "wy": -5387.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go148958:45690",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 26,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 1543.2,
+  "wy": -5381.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go148959:45691",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 26,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 1549.0,
+  "wy": -5380.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go148956:45692",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 26,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 1555.2,
+  "wy": -5386.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go179887:46052",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 85,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -588.4,
+  "wy": -4547.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go179886:46082",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 85,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -593.1,
+  "wy": -4546.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go61035:46109",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 129,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 333.8,
+  "wy": -2117.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go61036:46125",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 129,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 333.2,
+  "wy": -2114.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32582:46159",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 106,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 208.3,
+  "wy": -1963.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32584:46160",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 106,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 211.4,
+  "wy": -1961.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go34572:46161",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 106,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 212.7,
+  "wy": -1966.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32591:46162",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 106,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 221.6,
+  "wy": -1955.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32592:46163",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 106,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 207.4,
+  "wy": -1953.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32590:46165",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 106,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 226.3,
+  "wy": -1961.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32585:46167",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 106,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 217.0,
+  "wy": -1963.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32593:46168",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 106,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 218.2,
+  "wy": -1953.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32583:46169",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 106,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 214.0,
+  "wy": -1961.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go32594:46170",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 106,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 203.4,
+  "wy": -1955.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147036:46181",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 18,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 265.6,
+  "wy": -2216.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147037:46182",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 18,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 268.9,
+  "wy": -2214.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147039:46184",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 18,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 267.0,
+  "wy": -2215.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147041:46185",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 18,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 270.0,
+  "wy": -2212.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go147040:46191",
+  "instanceId": 0,
+  "singleSource": false,
+  "siteId": 18,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 267.9,
+  "wy": -2214.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go176508:47584",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 51,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 990.2,
+  "wy": 1006.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go176509:47586",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 51,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 988.2,
+  "wy": 1005.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177280:47588",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 75,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2659.5,
+  "wy": 1447.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go50830:47601",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 117,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 109.2,
+  "wy": -591.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go50831:47603",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 117,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 112.1,
+  "wy": -591.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go50983:47835",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 122,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2541.9,
+  "wy": -3389.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177278:47985",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 66,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 9554.6,
+  "wy": 1655.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177277:47989",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 64,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2904.1,
+  "wy": -1400.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177278:47990",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 64,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2904.4,
+  "wy": -1399.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177278:47991",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 67,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2368.1,
+  "wy": -1720.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177278:47992",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 68,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 1870.7,
+  "wy": -1771.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51702:48177",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 122,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2546.4,
+  "wy": -3393.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go51703:48178",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 122,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 2539.3,
+  "wy": -3382.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177274:48628",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 61,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 6410.4,
+  "wy": 465.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177280:48630",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 61,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 6409.3,
+  "wy": 467.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go92490:48632",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 132,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 6542.9,
+  "wy": 434.3
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go92489:48634",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 132,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 6546.1,
+  "wy": 438.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177276:48817",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 63,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 4582.8,
+  "wy": -218.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177275:48818",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 62,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 4841.2,
+  "wy": -379.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go179863:49092",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 84,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 6696.5,
+  "wy": -4645.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go179864:49093",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 84,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 6697.9,
+  "wy": -4642.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177273:49196",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 60,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 7793.5,
+  "wy": -2446.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177278:49205",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 69,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 7984.1,
+  "wy": -2504.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177280:49206",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 76,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 7853.3,
+  "wy": -2593.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177280:49207",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 60,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 7790.8,
+  "wy": -2446.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177281:49378",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 78,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6833.0,
+  "wy": 832.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go180913:49393",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 87,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6865.7,
+  "wy": 754.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go180914:49394",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 87,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -6859.4,
+  "wy": 749.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:49711",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 54,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 9727.5,
+  "wy": 962.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177278:49718",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 70,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 10675.4,
+  "wy": 1857.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177278:49719",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 71,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 10709.1,
+  "wy": 762.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177278:49721",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 72,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 9859.6,
+  "wy": 588.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177278:49722",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 54,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 9729.0,
+  "wy": 961.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177280:49725",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 77,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 9676.5,
+  "wy": 1409.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go1685:49803",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 32,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": 9916.1,
+  "wy": 2308.0
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177279:50053",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 73,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4512.7,
+  "wy": -781.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177281:50054",
+  "instanceId": 1,
+  "singleSource": false,
+  "siteId": 79,
+  "sources": [
+   "cmangos-classic-db",
+   "pfQuest"
+  ],
+  "wx": -4509.6,
+  "wy": 1257.6
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:66337",
+  "instanceId": 1,
+  "singleSource": true,
+  "siteId": 55,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -4447.9,
+  "wy": 1409.8
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:66338",
+  "instanceId": 1,
+  "singleSource": true,
+  "siteId": 55,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -4446.8,
+  "wy": 1422.2
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:66339",
+  "instanceId": 1,
+  "singleSource": true,
+  "siteId": 56,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -4434.1,
+  "wy": 1432.9
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:66340",
+  "instanceId": 1,
+  "singleSource": true,
+  "siteId": 57,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -4433.7,
+  "wy": 1393.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:66341",
+  "instanceId": 1,
+  "singleSource": true,
+  "siteId": 57,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -4419.8,
+  "wy": 1394.4
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:66342",
+  "instanceId": 1,
+  "singleSource": true,
+  "siteId": 56,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -4419.5,
+  "wy": 1431.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:66343",
+  "instanceId": 1,
+  "singleSource": true,
+  "siteId": 56,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -4409.8,
+  "wy": 1420.5
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:66344",
+  "instanceId": 1,
+  "singleSource": true,
+  "siteId": 56,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -4408.9,
+  "wy": 1406.1
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:66345",
+  "instanceId": 1,
+  "singleSource": true,
+  "siteId": 58,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -4401.2,
+  "wy": 3178.7
+ },
+ {
+  "access": "world",
+  "confidence": "verified-focus",
+  "focusId": "moonwell",
+  "id": "cm:go177272:66348",
+  "instanceId": 1,
+  "singleSource": true,
+  "siteId": 59,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": 2711.1,
+  "wy": -1879.4
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "blackAnvil",
+  "id": "cm:go172911:2300284",
+  "instanceId": 230,
+  "singleSource": true,
+  "siteId": 39,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": 895.1,
+  "wy": -273.6
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "blackForge",
+  "id": "cm:go174045:2300287",
+  "instanceId": 230,
+  "singleSource": true,
+  "siteId": 39,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": 1211.4,
+  "wy": -443.7
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "alchemyLab",
+  "id": "cm:go177387:2890065",
+  "instanceId": 289,
+  "singleSource": true,
+  "siteId": 80,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": 38.8,
+  "wy": 163.7
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go123207:3600013",
+  "instanceId": 36,
+  "singleSource": true,
+  "siteId": 3,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -205.7,
+  "wy": -574.6
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go123208:3600014",
+  "instanceId": 36,
+  "singleSource": true,
+  "siteId": 3,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -210.4,
+  "wy": -579.2
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go123209:3600015",
+  "instanceId": 36,
+  "singleSource": true,
+  "siteId": 3,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -201.0,
+  "wy": -579.4
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "forge",
+  "id": "cm:go123210:3600016",
+  "instanceId": 36,
+  "singleSource": true,
+  "siteId": 3,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -205.8,
+  "wy": -584.0
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go123211:3600017",
+  "instanceId": 36,
+  "singleSource": true,
+  "siteId": 3,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -206.0,
+  "wy": -613.3
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go123212:3600018",
+  "instanceId": 36,
+  "singleSource": true,
+  "siteId": 3,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -196.4,
+  "wy": -611.0
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "anvil",
+  "id": "cm:go123213:3600019",
+  "instanceId": 36,
+  "singleSource": true,
+  "siteId": 3,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -196.5,
+  "wy": -605.4
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "alchemyLab",
+  "id": "cm:go177387:4690008",
+  "instanceId": 469,
+  "singleSource": true,
+  "siteId": 81,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -7537.9,
+  "wy": -1009.4
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "alchemyLab",
+  "id": "cm:go180631:4690101",
+  "instanceId": 469,
+  "singleSource": true,
+  "siteId": 81,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -7545.9,
+  "wy": -978.5
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "alchemyLab",
+  "id": "cm:go180632:4690102",
+  "instanceId": 469,
+  "singleSource": true,
+  "siteId": 81,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": -7554.9,
+  "wy": -1039.9
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "icebellowAnvil",
+  "id": "cm:go181234:5330033",
+  "instanceId": 533,
+  "singleSource": true,
+  "siteId": 89,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": 2904.9,
+  "wy": -3286.1
+ },
+ {
+  "access": "instance",
+  "confidence": "verified-focus",
+  "focusId": "icebellowAnvil",
+  "id": "cm:go181234:5330034",
+  "instanceId": 533,
+  "singleSource": true,
+  "siteId": 89,
+  "sources": [
+   "cmangos-classic-db"
+  ],
+  "wx": 2917.3,
+  "wy": -3278.2
+ }
+]

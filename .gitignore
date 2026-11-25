@@ -4,3 +4,4 @@ Libs/
 luacov.*.out
 __pycache__/
 *.pyc
+data/raw/

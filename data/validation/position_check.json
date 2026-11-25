@@ -1,0 +1,251 @@
+{
+ "maxYards": 14300.94,
+ "medianYards": 1.1,
+ "outlierShare": 0.0074,
+ "outliers": [
+  {
+   "cmangos": [
+    -4401.2,
+    3178.7
+   ],
+   "entry": 177272,
+   "guid": 66345,
+   "map": 1,
+   "name": "Moonwell",
+   "pfquest": [
+    9727.1,
+    963.3
+   ],
+   "yards": 14300.94
+  },
+  {
+   "cmangos": [
+    -4447.9,
+    1409.8
+   ],
+   "entry": 177272,
+   "guid": 66337,
+   "map": 1,
+   "name": "Moonwell",
+   "pfquest": [
+    9727.1,
+    963.3
+   ],
+   "yards": 14182.03
+  },
+  {
+   "cmangos": [
+    -4446.8,
+    1422.2
+   ],
+   "entry": 177272,
+   "guid": 66338,
+   "map": 1,
+   "name": "Moonwell",
+   "pfquest": [
+    9727.1,
+    963.3
+   ],
+   "yards": 14181.33
+  },
+  {
+   "cmangos": [
+    -4434.1,
+    1432.9
+   ],
+   "entry": 177272,
+   "guid": 66339,
+   "map": 1,
+   "name": "Moonwell",
+   "pfquest": [
+    9727.1,
+    963.3
+   ],
+   "yards": 14168.98
+  },
+  {
+   "cmangos": [
+    -4433.7,
+    1393.5
+   ],
+   "entry": 177272,
+   "guid": 66340,
+   "map": 1,
+   "name": "Moonwell",
+   "pfquest": [
+    9727.1,
+    963.3
+   ],
+   "yards": 14167.33
+  },
+  {
+   "cmangos": [
+    -4419.5,
+    1431.5
+   ],
+   "entry": 177272,
+   "guid": 66342,
+   "map": 1,
+   "name": "Moonwell",
+   "pfquest": [
+    9727.1,
+    963.3
+   ],
+   "yards": 14154.35
+  },
+  {
+   "cmangos": [
+    -4419.8,
+    1394.4
+   ],
+   "entry": 177272,
+   "guid": 66341,
+   "map": 1,
+   "name": "Moonwell",
+   "pfquest": [
+    9727.1,
+    963.3
+   ],
+   "yards": 14153.47
+  },
+  {
+   "cmangos": [
+    -4409.8,
+    1420.5
+   ],
+   "entry": 177272,
+   "guid": 66343,
+   "map": 1,
+   "name": "Moonwell",
+   "pfquest": [
+    9727.1,
+    963.3
+   ],
+   "yards": 14144.29
+  },
+  {
+   "cmangos": [
+    -4408.9,
+    1406.1
+   ],
+   "entry": 177272,
+   "guid": 66344,
+   "map": 1,
+   "name": "Moonwell",
+   "pfquest": [
+    9727.1,
+    963.3
+   ],
+   "yards": 14142.93
+  },
+  {
+   "cmangos": [
+    1870.4,
+    -1771.9
+   ],
+   "entry": 177272,
+   "guid": 66346,
+   "map": 1,
+   "name": "Moonwell",
+   "pfquest": [
+    9727.1,
+    963.3
+   ],
+   "yards": 8319.2
+  },
+  {
+   "cmangos": [
+    1870.7,
+    -1771.5
+   ],
+   "entry": 177272,
+   "guid": 66347,
+   "map": 1,
+   "name": "Moonwell",
+   "pfquest": [
+    9727.1,
+    963.3
+   ],
+   "yards": 8318.78
+  },
+  {
+   "cmangos": [
+    2711.1,
+    -1879.4
+   ],
+   "entry": 177272,
+   "guid": 66348,
+   "map": 1,
+   "name": "Moonwell",
+   "pfquest": [
+    9727.1,
+    963.3
+   ],
+   "yards": 7570.02
+  },
+  {
+   "cmangos": [
+    2711.6,
+    -1879.4
+   ],
+   "entry": 177272,
+   "guid": 66349,
+   "map": 1,
+   "name": "Moonwell",
+   "pfquest": [
+    9727.1,
+    963.3
+   ],
+   "yards": 7569.56
+  },
+  {
+   "cmangos": [
+    -4118.4,
+    -1259.8
+   ],
+   "entry": 29150,
+   "guid": 10437,
+   "map": 0,
+   "name": "Dwarven Fire",
+   "pfquest": [
+    -2561.4,
+    -2345.6
+   ],
+   "yards": 1898.21
+  },
+  {
+   "cmangos": [
+    -4119.3,
+    -1260.4
+   ],
+   "entry": 29151,
+   "guid": 10438,
+   "map": 0,
+   "name": "Dwarven Fire",
+   "pfquest": [
+    -2561.4,
+    -2341.5
+   ],
+   "yards": 1896.27
+  },
+  {
+   "cmangos": [
+    -4152.3,
+    -1137.4
+   ],
+   "entry": 22223,
+   "guid": 10474,
+   "map": 0,
+   "name": "Dwarven Fire",
+   "pfquest": [
+    -4033.2,
+    -1489.6
+   ],
+   "yards": 371.79
+  }
+ ],
+ "outliersOver10yd": 16,
+ "p90Yards": 2.5,
+ "pairs": 2172,
+ "pass": true
+}

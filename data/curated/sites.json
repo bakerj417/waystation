@@ -1,0 +1,4 @@
+{
+  "_comment": "Hand-curated overrides. A site whose centre lies within `radius` yd of (instanceId, wx, wy) takes this entry's name/faction/access. Faction is otherwise derived from nearby NPCs (tools/etl/build_sites.py). Add entries only with evidence (CMaNGOS creatures or an in-game check) and say which in `evidence`.",
+  "sites": []
+}

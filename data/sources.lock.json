@@ -1,0 +1,19 @@
+{
+  "pfquest": {
+    "repo": "https://github.com/shagu/pfQuest.git",
+    "commit": "104f35678ca39ab1fb78b655f815cc7016f5e0c8",
+    "license": "MIT"
+  },
+  "classicDb": {
+    "repo": "https://github.com/cmangos/classic-db",
+    "commit": "13e933726f386399d9820138fbd1123e7cda86c8",
+    "file": "Full_DB/ClassicDB_1_12_1_z2815.sql.gz",
+    "license": "GPL-3.0"
+  },
+  "wago": {
+    "build": "1.60.1.71139",
+    "tables": ["SpellFocusObject", "SkillLine", "SkillLineAbility", "SpellCastingRequirements", "SpellReagents", "FactionTemplate", "ItemSparse", "AreaTrigger", "Map"],
+    "downloaded": "2026-11-25",
+    "license": "Blizzard game data (derived facts only)"
+  }
+}

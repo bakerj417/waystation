@@ -1,0 +1,8594 @@
+[
+ {
+  "access": "friendly-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 1,
+  "instanceId": 1,
+  "members": [
+   "cm:go104555:1692"
+  ],
+  "name": "Durotar - near Tai'tasi",
+  "wx": -812.9,
+  "wy": -4941.0,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 2,
+  "instanceId": 0,
+  "members": [
+   "cm:go113753:44908",
+   "cm:go113754:44949",
+   "cm:go52176:44917",
+   "cm:go77813:44941",
+   "cm:npc4596:trainer164:1682:286",
+   "cm:npc4597:vendor164:1685:284",
+   "cm:npc4605:trainer164:1692:296"
+  ],
+  "name": "Undercity - Basil Frye",
+  "wx": 1687.6,
+  "wy": 286.4,
+  "zone": "Undercity"
+ },
+ {
+  "access": "instance",
+  "areaId": 40,
+  "dungeonMapId": 36,
+  "faction": null,
+  "index": 3,
+  "instanceId": 0,
+  "members": [
+   "cm:go123207:3600013",
+   "cm:go123208:3600014",
+   "cm:go123209:3600015",
+   "cm:go123210:3600016",
+   "cm:go123211:3600017",
+   "cm:go123212:3600018",
+   "cm:go123213:3600019"
+  ],
+  "name": "Deadmines (dungeon entrance)",
+  "wx": -11208.3,
+  "wy": 1686.7,
+  "zone": "Westfall"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 11,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 4,
+  "instanceId": 0,
+  "members": [
+   "cm:go123244:14350",
+   "cm:go2010:13765",
+   "cm:go20986:13766",
+   "cm:go4087:14353",
+   "cm:go4088:14351",
+   "cm:go4089:14443",
+   "cm:go4090:14352"
+  ],
+  "name": "Wetlands - near Samor Festivus",
+  "wx": -3793.2,
+  "wy": -865.5,
+  "zone": "Wetlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 5,
+  "instanceId": 0,
+  "members": [
+   "cm:go123244:18561",
+   "cm:go2572:17010",
+   "cm:go2573:17011",
+   "cm:go4087:18585",
+   "cm:go4088:18567",
+   "cm:go4089:18598",
+   "cm:go4090:18568"
+  ],
+  "name": "Hillsbrad Foothills - 32, 46",
+  "wx": -571.1,
+  "wy": 41.5,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 6,
+  "instanceId": 0,
+  "members": [
+   "cm:go123244:26789",
+   "cm:go4087:26788",
+   "cm:go4088:26790",
+   "cm:go4089:26787",
+   "cm:go4090:26791",
+   "cm:npc514:trainer164:-9457:88"
+  ],
+  "name": "Elwynn Forest - Smith Argus",
+  "wx": -9458.5,
+  "wy": 93.8,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 15,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 7,
+  "instanceId": 1,
+  "members": [
+   "cm:go123244:8816",
+   "cm:go4087:8822",
+   "cm:go4088:8817",
+   "cm:go4089:8805",
+   "cm:go4090:8821"
+  ],
+  "name": "Dustwallow Marsh - 65, 50",
+  "wx": -3793.5,
+  "wy": -4368.7,
+  "zone": "Dustwallow Marsh"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 40,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 8,
+  "instanceId": 0,
+  "members": [
+   "cm:go130666:32297"
+  ],
+  "name": "Westfall - 46, 37",
+  "wx": -10267.1,
+  "wy": 1394.0,
+  "zone": "Westfall"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 40,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 9,
+  "instanceId": 0,
+  "members": [
+   "cm:go130667:32336",
+   "cm:go130668:32298"
+  ],
+  "name": "Westfall - 55, 54",
+  "wx": -10650.9,
+  "wy": 1105.9,
+  "zone": "Westfall"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 10,
+  "instanceId": 1,
+  "members": [
+   "cm:go138316:13301",
+   "cm:go138317:13306"
+  ],
+  "name": "Mulgore - 78, 59",
+  "wx": -2287.4,
+  "wy": -1939.3,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 440,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 11,
+  "instanceId": 1,
+  "members": [
+   "cm:go141838:17240",
+   "cm:go141839:17243",
+   "cm:npc5411:vendor164:-7200:-3770"
+  ],
+  "name": "Tanaris - Krinkle Goodsteel",
+  "wx": -7198.9,
+  "wy": -3766.8,
+  "zone": "Tanaris"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 440,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 12,
+  "instanceId": 1,
+  "members": [
+   "cm:go141840:17248",
+   "cm:go141841:17252"
+  ],
+  "name": "Tanaris - 65, 33",
+  "wx": -7388.8,
+  "wy": -4725.8,
+  "zone": "Tanaris"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 13,
+  "instanceId": 0,
+  "members": [
+   "cm:go142077:9946",
+   "cm:go142078:9937"
+  ],
+  "name": "Stranglethorn Vale - 51, 21",
+  "wx": -12040.9,
+  "wy": -1007.8,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 14,
+  "instanceId": 0,
+  "members": [
+   "cm:go144132:11773",
+   "cm:go144133:11819"
+  ],
+  "name": "Loch Modan - near Yanni Stoutheart",
+  "wx": -5342.2,
+  "wy": -2942.8,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 17,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 15,
+  "instanceId": 1,
+  "members": [
+   "cm:go146441:12705",
+   "cm:go147282:13352",
+   "cm:go147283:13354",
+   "cm:go147284:13356",
+   "cm:go147285:13360"
+  ],
+  "name": "The Barrens - 62, 53",
+  "wx": -1995.3,
+  "wy": -3609.2,
+  "zone": "The Barrens"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 8,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 16,
+  "instanceId": 0,
+  "members": [
+   "cm:go146441:12810",
+   "cm:go147282:12802",
+   "cm:go147283:12809",
+   "cm:go147284:12827",
+   "cm:go147285:12799"
+  ],
+  "name": "Swamp of Sorrows - near Nina Lightbrew",
+  "wx": -10950.9,
+  "wy": -3458.2,
+  "zone": "Swamp of Sorrows"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 17,
+  "instanceId": 0,
+  "members": [
+   "cm:go147036:11838",
+   "cm:go147037:11839",
+   "cm:go147038:11840",
+   "cm:go147040:11848",
+   "cm:go147041:11842"
+  ],
+  "name": "Loch Modan - 25, 17",
+  "wx": -4807.8,
+  "wy": -2680.1,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 47,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 18,
+  "instanceId": 0,
+  "members": [
+   "cm:go147036:46181",
+   "cm:go147037:46182",
+   "cm:go147039:46184",
+   "cm:go147040:46191",
+   "cm:go147041:46185"
+  ],
+  "name": "The Hinterlands - 17, 47",
+  "wx": 267.9,
+  "wy": -2214.8,
+  "zone": "The Hinterlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 19,
+  "instanceId": 0,
+  "members": [
+   "cm:go147043:10902",
+   "cm:go147044:10897",
+   "cm:go147045:10898",
+   "cm:go34034:10893",
+   "cm:go34035:10894",
+   "cm:go34037:10895"
+  ],
+  "name": "Loch Modan - 16, 55",
+  "wx": -5491.5,
+  "wy": -2425.5,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 20,
+  "instanceId": 0,
+  "members": [
+   "cm:go147046:10908",
+   "cm:go147047:10909",
+   "cm:go147048:10937",
+   "cm:go147049:10911",
+   "cm:go34032:10942",
+   "cm:go34033:10907",
+   "cm:go34036:10938"
+  ],
+  "name": "Loch Modan - 13, 39",
+  "wx": -5209.0,
+  "wy": -2353.3,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 21,
+  "instanceId": 0,
+  "members": [
+   "cm:go147279:12031"
+  ],
+  "name": "Loch Modan - near Yanni Stoutheart",
+  "wx": -5398.9,
+  "wy": -2956.5,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 22,
+  "instanceId": 0,
+  "members": [
+   "cm:go147786:1036",
+   "cm:npc1699:trainer185:-5594:-546"
+  ],
+  "name": "Dun Morogh - Gremlock Pilsnor",
+  "wx": -5601.4,
+  "wy": -547.8,
+  "zone": "Dun Morogh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 23,
+  "instanceId": 0,
+  "members": [
+   "cm:go147787:1077",
+   "cm:npc1247:vendor185:-5602:-531",
+   "cm:npc2326:trainer129:-5604:-521"
+  ],
+  "name": "Dun Morogh - Thamner Pol",
+  "wx": -5604.7,
+  "wy": -527.2,
+  "zone": "Dun Morogh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 24,
+  "instanceId": 0,
+  "members": [
+   "cm:go147792:12034",
+   "cm:go147793:12035",
+   "cm:npc1465:vendor129:-5392:-2975",
+   "cm:npc1465:vendor164:-5392:-2975",
+   "cm:npc1465:vendor165:-5392:-2975",
+   "cm:npc1465:vendor197:-5392:-2975",
+   "cm:npc1682:vendor129:-5382:-2952",
+   "cm:npc1682:vendor185:-5382:-2952",
+   "cm:npc6734:vendor185:-5378:-2974"
+  ],
+  "name": "Loch Modan - Drac Roughcut",
+  "wx": -5385.5,
+  "wy": -2967.8,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 28,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 25,
+  "instanceId": 0,
+  "members": [
+   "cm:go148956:45337",
+   "cm:go148957:45333",
+   "cm:go148958:45335",
+   "cm:go148959:45336",
+   "cm:go148960:45334"
+  ],
+  "name": "Western Plaguelands - 44, 13",
+  "wx": 2980.2,
+  "wy": -1490.5,
+  "zone": "Western Plaguelands"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 139,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 26,
+  "instanceId": 0,
+  "members": [
+   "cm:go148956:45692",
+   "cm:go148957:45688",
+   "cm:go148958:45690",
+   "cm:go148959:45691",
+   "cm:go148960:45689"
+  ],
+  "name": "Eastern Plaguelands - 83, 87",
+  "wx": 1548.9,
+  "wy": -5385.7,
+  "zone": "Eastern Plaguelands"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 51,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 27,
+  "instanceId": 0,
+  "members": [
+   "cm:go152032:6937",
+   "cm:go152033:6940",
+   "cm:go152034:6881"
+  ],
+  "name": "Searing Gorge - 40, 49",
+  "wx": -6830.5,
+  "wy": -1223.0,
+  "zone": "Searing Gorge"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 51,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 28,
+  "instanceId": 0,
+  "members": [
+   "cm:go152041:6941",
+   "cm:go152042:6927"
+  ],
+  "name": "Searing Gorge - 41, 43",
+  "wx": -6744.9,
+  "wy": -1247.5,
+  "zone": "Searing Gorge"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 51,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 29,
+  "instanceId": 0,
+  "members": [
+   "cm:go152045:6935",
+   "cm:go152046:6890"
+  ],
+  "name": "Searing Gorge - 50, 40",
+  "wx": -6688.2,
+  "wy": -1427.5,
+  "zone": "Searing Gorge"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 51,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 30,
+  "instanceId": 0,
+  "members": [
+   "cm:go153240:6932"
+  ],
+  "name": "Searing Gorge - 25, 25",
+  "wx": -6471.1,
+  "wy": -884.1,
+  "zone": "Searing Gorge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 8,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 31,
+  "instanceId": 0,
+  "members": [
+   "cm:go153459:12642",
+   "cm:go153460:12641"
+  ],
+  "name": "Swamp of Sorrows - 42, 83",
+  "wx": -10895.5,
+  "wy": -3186.4,
+  "zone": "Swamp of Sorrows"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 32,
+  "instanceId": 1,
+  "members": [
+   "cm:go1685:49803"
+  ],
+  "name": "Darnassus - 60, 46",
+  "wx": 9916.1,
+  "wy": 2308.0,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 33,
+  "instanceId": 0,
+  "members": [
+   "cm:go1685:95",
+   "cm:npc11028:trainer202:-4802:-1248",
+   "cm:npc11029:trainer202:-4796:-1247",
+   "cm:npc5174:trainer202:-4799:-1255",
+   "cm:npc5175:vendor202:-4794:-1250"
+  ],
+  "name": "Ironforge - Jemma Quikswitch",
+  "wx": -4801.4,
+  "wy": -1250.1,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 34,
+  "instanceId": 0,
+  "members": [
+   "cm:go169966:11001",
+   "cm:go21679:11000",
+   "cm:go2574:63",
+   "cm:go2575:10118",
+   "cm:npc2836:trainer164:-14383:371",
+   "cm:npc2847:vendor164:-14380:366"
+  ],
+  "name": "Stranglethorn Vale - Brikk Keencraft",
+  "wx": -14380.4,
+  "wy": 371.0,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 35,
+  "instanceId": 1,
+  "members": [
+   "cm:go169968:15732",
+   "cm:go169969:15733"
+  ],
+  "name": "Durotar - 33, 78",
+  "wx": -924.3,
+  "wy": -3688.9,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 36,
+  "instanceId": 0,
+  "members": [
+   "cm:go171713:5453",
+   "cm:go171714:5459",
+   "cm:go171715:6866",
+   "cm:go171717:5430",
+   "cm:npc10276:trainer164:-4794:-1128",
+   "cm:npc10277:trainer164:-4790:-1127",
+   "cm:npc11146:trainer164:-4799:-1112",
+   "cm:npc4258:trainer164:-4788:-1129",
+   "cm:npc4259:vendor164:-4795:-1123",
+   "cm:npc5164:trainer164:-4795:-1109"
+  ],
+  "name": "Ironforge - Bengus Deepforge",
+  "wx": -4795.1,
+  "wy": -1122.0,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 37,
+  "instanceId": 0,
+  "members": [
+   "cm:go171716:5258"
+  ],
+  "name": "Ironforge - near Bengus Deepforge",
+  "wx": -4763.0,
+  "wy": -1117.1,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 38,
+  "instanceId": 1,
+  "members": [
+   "cm:go17190:30166",
+   "cm:go17191:30168"
+  ],
+  "name": "Desolace - 84, 81",
+  "wx": -1979.9,
+  "wy": 442.8,
+  "zone": "Desolace"
+ },
+ {
+  "access": "instance",
+  "areaId": 51,
+  "dungeonMapId": 230,
+  "faction": null,
+  "index": 39,
+  "instanceId": 0,
+  "members": [
+   "cm:go172911:2300284",
+   "cm:go174045:2300287"
+  ],
+  "name": "Blackrock Depths (dungeon entrance)",
+  "wx": -7176.9,
+  "wy": -938.7,
+  "zone": "Searing Gorge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 40,
+  "instanceId": 1,
+  "members": [
+   "cm:go173063:10054"
+  ],
+  "name": "Orgrimmar - near Makaru",
+  "wx": 2021.6,
+  "wy": -4688.1,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 41,
+  "instanceId": 1,
+  "members": [
+   "cm:go173064:11598",
+   "cm:go173065:10187",
+   "cm:go173066:10189",
+   "cm:npc10266:trainer164:2052:-4814",
+   "cm:npc11177:trainer164:2049:-4800",
+   "cm:npc11178:trainer164:2052:-4794",
+   "cm:npc1383:trainer164:2056:-4797",
+   "cm:npc7230:trainer164:2055:-4806"
+  ],
+  "name": "Orgrimmar - Borgosh Corebender",
+  "wx": 2052.8,
+  "wy": -4803.5,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 42,
+  "instanceId": 1,
+  "members": [
+   "cm:go173094:6981",
+   "cm:go173095:11324",
+   "cm:npc3355:trainer164:2059:-4836",
+   "cm:npc3356:vendor164:2050:-4839"
+  ],
+  "name": "Orgrimmar - Saru Steelfury",
+  "wx": 2054.3,
+  "wy": -4837.5,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 28,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 43,
+  "instanceId": 0,
+  "members": [
+   "cm:go1743:44762",
+   "cm:go1744:44763"
+  ],
+  "name": "Western Plaguelands - 6, 46",
+  "wx": 2038.8,
+  "wy": 148.8,
+  "zone": "Western Plaguelands"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 40,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 44,
+  "instanceId": 0,
+  "members": [
+   "cm:go1745:31085"
+  ],
+  "name": "Westfall - 45, 70",
+  "wx": -11042.4,
+  "wy": 1452.1,
+  "zone": "Westfall"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 45,
+  "instanceId": 0,
+  "members": [
+   "cm:go1748:1084",
+   "cm:go1749:1091",
+   "cm:go19874:1098",
+   "cm:go32570:1119",
+   "cm:go32571:1104",
+   "cm:go32572:1109",
+   "cm:go32574:1112",
+   "cm:go32578:1154",
+   "cm:go32580:1114",
+   "cm:go32581:1118",
+   "cm:go34571:1126",
+   "cm:npc1241:trainer164:-5582:-431",
+   "cm:npc1690:vendor164:-5569:-429"
+  ],
+  "name": "Dun Morogh - Tognus Flintfire",
+  "wx": -5578.6,
+  "wy": -428.6,
+  "zone": "Dun Morogh"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 11,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 46,
+  "instanceId": 0,
+  "members": [
+   "cm:go175078:14554"
+  ],
+  "name": "Wetlands - 48, 75",
+  "wx": -4202.6,
+  "wy": -2367.6,
+  "zone": "Wetlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 47,
+  "instanceId": 1,
+  "members": [
+   "cm:go175144:30172",
+   "cm:go175145:30177"
+  ],
+  "name": "Desolace - 68, 8",
+  "wx": 198.8,
+  "wy": 1174.4,
+  "zone": "Desolace"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 45,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 48,
+  "instanceId": 0,
+  "members": [
+   "cm:go175383:14264"
+  ],
+  "name": "Arathi Highlands - 46, 93",
+  "wx": -2369.4,
+  "wy": -2512.0,
+  "zone": "Arathi Highlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 49,
+  "instanceId": 1,
+  "members": [
+   "cm:go175743:4548",
+   "cm:go175744:4549",
+   "cm:npc7231:trainer164:2105:-4830"
+  ],
+  "name": "Orgrimmar - Kelgruk Bloodaxe",
+  "wx": 2103.3,
+  "wy": -4832.3,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 50,
+  "instanceId": 1,
+  "members": [
+   "cm:go175851:32655",
+   "cm:go175852:32658"
+  ],
+  "name": "Desolace - near Tukk",
+  "wx": -1694.2,
+  "wy": 3083.1,
+  "zone": "Desolace"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 51,
+  "instanceId": 1,
+  "members": [
+   "cm:go176508:47584",
+   "cm:go176509:47586"
+  ],
+  "name": "Stonetalon Mountains - near Grawnal",
+  "wx": 989.2,
+  "wy": 1005.6,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 46,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 52,
+  "instanceId": 0,
+  "members": [
+   "cm:go176894:81",
+   "cm:go176895:82"
+  ],
+  "name": "Burning Steppes - 42, 55",
+  "wx": -8098.7,
+  "wy": -1508.1,
+  "zone": "Burning Steppes"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 53,
+  "instanceId": 0,
+  "members": [
+   "cm:go177272:42907",
+   "cm:go177272:42908",
+   "cm:go177272:42909",
+   "cm:go177272:42910"
+  ],
+  "name": "Stormwind City - 20, 53",
+  "wx": -8757.0,
+  "wy": 1106.8,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 54,
+  "instanceId": 1,
+  "members": [
+   "cm:go177272:49711",
+   "cm:go177278:49722"
+  ],
+  "name": "Teldrassil - 56, 62",
+  "wx": 9728.2,
+  "wy": 962.0,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 55,
+  "instanceId": 1,
+  "members": [
+   "cm:go177272:66337",
+   "cm:go177272:66338"
+  ],
+  "name": "Feralas - 58, 45",
+  "wx": -4447.4,
+  "wy": 1416.0,
+  "zone": "Feralas"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 56,
+  "instanceId": 1,
+  "members": [
+   "cm:go177272:66339",
+   "cm:go177272:66342",
+   "cm:go177272:66343",
+   "cm:go177272:66344"
+  ],
+  "name": "Feralas - 58, 44",
+  "wx": -4418.1,
+  "wy": 1422.8,
+  "zone": "Feralas"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 57,
+  "instanceId": 1,
+  "members": [
+   "cm:go177272:66340",
+   "cm:go177272:66341"
+  ],
+  "name": "Feralas - 58, 44",
+  "wx": -4426.8,
+  "wy": 1394.0,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 58,
+  "instanceId": 1,
+  "members": [
+   "cm:go177272:66345",
+   "cm:npc7948:trainer171:-4395:3174",
+   "cm:npc8157:vendor129:-4407:3171",
+   "cm:npc8157:vendor171:-4407:3171",
+   "cm:npc8157:vendor333:-4407:3171"
+  ],
+  "name": "Feralas - Kylanna Windwhisper",
+  "wx": -4403.3,
+  "wy": 3173.2,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 331,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 59,
+  "instanceId": 1,
+  "members": [
+   "cm:go177272:66348"
+  ],
+  "name": "Ashenvale - 62, 51",
+  "wx": 2711.1,
+  "wy": -1879.4,
+  "zone": "Ashenvale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 493,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 60,
+  "instanceId": 1,
+  "members": [
+   "cm:go177273:49196",
+   "cm:go177280:49207"
+  ],
+  "name": "Moonglade - near Malvor",
+  "wx": 7792.1,
+  "wy": -2446.8,
+  "zone": "Moonglade"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 61,
+  "instanceId": 1,
+  "members": [
+   "cm:go177274:48628",
+   "cm:go177280:48630"
+  ],
+  "name": "Felwood - near Allyndia",
+  "wx": 6409.9,
+  "wy": 466.8,
+  "zone": "Felwood"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 62,
+  "instanceId": 1,
+  "members": [
+   "cm:go177275:48818"
+  ],
+  "name": "Felwood - 35, 60",
+  "wx": 4841.2,
+  "wy": -379.2,
+  "zone": "Felwood"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 63,
+  "instanceId": 1,
+  "members": [
+   "cm:go177276:48817"
+  ],
+  "name": "Felwood - 32, 67",
+  "wx": 4582.8,
+  "wy": -218.4,
+  "zone": "Felwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 64,
+  "instanceId": 1,
+  "members": [
+   "cm:go177277:47989",
+   "cm:go177278:47990"
+  ],
+  "name": "Stonetalon Mountains - 95, 0",
+  "wx": 2904.2,
+  "wy": -1399.6,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 65,
+  "instanceId": 1,
+  "members": [
+   "cm:go177278:32012"
+  ],
+  "name": "Desolace - 68, 10",
+  "wx": 157.0,
+  "wy": 1190.9,
+  "zone": "Desolace"
+ },
+ {
+  "access": "unknown",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 66,
+  "instanceId": 1,
+  "members": [
+   "cm:go177278:47985"
+  ],
+  "name": "Teldrassil - 42, 67",
+  "wx": 9554.6,
+  "wy": 1655.2,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 331,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 67,
+  "instanceId": 1,
+  "members": [
+   "cm:go177278:47991"
+  ],
+  "name": "Ashenvale - 59, 60",
+  "wx": 2368.1,
+  "wy": -1720.3,
+  "zone": "Ashenvale"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 331,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 68,
+  "instanceId": 1,
+  "members": [
+   "cm:go177278:47992"
+  ],
+  "name": "Ashenvale - 60, 73",
+  "wx": 1870.7,
+  "wy": -1771.1,
+  "zone": "Ashenvale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 493,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 69,
+  "instanceId": 1,
+  "members": [
+   "cm:go177278:49205"
+  ],
+  "name": "Moonglade - 49, 33",
+  "wx": 7984.1,
+  "wy": -2504.0,
+  "zone": "Moonglade"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 70,
+  "instanceId": 1,
+  "members": [
+   "cm:go177278:49718"
+  ],
+  "name": "Teldrassil - 38, 34",
+  "wx": 10675.4,
+  "wy": 1857.6,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 71,
+  "instanceId": 1,
+  "members": [
+   "cm:go177278:49719"
+  ],
+  "name": "Teldrassil - 60, 33",
+  "wx": 10709.1,
+  "wy": 762.6,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "unknown",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 72,
+  "instanceId": 1,
+  "members": [
+   "cm:go177278:49721"
+  ],
+  "name": "Teldrassil - 63, 58",
+  "wx": 9859.6,
+  "wy": 588.5,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 400,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 73,
+  "instanceId": 1,
+  "members": [
+   "cm:go177279:50053",
+   "cm:npc7870:trainer165:-4524:-773"
+  ],
+  "name": "Thousand Needles - Caryssia Moonhunter",
+  "wx": -4518.1,
+  "wy": -777.3,
+  "zone": "Thousand Needles"
+ },
+ {
+  "access": "unknown",
+  "areaId": 10,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 74,
+  "instanceId": 0,
+  "members": [
+   "cm:go177280:14536"
+  ],
+  "name": "Duskwood - 49, 33",
+  "wx": -10315.8,
+  "wy": -495.0,
+  "zone": "Duskwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 75,
+  "instanceId": 1,
+  "members": [
+   "cm:go177280:47588"
+  ],
+  "name": "Stonetalon Mountains - 37, 8",
+  "wx": 2659.5,
+  "wy": 1447.6,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 493,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 76,
+  "instanceId": 1,
+  "members": [
+   "cm:go177280:49206"
+  ],
+  "name": "Moonglade - 52, 41",
+  "wx": 7853.3,
+  "wy": -2593.1,
+  "zone": "Moonglade"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 77,
+  "instanceId": 1,
+  "members": [
+   "cm:go177280:49725"
+  ],
+  "name": "Teldrassil - 47, 63",
+  "wx": 9676.5,
+  "wy": 1409.5,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 1377,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 78,
+  "instanceId": 1,
+  "members": [
+   "cm:go177281:49378"
+  ],
+  "name": "Silithus - near Khur Hornstriker",
+  "wx": -6833.0,
+  "wy": 832.1,
+  "zone": "Silithus"
+ },
+ {
+  "access": "unknown",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 79,
+  "instanceId": 1,
+  "members": [
+   "cm:go177281:50054"
+  ],
+  "name": "Feralas - 60, 46",
+  "wx": -4509.6,
+  "wy": 1257.6,
+  "zone": "Feralas"
+ },
+ {
+  "access": "instance",
+  "areaId": 47,
+  "dungeonMapId": 289,
+  "faction": null,
+  "index": 80,
+  "instanceId": 0,
+  "members": [
+   "cm:go177387:2890065"
+  ],
+  "name": "Scholomance (dungeon entrance)",
+  "wx": 1282.6,
+  "wy": -2550.3,
+  "zone": "The Hinterlands"
+ },
+ {
+  "access": "instance",
+  "areaId": 51,
+  "dungeonMapId": 469,
+  "faction": null,
+  "index": 81,
+  "instanceId": 0,
+  "members": [
+   "cm:go177387:4690008",
+   "cm:go180631:4690101",
+   "cm:go180632:4690102"
+  ],
+  "name": "Blackwing Lair (dungeon entrance)",
+  "wx": -7517.3,
+  "wy": -1239.1,
+  "zone": "Searing Gorge"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 82,
+  "instanceId": 0,
+  "members": [
+   "cm:go1796:17013",
+   "cm:go1797:17014"
+  ],
+  "name": "Hillsbrad Foothills - 78, 45",
+  "wx": -551.0,
+  "wy": -1435.8,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 51,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 83,
+  "instanceId": 0,
+  "members": [
+   "cm:go179844:6880",
+   "cm:go179862:6928",
+   "cm:npc14624:vendor164:-6524:-1189",
+   "cm:npc14624:vendor185:-6524:-1189",
+   "cm:npc14624:vendor202:-6524:-1189"
+  ],
+  "name": "Searing Gorge - Master Smith Burninate",
+  "wx": -6524.5,
+  "wy": -1188.1,
+  "zone": "Searing Gorge"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 618,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 84,
+  "instanceId": 1,
+  "members": [
+   "cm:go179863:49092",
+   "cm:go179864:49093",
+   "cm:npc11185:vendor202:6706:-4634"
+  ],
+  "name": "Winterspring - Xizzer Fizzbolt",
+  "wx": 6700.2,
+  "wy": -4640.5,
+  "zone": "Winterspring"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 47,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 85,
+  "instanceId": 0,
+  "members": [
+   "cm:go179886:46082",
+   "cm:go179887:46052",
+   "cm:npc14737:vendor164:-590:-4548"
+  ],
+  "name": "The Hinterlands - Smith Slagtree",
+  "wx": -590.5,
+  "wy": -4547.5,
+  "zone": "The Hinterlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 51,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 86,
+  "instanceId": 0,
+  "members": [
+   "cm:go179924:10828",
+   "cm:go181596:10829"
+  ],
+  "name": "Searing Gorge - near Grawl",
+  "wx": -6670.6,
+  "wy": -2154.1,
+  "zone": "Searing Gorge"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 1377,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 87,
+  "instanceId": 1,
+  "members": [
+   "cm:go180913:49393",
+   "cm:go180914:49394",
+   "cm:npc15176:vendor164:-6861:753"
+  ],
+  "name": "Silithus - Vargus",
+  "wx": -6862.0,
+  "wy": 752.0,
+  "zone": "Silithus"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 139,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 88,
+  "instanceId": 0,
+  "members": [
+   "cm:go181130:45606",
+   "cm:go181131:45607",
+   "cm:npc16376:vendor164:2261:-5321"
+  ],
+  "name": "Eastern Plaguelands - Craftsman Wilhelm",
+  "wx": 2262.2,
+  "wy": -5320.1,
+  "zone": "Eastern Plaguelands"
+ },
+ {
+  "access": "instance",
+  "areaId": 139,
+  "dungeonMapId": 533,
+  "faction": null,
+  "index": 89,
+  "instanceId": 0,
+  "members": [
+   "cm:go181234:5330033",
+   "cm:go181234:5330034"
+  ],
+  "name": "Naxxramas (dungeon entrance)",
+  "wx": 3133.1,
+  "wy": -3730.3,
+  "zone": "Eastern Plaguelands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 36,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 90,
+  "instanceId": 0,
+  "members": [
+   "cm:go184616:17761",
+   "cm:go184617:17426"
+  ],
+  "name": "Alterac Mountains - 59, 89",
+  "wx": -159.4,
+  "wy": -865.1,
+  "zone": "Alterac Mountains"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 440,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 91,
+  "instanceId": 1,
+  "members": [
+   "cm:go186218:17328"
+  ],
+  "name": "Tanaris - 59, 51",
+  "wx": -8236.7,
+  "wy": -4312.3,
+  "zone": "Tanaris"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 92,
+  "instanceId": 1,
+  "members": [
+   "cm:go186630:7591",
+   "cm:go186631:7032"
+  ],
+  "name": "Mulgore - near Ghok'kah",
+  "wx": -3149.3,
+  "wy": -2856.6,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 93,
+  "instanceId": 0,
+  "members": [
+   "cm:go1896:17141",
+   "cm:go1897:17016",
+   "cm:npc2380:vendor129:-818:-563",
+   "cm:npc2380:vendor171:-818:-563",
+   "cm:npc2380:vendor333:-818:-563"
+  ],
+  "name": "Hillsbrad Foothills - Nandar Branson",
+  "wx": -819.2,
+  "wy": -566.7,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 3,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 94,
+  "instanceId": 0,
+  "members": [
+   "cm:go19902:10826",
+   "cm:npc9179:vendor164:-6760:-3136"
+  ],
+  "name": "Badlands - Jazzrik",
+  "wx": -6761.9,
+  "wy": -3130.6,
+  "zone": "Badlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 44,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 95,
+  "instanceId": 0,
+  "members": [
+   "cm:go2014:42484",
+   "cm:go2015:42510",
+   "cm:npc790:vendor164:-9261:-2220"
+  ],
+  "name": "Redridge Mountains - Karen Taylor",
+  "wx": -9259.7,
+  "wy": -2226.8,
+  "zone": "Redridge Mountains"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 41,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 96,
+  "instanceId": 0,
+  "members": [
+   "cm:go20689:14076"
+  ],
+  "name": "Deadwind Pass - 17, 29",
+  "wx": -10357.0,
+  "wy": -1251.1,
+  "zone": "Deadwind Pass"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 17,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 97,
+  "instanceId": 1,
+  "members": [
+   "cm:go20738:12687",
+   "cm:go20739:12689"
+  ],
+  "name": "The Barrens - 44, 12",
+  "wx": 786.6,
+  "wy": -1821.3,
+  "zone": "The Barrens"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 98,
+  "instanceId": 1,
+  "members": [
+   "cm:go21678:14774",
+   "cm:go56897:13261"
+  ],
+  "name": "Durotar - 30, 82",
+  "wx": -1067.5,
+  "wy": -3532.7,
+  "zone": "Durotar"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 99,
+  "instanceId": 0,
+  "members": [
+   "cm:go21701:31954"
+  ],
+  "name": "Elwynn Forest - 14, 94",
+  "wx": -10123.2,
+  "wy": 1058.3,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 100,
+  "instanceId": 0,
+  "members": [
+   "cm:go23302:13810",
+   "cm:go23303:13812",
+   "cm:go23304:13813",
+   "cm:go23305:13814",
+   "cm:go24745:13968",
+   "cm:go24746:13970",
+   "cm:npc5511:trainer164:-8424:617",
+   "cm:npc5512:vendor164:-8433:624",
+   "cm:npc957:trainer164:-8425:609"
+  ],
+  "name": "Stormwind City - Dane Lindgren",
+  "wx": -8424.6,
+  "wy": 619.6,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 45,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 101,
+  "instanceId": 0,
+  "members": [
+   "cm:go2726:16559",
+   "cm:go2727:15396"
+  ],
+  "name": "Arathi Highlands - near Innkeeper Adegwa",
+  "wx": -935.2,
+  "wy": -3481.4,
+  "zone": "Arathi Highlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 45,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 102,
+  "instanceId": 0,
+  "members": [
+   "cm:go2728:15217",
+   "cm:go2729:16566"
+  ],
+  "name": "Arathi Highlands - near Drovnar Strongbrew",
+  "wx": -1254.3,
+  "wy": -2549.1,
+  "zone": "Arathi Highlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 41,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 103,
+  "instanceId": 0,
+  "members": [
+   "cm:go3187:14068"
+  ],
+  "name": "Deadwind Pass - near Matt Johnson",
+  "wx": -10618.6,
+  "wy": -1153.7,
+  "zone": "Deadwind Pass"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 104,
+  "instanceId": 1,
+  "members": [
+   "cm:go3222:20560",
+   "cm:go3223:20562"
+  ],
+  "name": "Mulgore - 61, 47",
+  "wx": -1888.8,
+  "wy": -1093.1,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 11,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 105,
+  "instanceId": 0,
+  "members": [
+   "cm:go32582:14271",
+   "cm:go32583:14275",
+   "cm:go32584:14272",
+   "cm:go32585:14274",
+   "cm:go34572:14273"
+  ],
+  "name": "Wetlands - 46, 17",
+  "wx": -2603.4,
+  "wy": -2280.9,
+  "zone": "Wetlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 36,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 106,
+  "instanceId": 0,
+  "members": [
+   "cm:go32582:46159",
+   "cm:go32583:46169",
+   "cm:go32584:46160",
+   "cm:go32585:46167",
+   "cm:go32590:46165",
+   "cm:go32591:46162",
+   "cm:go32592:46163",
+   "cm:go32593:46168",
+   "cm:go32594:46170",
+   "cm:go34572:46161"
+  ],
+  "name": "Alterac Mountains - 98, 69",
+  "wx": 214.0,
+  "wy": -1959.6,
+  "zone": "Alterac Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 107,
+  "instanceId": 0,
+  "members": [
+   "cm:go32595:10733"
+  ],
+  "name": "Dun Morogh - 63, 50",
+  "wx": -5509.4,
+  "wy": -1282.6,
+  "zone": "Dun Morogh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 108,
+  "instanceId": 0,
+  "members": [
+   "cm:go32596:11856"
+  ],
+  "name": "Loch Modan - near Rann Flamespinner",
+  "wx": -5281.1,
+  "wy": -2967.8,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 109,
+  "instanceId": 0,
+  "members": [
+   "cm:go32596:11989",
+   "cm:npc1474:vendor129:-5331:-2985",
+   "cm:npc1474:vendor165:-5331:-2985",
+   "cm:npc1474:vendor197:-5331:-2985"
+  ],
+  "name": "Loch Modan - Rann Flamespinner",
+  "wx": -5327.7,
+  "wy": -2984.8,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 110,
+  "instanceId": 0,
+  "members": [
+   "cm:go32847:1239",
+   "cm:go32848:1223",
+   "cm:go32849:1216",
+   "cm:go32850:1217",
+   "cm:go32851:1235",
+   "cm:go32852:1236"
+  ],
+  "name": "Dun Morogh - 29, 68",
+  "wx": -6101.3,
+  "wy": 384.0,
+  "zone": "Dun Morogh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 111,
+  "instanceId": 0,
+  "members": [
+   "cm:go34026:12011",
+   "cm:go34027:12024",
+   "cm:go34028:12025",
+   "cm:go34029:12030",
+   "cm:go34030:12026",
+   "cm:go34031:12010"
+  ],
+  "name": "Loch Modan - 24, 74",
+  "wx": -5854.2,
+  "wy": -2644.6,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 41,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 112,
+  "instanceId": 0,
+  "members": [
+   "cm:go38491:14796",
+   "cm:go38492:14800",
+   "cm:go38493:14797",
+   "cm:go38494:14798",
+   "cm:go38495:14799",
+   "cm:npc3136:trainer164:-10590:-1165",
+   "cm:npc3137:trainer186:-10610:-1166"
+  ],
+  "name": "Deadwind Pass - Clarise Gnarltree",
+  "wx": -10596.0,
+  "wy": -1160.0,
+  "zone": "Deadwind Pass"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 130,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 113,
+  "instanceId": 0,
+  "members": [
+   "cm:go38491:34300",
+   "cm:go38492:34304",
+   "cm:go38493:34301",
+   "cm:go38494:34302",
+   "cm:go38495:34303"
+  ],
+  "name": "Silverpine Forest - near Pyrewood Tailor",
+  "wx": -343.6,
+  "wy": 1501.2,
+  "zone": "Silverpine Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 28,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 114,
+  "instanceId": 0,
+  "members": [
+   "cm:go38491:44871",
+   "cm:go38492:44875",
+   "cm:go38493:44872",
+   "cm:go38494:44873",
+   "cm:go38495:44874"
+  ],
+  "name": "Western Plaguelands - near Faruza",
+  "wx": 2230.9,
+  "wy": 315.1,
+  "zone": "Western Plaguelands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 115,
+  "instanceId": 0,
+  "members": [
+   "cm:go40303:44988",
+   "cm:go52175:44916",
+   "cm:npc11031:trainer202:1404:143",
+   "cm:npc4586:trainer202:1410:150",
+   "cm:npc4587:vendor202:1402:149"
+  ],
+  "name": "Undercity - Franklin Lloyd",
+  "wx": 1400.8,
+  "wy": 146.1,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1638,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 116,
+  "instanceId": 1,
+  "members": [
+   "cm:go50468:18124",
+   "cm:go50469:18126",
+   "cm:npc10278:trainer164:-1244:105",
+   "cm:npc2998:trainer164:-1233:106",
+   "cm:npc2999:vendor164:-1237:101"
+  ],
+  "name": "Thunder Bluff - Karn Stonehoof",
+  "wx": -1239.1,
+  "wy": 105.8,
+  "zone": "Thunder Bluff"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 117,
+  "instanceId": 1,
+  "members": [
+   "cm:go50830:47601",
+   "cm:go50831:47603"
+  ],
+  "name": "Stonetalon Mountains - 79, 86",
+  "wx": 110.7,
+  "wy": -591.8,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 118,
+  "instanceId": 0,
+  "members": [
+   "cm:go50983:10720",
+   "cm:go51702:10718",
+   "cm:go51703:10721",
+   "cm:npc2856:trainer182:-12336:163"
+  ],
+  "name": "Stranglethorn Vale - Angrun",
+  "wx": -12346.8,
+  "wy": 152.2,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 119,
+  "instanceId": 1,
+  "members": [
+   "cm:go50983:12079",
+   "cm:go51702:12067",
+   "cm:go51703:12083",
+   "cm:npc11025:trainer202:370:-4722",
+   "cm:npc3174:trainer164:373:-4714",
+   "cm:npc3175:trainer186:367:-4702"
+  ],
+  "name": "Durotar - Dwukk",
+  "wx": 372.3,
+  "wy": -4709.8,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 120,
+  "instanceId": 1,
+  "members": [
+   "cm:go50983:13155",
+   "cm:go51702:15739",
+   "cm:go51703:15741",
+   "cm:npc3477:vendor164:-344:-2558",
+   "cm:npc3478:trainer164:-341:-2575"
+  ],
+  "name": "Mulgore - Traugh",
+  "wx": -341.0,
+  "wy": -2567.0,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 46,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 121,
+  "instanceId": 0,
+  "members": [
+   "cm:go50983:435",
+   "cm:go51702:437",
+   "cm:go51703:436"
+  ],
+  "name": "Burning Steppes - 43, 55",
+  "wx": -8099.7,
+  "wy": -1525.7,
+  "zone": "Burning Steppes"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 16,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 122,
+  "instanceId": 1,
+  "members": [
+   "cm:go50983:47835",
+   "cm:go51702:48177",
+   "cm:go51703:48178"
+  ],
+  "name": "Azshara - 2, 83",
+  "wx": 2542.5,
+  "wy": -3388.3,
+  "zone": "Azshara"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 123,
+  "instanceId": 1,
+  "members": [
+   "cm:go50984:30175",
+   "cm:go51704:32667",
+   "cm:go51705:32669"
+  ],
+  "name": "Desolace - 80, 78",
+  "wx": -1891.9,
+  "wy": 619.9,
+  "zone": "Desolace"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 8,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 124,
+  "instanceId": 0,
+  "members": [
+   "cm:go50985:29668",
+   "cm:go51706:29667",
+   "cm:go51707:29669",
+   "cm:npc8176:vendor164:-10407:-3266"
+  ],
+  "name": "Swamp of Sorrows - Gharash",
+  "wx": -10401.0,
+  "wy": -3262.8,
+  "zone": "Swamp of Sorrows"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 125,
+  "instanceId": 1,
+  "members": [
+   "cm:go51948:15726",
+   "cm:go51949:15728"
+  ],
+  "name": "Durotar - 23, 63",
+  "wx": -426.1,
+  "wy": -3162.9,
+  "zone": "Durotar"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 3,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 126,
+  "instanceId": 0,
+  "members": [
+   "cm:go61035:11343",
+   "cm:go61036:11354"
+  ],
+  "name": "Badlands - 42, 29",
+  "wx": -6371.2,
+  "wy": -3129.8,
+  "zone": "Badlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 400,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 127,
+  "instanceId": 1,
+  "members": [
+   "cm:go61035:13441",
+   "cm:go61036:13444"
+  ],
+  "name": "Thousand Needles - near Malgin Barleybrew",
+  "wx": -4080.2,
+  "wy": -2354.6,
+  "zone": "Thousand Needles"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 128,
+  "instanceId": 0,
+  "members": [
+   "cm:go61035:20399",
+   "cm:go61036:20469"
+  ],
+  "name": "Hillsbrad Foothills - 71, 79",
+  "wx": -1295.8,
+  "wy": -1221.3,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 129,
+  "instanceId": 0,
+  "members": [
+   "cm:go61035:46109",
+   "cm:go61036:46125"
+  ],
+  "name": "Hillsbrad Foothills - near Harggan",
+  "wx": 333.5,
+  "wy": -2115.9,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 130,
+  "instanceId": 0,
+  "members": [
+   "cm:go92011:14962",
+   "cm:npc7232:trainer164:-8393:691"
+  ],
+  "name": "Stormwind City - Borgus Steelhand",
+  "wx": -8390.4,
+  "wy": 687.6,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "hostile-camp",
+  "areaId": 10,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 131,
+  "instanceId": 0,
+  "members": [
+   "cm:go92419:14118"
+  ],
+  "name": "Duskwood - 17, 34",
+  "wx": -10331.6,
+  "wy": 382.0,
+  "zone": "Duskwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 132,
+  "instanceId": 1,
+  "members": [
+   "cm:go92489:48634",
+   "cm:go92490:48632",
+   "cm:npc11037:trainer202:6538:433",
+   "cm:npc4189:vendor129:6560:443",
+   "cm:npc4189:vendor165:6560:443",
+   "cm:npc4189:vendor197:6560:443",
+   "cm:npc4193:trainer197:6564:437",
+   "cm:npc6297:trainer186:6543:436",
+   "cm:npc6299:trainer164:6546:440",
+   "cm:npc6300:vendor164:6538:443",
+   "cm:npc6301:vendor129:6536:446",
+   "cm:npc6301:vendor164:6536:446",
+   "cm:npc6301:vendor165:6536:446",
+   "cm:npc6301:vendor171:6536:446",
+   "cm:npc6301:vendor185:6536:446",
+   "cm:npc6301:vendor197:6536:446",
+   "cm:npc6301:vendor202:6536:446",
+   "cm:npc6301:vendor333:6536:446"
+  ],
+  "name": "Felwood - Delfrum Flintbeard",
+  "wx": 6543.6,
+  "wy": 442.0,
+  "zone": "Felwood"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 133,
+  "instanceId": 1,
+  "members": [
+   "cm:npc10993:trainer202:-1349:-1130"
+  ],
+  "name": "Mulgore - Twizwick Sprocketgrind",
+  "wx": -1348.7,
+  "wy": -1130.0,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 134,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11017:trainer202:2038:-4749",
+   "cm:npc2857:trainer202:2048:-4746",
+   "cm:npc3412:trainer202:2036:-4746",
+   "cm:npc3413:vendor202:2037:-4740"
+  ],
+  "name": "Orgrimmar - Nogg",
+  "wx": 2039.8,
+  "wy": -4745.2,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 135,
+  "instanceId": 0,
+  "members": [
+   "cm:npc11026:trainer202:-8350:648",
+   "cm:npc5518:trainer202:-8347:644",
+   "cm:npc5519:vendor202:-8342:638"
+  ],
+  "name": "Stormwind City - Lilliam Sparkspindle",
+  "wx": -8346.4,
+  "wy": 643.3,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 139,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 136,
+  "instanceId": 0,
+  "members": [
+   "cm:npc11038:vendor185:2152:-5264"
+  ],
+  "name": "Eastern Plaguelands - Caretaker Alen",
+  "wx": 2151.7,
+  "wy": -5264.5,
+  "zone": "Eastern Plaguelands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 137,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1103:trainer197:-9537:-1214"
+  ],
+  "name": "Elwynn Forest - Eldrin",
+  "wx": -9537.2,
+  "wy": -1214.0,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 138,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11041:trainer171:10078:2352",
+   "cm:npc11042:trainer171:10067:2342",
+   "cm:npc4160:trainer171:10069:2358",
+   "cm:npc4226:vendor129:10066:2347",
+   "cm:npc4226:vendor171:10066:2347",
+   "cm:npc4226:vendor333:10066:2347"
+  ],
+  "name": "Darnassus - Ainethil",
+  "wx": 10068.5,
+  "wy": 2348.9,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 139,
+  "instanceId": 0,
+  "members": [
+   "cm:npc11044:trainer171:1404:426",
+   "cm:npc4611:trainer171:1408:415"
+  ],
+  "name": "Undercity - Doctor Herbert Halsey",
+  "wx": 1406.1,
+  "wy": 420.5,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 140,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11046:trainer171:1966:-4463",
+   "cm:npc3347:trainer171:1965:-4478",
+   "cm:npc3348:vendor129:1955:-4467",
+   "cm:npc3348:vendor171:1955:-4467",
+   "cm:npc3348:vendor333:1955:-4467"
+  ],
+  "name": "Orgrimmar - Whuut",
+  "wx": 1959.1,
+  "wy": -4468.3,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1638,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 141,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11047:trainer171:-1090:29",
+   "cm:npc3009:trainer171:-1081:30",
+   "cm:npc3010:vendor129:-1085:22",
+   "cm:npc3010:vendor171:-1085:22",
+   "cm:npc3010:vendor333:-1085:22"
+  ],
+  "name": "Thunder Bluff - Bena Winterhoof",
+  "wx": -1085.0,
+  "wy": 25.0,
+  "zone": "Thunder Bluff"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 142,
+  "instanceId": 0,
+  "members": [
+   "cm:npc11048:trainer197:1687:201",
+   "cm:npc11049:trainer197:1682:201",
+   "cm:npc4576:trainer197:1682:194",
+   "cm:npc4577:vendor129:1685:196",
+   "cm:npc4577:vendor165:1685:196",
+   "cm:npc4577:vendor197:1685:196"
+  ],
+  "name": "Undercity - Josef Gregorian",
+  "wx": 1684.3,
+  "wy": 197.4,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 143,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11050:trainer197:10089:2266",
+   "cm:npc11081:trainer165:10084:2253",
+   "cm:npc11083:trainer165:10091:2256",
+   "cm:npc4159:trainer197:10080:2267",
+   "cm:npc4168:vendor129:10086:2255",
+   "cm:npc4168:vendor165:10086:2255",
+   "cm:npc4168:vendor197:10086:2255",
+   "cm:npc4212:trainer165:10086:2256",
+   "cm:npc4225:vendor129:10081:2264",
+   "cm:npc4225:vendor165:10081:2264",
+   "cm:npc4225:vendor197:10081:2264",
+   "cm:npc6292:trainer393:10081:2260"
+  ],
+  "name": "Darnassus - Darianna",
+  "wx": 10084.4,
+  "wy": 2259.7,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1638,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 144,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11051:trainer197:-1159:55",
+   "cm:npc3004:trainer197:-1166:52",
+   "cm:npc3005:vendor129:-1164:60",
+   "cm:npc3005:vendor165:-1164:60",
+   "cm:npc3005:vendor197:-1164:60",
+   "cm:npc7089:trainer393:-1150:53"
+  ],
+  "name": "Thunder Bluff - Mooranta",
+  "wx": -1161.0,
+  "wy": 56.3,
+  "zone": "Thunder Bluff"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 15,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 145,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11052:trainer197:-3847:-4449"
+  ],
+  "name": "Dustwallow Marsh - Timothy Worthington",
+  "wx": -3846.7,
+  "wy": -4449.2,
+  "zone": "Dustwallow Marsh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 146,
+  "instanceId": 0,
+  "members": [
+   "cm:npc11065:trainer333:-4809:-1190",
+   "cm:npc5157:trainer333:-4809:-1186",
+   "cm:npc5158:vendor333:-4801:-1196"
+  ],
+  "name": "Ironforge - Gimble Thistlefuzz",
+  "wx": -4806.3,
+  "wy": -1190.8,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 147,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11066:trainer333:1913:-4430",
+   "cm:npc3345:trainer333:1912:-4437",
+   "cm:npc3346:vendor333:1918:-4436"
+  ],
+  "name": "Orgrimmar - Godan",
+  "wx": 1914.6,
+  "wy": -4434.5,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 148,
+  "instanceId": 0,
+  "members": [
+   "cm:npc11067:trainer333:1492:273",
+   "cm:npc4616:trainer333:1482:274",
+   "cm:npc4617:vendor333:1488:275"
+  ],
+  "name": "Undercity - Lavinia Crowe",
+  "wx": 1487.2,
+  "wy": 273.9,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 149,
+  "instanceId": 0,
+  "members": [
+   "cm:npc11068:trainer333:-8850:802",
+   "cm:npc1317:trainer333:-8858:804",
+   "cm:npc1318:vendor333:-8856:806"
+  ],
+  "name": "Stormwind City - Betty Quin",
+  "wx": -8854.7,
+  "wy": 803.6,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 150,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11070:trainer333:10148:2316",
+   "cm:npc4213:trainer333:10146:2320",
+   "cm:npc4228:vendor333:10134:2318"
+  ],
+  "name": "Darnassus - Lalina Summermoon",
+  "wx": 10142.8,
+  "wy": 2318.3,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1638,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 151,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11071:trainer333:-1118:51",
+   "cm:npc3011:trainer333:-1111:48",
+   "cm:npc3012:vendor333:-1120:47"
+  ],
+  "name": "Thunder Bluff - Mot Dawnstrider",
+  "wx": -1116.2,
+  "wy": 48.7,
+  "zone": "Thunder Bluff"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 152,
+  "instanceId": 0,
+  "members": [
+   "cm:npc11072:trainer333:-9576:-718"
+  ],
+  "name": "Elwynn Forest - Kitta Firewind",
+  "wx": -9576.3,
+  "wy": -718.1,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 153,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11074:trainer333:1055:844"
+  ],
+  "name": "Stonetalon Mountains - Hgarth",
+  "wx": 1054.6,
+  "wy": 844.3,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1638,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 154,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11084:trainer165:-1146:75",
+   "cm:npc3007:trainer165:-1146:84",
+   "cm:npc3008:trainer165:-1152:78"
+  ],
+  "name": "Thunder Bluff - Mak",
+  "wx": -1148.3,
+  "wy": 78.7,
+  "zone": "Thunder Bluff"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 155,
+  "instanceId": 0,
+  "members": [
+   "cm:npc11096:trainer165:-8724:469",
+   "cm:npc1292:trainer393:-8716:469",
+   "cm:npc5564:trainer165:-8726:477",
+   "cm:npc5565:vendor129:-8723:479",
+   "cm:npc5565:vendor165:-8723:479",
+   "cm:npc5565:vendor197:-8723:479"
+  ],
+  "name": "Stormwind City - Maris Granger",
+  "wx": -8722.4,
+  "wy": 475.7,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 156,
+  "instanceId": 0,
+  "members": [
+   "cm:npc11097:trainer165:350:-2090",
+   "cm:npc8160:vendor129:354:-2087",
+   "cm:npc8160:vendor165:354:-2087",
+   "cm:npc8160:vendor197:354:-2087"
+  ],
+  "name": "Hillsbrad Foothills - Drakk Stonehand",
+  "wx": 352.7,
+  "wy": -2087.8,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 157,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11098:trainer165:-4364:274",
+   "cm:npc7854:vendor129:-4355:269",
+   "cm:npc7854:vendor165:-4355:269",
+   "cm:npc7854:vendor197:-4355:269",
+   "cm:npc8144:trainer393:-4361:266",
+   "cm:npc8145:vendor129:-4346:265",
+   "cm:npc8145:vendor164:-4346:265",
+   "cm:npc8145:vendor165:-4346:265",
+   "cm:npc8145:vendor171:-4346:265",
+   "cm:npc8145:vendor185:-4346:265",
+   "cm:npc8145:vendor197:-4346:265",
+   "cm:npc8145:vendor202:-4346:265",
+   "cm:npc8145:vendor333:-4346:265"
+  ],
+  "name": "Feralas - Hahrana Ironhide",
+  "wx": -4350.7,
+  "wy": 266.4,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 158,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11103:vendor185:256:1254",
+   "cm:npc8150:vendor185:255:1258"
+  ],
+  "name": "Desolace - Innkeeper Lyshaerya",
+  "wx": 255.3,
+  "wy": 1255.7,
+  "zone": "Desolace"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 159,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11106:vendor185:-1593:3150"
+  ],
+  "name": "Desolace - Innkeeper Sikewa",
+  "wx": -1592.8,
+  "wy": 3150.3,
+  "zone": "Desolace"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 400,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 160,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11116:vendor185:-5478:-2460",
+   "cm:npc4876:vendor185:-5477:-2454",
+   "cm:npc4877:vendor129:-5478:-2466",
+   "cm:npc4877:vendor164:-5478:-2466",
+   "cm:npc4877:vendor165:-5478:-2466",
+   "cm:npc4877:vendor185:-5478:-2466",
+   "cm:npc4877:vendor197:-5478:-2466",
+   "cm:npc4877:vendor202:-5478:-2466",
+   "cm:npc4877:vendor333:-5478:-2466"
+  ],
+  "name": "Thousand Needles - Innkeeper Abeqwa",
+  "wx": -5477.5,
+  "wy": -2464.3,
+  "zone": "Thousand Needles"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 618,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 161,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11118:vendor185:6695:-4673"
+  ],
+  "name": "Winterspring - Innkeeper Vizzie",
+  "wx": 6695.1,
+  "wy": -4673.0,
+  "zone": "Winterspring"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 618,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 162,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11187:vendor185:6680:-4671"
+  ],
+  "name": "Winterspring - Himmik",
+  "wx": 6679.6,
+  "wy": -4670.9,
+  "zone": "Winterspring"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 618,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 163,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11188:vendor129:6745:-4630",
+   "cm:npc11188:vendor171:6745:-4630",
+   "cm:npc11188:vendor333:6745:-4630"
+  ],
+  "name": "Winterspring - Evie Whirlbrew",
+  "wx": 6745.1,
+  "wy": -4630.2,
+  "zone": "Winterspring"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 618,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 164,
+  "instanceId": 1,
+  "members": [
+   "cm:npc11189:vendor129:6772:-4662",
+   "cm:npc11189:vendor164:6772:-4662",
+   "cm:npc11189:vendor165:6772:-4662",
+   "cm:npc11189:vendor171:6772:-4662",
+   "cm:npc11189:vendor185:6772:-4662",
+   "cm:npc11189:vendor197:6772:-4662",
+   "cm:npc11189:vendor202:6772:-4662",
+   "cm:npc11189:vendor333:6772:-4662"
+  ],
+  "name": "Winterspring - Qia",
+  "wx": 6772.1,
+  "wy": -4662.0,
+  "zone": "Winterspring"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 47,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 165,
+  "instanceId": 0,
+  "members": [
+   "cm:npc11287:vendor185:1082:-2574"
+  ],
+  "name": "The Hinterlands - Baker Masterson",
+  "wx": 1081.9,
+  "wy": -2574.0,
+  "zone": "The Hinterlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 166,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1148:vendor129:-12412:134",
+   "cm:npc1148:vendor164:-12412:134",
+   "cm:npc1148:vendor165:-12412:134",
+   "cm:npc1148:vendor171:-12412:134",
+   "cm:npc1148:vendor185:-12412:134",
+   "cm:npc1148:vendor197:-12412:134",
+   "cm:npc1148:vendor202:-12412:134",
+   "cm:npc1148:vendor333:-12412:134"
+  ],
+  "name": "Stranglethorn Vale - Nerrist",
+  "wx": -12412.3,
+  "wy": 134.0,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 167,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1149:vendor185:-12358:207",
+   "cm:npc1382:trainer185:-12359:221"
+  ],
+  "name": "Stranglethorn Vale - Mudduk",
+  "wx": -12358.4,
+  "wy": 214.1,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 8,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 168,
+  "instanceId": 0,
+  "members": [
+   "cm:npc11874:vendor129:-10102:-2830",
+   "cm:npc11874:vendor165:-10102:-2830",
+   "cm:npc11874:vendor197:-10102:-2830"
+  ],
+  "name": "Swamp of Sorrows - Masat T'andr",
+  "wx": -10102.1,
+  "wy": -2829.8,
+  "zone": "Swamp of Sorrows"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 493,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 169,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12019:vendor185:7889:-2509"
+  ],
+  "name": "Moonglade - Dargon",
+  "wx": 7888.8,
+  "wy": -2509.4,
+  "zone": "Moonglade"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 493,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 170,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12021:vendor185:7957:-2424"
+  ],
+  "name": "Moonglade - Daeolyn Summerleaf",
+  "wx": 7956.8,
+  "wy": -2424.4,
+  "zone": "Moonglade"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 493,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 171,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12022:vendor129:7874:-2495",
+   "cm:npc12022:vendor164:7874:-2495",
+   "cm:npc12022:vendor165:7874:-2495",
+   "cm:npc12022:vendor171:7874:-2495",
+   "cm:npc12022:vendor185:7874:-2495",
+   "cm:npc12022:vendor197:7874:-2495",
+   "cm:npc12022:vendor202:7874:-2495",
+   "cm:npc12022:vendor333:7874:-2495"
+  ],
+  "name": "Moonglade - Lorelae Wintersong",
+  "wx": 7873.7,
+  "wy": -2494.8,
+  "zone": "Moonglade"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 493,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 172,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12025:trainer182:7769:-2430"
+  ],
+  "name": "Moonglade - Malvor",
+  "wx": 7768.6,
+  "wy": -2429.7,
+  "zone": "Moonglade"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 493,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 173,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12026:vendor185:7970:-2409"
+  ],
+  "name": "Moonglade - My'lanna",
+  "wx": 7970.0,
+  "wy": -2408.7,
+  "zone": "Moonglade"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 174,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12027:vendor185:-1702:3113"
+  ],
+  "name": "Desolace - Tukk",
+  "wx": -1701.8,
+  "wy": 3112.6,
+  "zone": "Desolace"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 175,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12028:vendor129:-1695:3195",
+   "cm:npc12028:vendor164:-1695:3195",
+   "cm:npc12028:vendor165:-1695:3195",
+   "cm:npc12028:vendor171:-1695:3195",
+   "cm:npc12028:vendor185:-1695:3195",
+   "cm:npc12028:vendor197:-1695:3195",
+   "cm:npc12028:vendor202:-1695:3195",
+   "cm:npc12028:vendor333:-1695:3195"
+  ],
+  "name": "Desolace - Lah'Mawhani",
+  "wx": -1694.7,
+  "wy": 3195.3,
+  "zone": "Desolace"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 176,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12030:trainer393:-1638:3189"
+  ],
+  "name": "Desolace - Malux",
+  "wx": -1638.0,
+  "wy": 3188.7,
+  "zone": "Desolace"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 177,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12032:trainer356:-1719:3213"
+  ],
+  "name": "Desolace - Lui'Mala",
+  "wx": -1719.0,
+  "wy": 3212.9,
+  "zone": "Desolace"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 178,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12033:vendor129:-1636:3057",
+   "cm:npc12033:vendor185:-1636:3057"
+  ],
+  "name": "Desolace - Wulan",
+  "wx": -1635.9,
+  "wy": 3056.9,
+  "zone": "Desolace"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 179,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12043:vendor129:985:1029",
+   "cm:npc12043:vendor165:985:1029",
+   "cm:npc12043:vendor197:985:1029",
+   "cm:npc12043:vendor333:985:1029"
+  ],
+  "name": "Stonetalon Mountains - Kulwia",
+  "wx": 984.6,
+  "wy": 1029.3,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 180,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1215:trainer171:-9056:153",
+   "cm:npc1218:trainer182:-9060:149"
+  ],
+  "name": "Stormwind City - Alchemist Mallory",
+  "wx": -9058.0,
+  "wy": 150.6,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 331,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 181,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12196:vendor185:2342:-2567"
+  ],
+  "name": "Ashenvale - Innkeeper Kaylisk",
+  "wx": 2341.9,
+  "wy": -2567.0,
+  "zone": "Ashenvale"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 182,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1237:vendor185:-5671:-1577",
+   "cm:npc1355:trainer185:-5666:-1565"
+  ],
+  "name": "Dun Morogh - Cook Ghilm",
+  "wx": -5668.7,
+  "wy": -1571.3,
+  "zone": "Dun Morogh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 183,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1246:trainer171:-4863:-1238",
+   "cm:npc5177:trainer171:-4863:-1240",
+   "cm:npc5178:vendor129:-4857:-1237",
+   "cm:npc5178:vendor171:-4857:-1237",
+   "cm:npc5178:vendor333:-4857:-1237"
+  ],
+  "name": "Ironforge - Tally Berryfizz",
+  "wx": -4859.3,
+  "wy": -1238.0,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 184,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1250:vendor129:-9483:-1356",
+   "cm:npc1250:vendor165:-9483:-1356",
+   "cm:npc1250:vendor185:-9483:-1356",
+   "cm:npc1250:vendor197:-9483:-1356",
+   "cm:npc1250:vendor333:-9483:-1356"
+  ],
+  "name": "Elwynn Forest - Drake Lindgren",
+  "wx": -9483.1,
+  "wy": -1356.2,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 185,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1257:vendor129:-8865:632",
+   "cm:npc1257:vendor171:-8865:632",
+   "cm:npc1257:vendor333:-8865:632"
+  ],
+  "name": "Stormwind City - Keldric Boucher",
+  "wx": -8865.0,
+  "wy": 631.8,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 186,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1285:vendor185:-8832:596",
+   "cm:npc1286:vendor129:-8821:598",
+   "cm:npc1286:vendor164:-8821:598",
+   "cm:npc1286:vendor165:-8821:598",
+   "cm:npc1286:vendor171:-8821:598",
+   "cm:npc1286:vendor185:-8821:598",
+   "cm:npc1286:vendor197:-8821:598",
+   "cm:npc1286:vendor202:-8821:598",
+   "cm:npc1286:vendor333:-8821:598"
+  ],
+  "name": "Stormwind City - Edna Mullby",
+  "wx": -8822.4,
+  "wy": 598.0,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 45,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 187,
+  "instanceId": 0,
+  "members": [
+   "cm:npc12920:trainer129:-1019:-3510"
+  ],
+  "name": "Arathi Highlands - Doctor Gregory Victor",
+  "wx": -1018.8,
+  "wy": -3509.5,
+  "zone": "Arathi Highlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 15,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 188,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12939:trainer129:-3747:-4532"
+  ],
+  "name": "Dustwallow Marsh - Doctor Gustaf VanHowzen",
+  "wx": -3747.3,
+  "wy": -4532.2,
+  "zone": "Dustwallow Marsh"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 139,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 189,
+  "instanceId": 0,
+  "members": [
+   "cm:npc12941:vendor129:2314:-5305",
+   "cm:npc12941:vendor164:2314:-5305",
+   "cm:npc12941:vendor165:2314:-5305",
+   "cm:npc12941:vendor171:2314:-5305",
+   "cm:npc12941:vendor185:2314:-5305",
+   "cm:npc12941:vendor197:2314:-5305",
+   "cm:npc12941:vendor202:2314:-5305",
+   "cm:npc12941:vendor333:2314:-5305"
+  ],
+  "name": "Eastern Plaguelands - Jase Farlane",
+  "wx": 2313.9,
+  "wy": -5305.0,
+  "zone": "Eastern Plaguelands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 36,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 190,
+  "instanceId": 0,
+  "members": [
+   "cm:npc12942:vendor129:950:-1436",
+   "cm:npc12942:vendor165:950:-1436",
+   "cm:npc12942:vendor197:950:-1436"
+  ],
+  "name": "Alterac Mountains - Leonard Porter",
+  "wx": 949.9,
+  "wy": -1435.7,
+  "zone": "Alterac Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 28,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 191,
+  "instanceId": 0,
+  "members": [
+   "cm:npc12943:vendor129:1737:-731",
+   "cm:npc12943:vendor165:1737:-731",
+   "cm:npc12943:vendor197:1737:-731"
+  ],
+  "name": "Western Plaguelands - Werg Thickblade",
+  "wx": 1737.1,
+  "wy": -730.9,
+  "zone": "Western Plaguelands"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 1377,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 192,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12956:vendor129:-6370:-319",
+   "cm:npc12956:vendor165:-6370:-319",
+   "cm:npc12956:vendor197:-6370:-319"
+  ],
+  "name": "Silithus - Zannok Hidepiercer",
+  "wx": -6370.4,
+  "wy": -319.0,
+  "zone": "Silithus"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 16,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 193,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12957:vendor129:2270:-5570",
+   "cm:npc12957:vendor164:2270:-5570",
+   "cm:npc12957:vendor165:2270:-5570",
+   "cm:npc12957:vendor171:2270:-5570",
+   "cm:npc12957:vendor185:2270:-5570",
+   "cm:npc12957:vendor197:2270:-5570",
+   "cm:npc12957:vendor202:2270:-5570",
+   "cm:npc12957:vendor333:2270:-5570",
+   "cm:npc8678:vendor202:2266:-5573"
+  ],
+  "name": "Azshara - Blimo Gadgetspring",
+  "wx": 2269.6,
+  "wy": -5570.0,
+  "zone": "Azshara"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 47,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 194,
+  "instanceId": 0,
+  "members": [
+   "cm:npc12958:vendor129:476:-2902",
+   "cm:npc12958:vendor164:476:-2902",
+   "cm:npc12958:vendor165:476:-2902",
+   "cm:npc12958:vendor171:476:-2902",
+   "cm:npc12958:vendor185:476:-2902",
+   "cm:npc12958:vendor197:476:-2902",
+   "cm:npc12958:vendor202:476:-2902",
+   "cm:npc12958:vendor333:476:-2902"
+  ],
+  "name": "The Hinterlands - Gigget Zipcoil",
+  "wx": 476.3,
+  "wy": -2901.6,
+  "zone": "The Hinterlands"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 490,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 195,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12959:vendor185:-6157:-1068"
+  ],
+  "name": "Un'Goro Crater",
+  "wx": -6157.4,
+  "wy": -1067.7,
+  "zone": "Un'Goro Crater"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 196,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12960:vendor185:243:1239"
+  ],
+  "name": "Desolace - Christi Galvanis",
+  "wx": 243.0,
+  "wy": 1238.6,
+  "zone": "Desolace"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 197,
+  "instanceId": 1,
+  "members": [
+   "cm:npc12961:trainer356:3379:1076"
+  ],
+  "name": "Felwood - Kil'Hiwana",
+  "wx": 3379.2,
+  "wy": 1075.5,
+  "zone": "Felwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 198,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1300:trainer197:-8940:794",
+   "cm:npc1346:trainer197:-8938:801",
+   "cm:npc1347:vendor129:-8943:800",
+   "cm:npc1347:vendor165:-8943:800",
+   "cm:npc1347:vendor197:-8943:800"
+  ],
+  "name": "Stormwind City - Georgio Bolero",
+  "wx": -8941.2,
+  "wy": 798.6,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 199,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1301:vendor129:-8896:682",
+   "cm:npc277:vendor129:-8886:680"
+  ],
+  "name": "Stormwind City - Julia Gallina",
+  "wx": -8891.0,
+  "wy": 680.8,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 200,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1305:vendor129:-8954:994"
+  ],
+  "name": "Stormwind City - Jarel Moor",
+  "wx": -8954.0,
+  "wy": 993.7,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 201,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1311:vendor129:-9086:829"
+  ],
+  "name": "Stormwind City - Joachim Brenlow",
+  "wx": -9085.9,
+  "wy": 829.0,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 202,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1313:vendor129:-8988:752",
+   "cm:npc1313:vendor171:-8988:752",
+   "cm:npc1313:vendor182:-8988:752",
+   "cm:npc1313:vendor185:-8988:752",
+   "cm:npc1313:vendor333:-8988:752",
+   "cm:npc5499:trainer171:-8993:756",
+   "cm:npc5500:trainer171:-8988:759",
+   "cm:npc5503:vendor129:-8984:754",
+   "cm:npc5503:vendor171:-8984:754",
+   "cm:npc5503:vendor333:-8984:754"
+  ],
+  "name": "Stormwind City - Lilyssia Nightbreeze",
+  "wx": -8987.1,
+  "wy": 753.5,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 203,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1325:vendor129:-8808:328",
+   "cm:npc1325:vendor171:-8808:328",
+   "cm:npc1325:vendor333:-8808:328"
+  ],
+  "name": "Stormwind City - Jasper Fel",
+  "wx": -8807.6,
+  "wy": 328.2,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 204,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1326:vendor129:-8817:357",
+   "cm:npc1326:vendor171:-8817:357",
+   "cm:npc1326:vendor333:-8817:357"
+  ],
+  "name": "Stormwind City - Sloan McCoy",
+  "wx": -8816.6,
+  "wy": 356.7,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 205,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1328:vendor129:-8610:388",
+   "cm:npc1328:vendor185:-8610:388"
+  ],
+  "name": "Stormwind City - Elly Langston",
+  "wx": -8609.9,
+  "wy": 388.0,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 206,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1385:trainer165:-12398:195"
+  ],
+  "name": "Stranglethorn Vale - Brawn",
+  "wx": -12398.2,
+  "wy": 195.2,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 8,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 207,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1386:trainer171:-10475:-3336"
+  ],
+  "name": "Swamp of Sorrows - Rogvar",
+  "wx": -10474.8,
+  "wy": -3336.0,
+  "zone": "Swamp of Sorrows"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 208,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1430:trainer185:-9467:-4",
+   "cm:npc2329:trainer129:-9457:29",
+   "cm:npc295:vendor185:-9463:16",
+   "cm:npc465:vendor129:-9460:8",
+   "cm:npc465:vendor185:-9460:8"
+  ],
+  "name": "Elwynn Forest - Michelle Belle",
+  "wx": -9461.3,
+  "wy": 11.6,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 11,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 209,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1448:vendor185:-3712:-834",
+   "cm:npc1448:vendor202:-3712:-834"
+  ],
+  "name": "Wetlands - Neal Allen",
+  "wx": -3712.2,
+  "wy": -834.1,
+  "zone": "Wetlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 11,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 210,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1452:vendor185:-3746:-889"
+  ],
+  "name": "Wetlands - Gruham Rumdnul",
+  "wx": -3746.0,
+  "wy": -888.6,
+  "zone": "Wetlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 11,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 211,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1453:vendor129:-3701:-719",
+   "cm:npc1453:vendor171:-3701:-719",
+   "cm:npc1453:vendor333:-3701:-719",
+   "cm:npc1454:vendor129:-3687:-725",
+   "cm:npc1454:vendor165:-3687:-725",
+   "cm:npc1454:vendor197:-3687:-725",
+   "cm:npc1458:trainer182:-3687:-720"
+  ],
+  "name": "Wetlands - Telurinon Moonshadow",
+  "wx": -3693.0,
+  "wy": -721.8,
+  "zone": "Wetlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 11,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 212,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1456:vendor129:-3819:-819",
+   "cm:npc1456:vendor164:-3819:-819",
+   "cm:npc1456:vendor165:-3819:-819",
+   "cm:npc1456:vendor185:-3819:-819",
+   "cm:npc1456:vendor197:-3819:-819",
+   "cm:npc1456:vendor202:-3819:-819",
+   "cm:npc1456:vendor333:-3819:-819",
+   "cm:npc1457:vendor129:-3807:-824",
+   "cm:npc1457:vendor171:-3807:-824",
+   "cm:npc1457:vendor333:-3807:-824"
+  ],
+  "name": "Wetlands - Kersok Prond",
+  "wx": -3815.2,
+  "wy": -820.2,
+  "zone": "Wetlands"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 213,
+  "instanceId": 1,
+  "members": [
+   "cm:npc14637:vendor202:-4379:2327"
+  ],
+  "name": "Feralas - Zorbin Fandazzle",
+  "wx": -4378.6,
+  "wy": 2327.3,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 11,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 214,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1464:vendor185:-3828:-832",
+   "cm:npc3181:trainer129:-3840:-837"
+  ],
+  "name": "Wetlands - Fremal Doohickey",
+  "wx": -3834.1,
+  "wy": -834.6,
+  "zone": "Wetlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 215,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1466:trainer165:-4743:-1020",
+   "cm:npc5127:trainer165:-4747:-1032",
+   "cm:npc5128:vendor129:-4751:-1027",
+   "cm:npc5128:vendor165:-4751:-1027",
+   "cm:npc5128:vendor197:-4751:-1027",
+   "cm:npc6291:trainer393:-4741:-1029"
+  ],
+  "name": "Ironforge - Balthus Stoneflayer",
+  "wx": -4747.3,
+  "wy": -1026.9,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 216,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1470:trainer171:-5396:-3016"
+  ],
+  "name": "Loch Modan - Ghak Healtouch",
+  "wx": -5395.9,
+  "wy": -3016.2,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 47,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 217,
+  "instanceId": 0,
+  "members": [
+   "cm:npc14731:vendor185:-622:-4583"
+  ],
+  "name": "The Hinterlands - Lard",
+  "wx": -622.0,
+  "wy": -4583.4,
+  "zone": "The Hinterlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 47,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 218,
+  "instanceId": 0,
+  "members": [
+   "cm:npc14738:vendor129:-563:-4631",
+   "cm:npc14738:vendor185:-563:-4631"
+  ],
+  "name": "The Hinterlands - Otho Moji'ko",
+  "wx": -563.2,
+  "wy": -4631.1,
+  "zone": "The Hinterlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 219,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1473:trainer182:-5380:-3000"
+  ],
+  "name": "Loch Modan - Kali Healtouch",
+  "wx": -5380.5,
+  "wy": -2999.8,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 47,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 220,
+  "instanceId": 0,
+  "members": [
+   "cm:npc14740:trainer356:-626:-4668"
+  ],
+  "name": "The Hinterlands - Katoom the Angler",
+  "wx": -626.1,
+  "wy": -4667.7,
+  "zone": "The Hinterlands"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 221,
+  "instanceId": 1,
+  "members": [
+   "cm:npc14846:vendor129:-1576:178",
+   "cm:npc14846:vendor164:-1576:178",
+   "cm:npc14846:vendor165:-1576:178",
+   "cm:npc14846:vendor171:-1576:178",
+   "cm:npc14846:vendor197:-1576:178",
+   "cm:npc14846:vendor202:-1576:178",
+   "cm:npc14846:vendor333:-1576:178",
+   "cm:npc14847:vendor129:-1579:176",
+   "cm:npc14847:vendor171:-1579:176",
+   "cm:npc14847:vendor333:-1579:176"
+  ],
+  "name": "Desolace - Lhara",
+  "wx": -1576.5,
+  "wy": 177.4,
+  "zone": "Desolace"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 222,
+  "instanceId": 0,
+  "members": [
+   "cm:npc14846:vendor129:-9558:106",
+   "cm:npc14846:vendor164:-9558:106",
+   "cm:npc14846:vendor165:-9558:106",
+   "cm:npc14846:vendor171:-9558:106",
+   "cm:npc14846:vendor197:-9558:106",
+   "cm:npc14846:vendor202:-9558:106",
+   "cm:npc14846:vendor333:-9558:106",
+   "cm:npc14847:vendor129:-9561:104",
+   "cm:npc14847:vendor171:-9561:104",
+   "cm:npc14847:vendor333:-9561:104"
+  ],
+  "name": "Elwynn Forest - Lhara",
+  "wx": -9558.5,
+  "wy": 104.9,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 331,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 223,
+  "instanceId": 1,
+  "members": [
+   "cm:npc14963:vendor185:1488:-1880"
+  ],
+  "name": "Ashenvale - Gapp Jinglepocket",
+  "wx": 1488.5,
+  "wy": -1879.9,
+  "zone": "Ashenvale"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 224,
+  "instanceId": 1,
+  "members": [
+   "cm:npc14964:vendor185:1051:-2113"
+  ],
+  "name": "Durotar - Hecht Copperpinch",
+  "wx": 1050.7,
+  "wy": -2112.7,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 45,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 225,
+  "instanceId": 0,
+  "members": [
+   "cm:npc15124:vendor185:-1221:-2540"
+  ],
+  "name": "Arathi Highlands - Targot Jinglepocket",
+  "wx": -1221.4,
+  "wy": -2539.8,
+  "zone": "Arathi Highlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 45,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 226,
+  "instanceId": 0,
+  "members": [
+   "cm:npc15125:vendor185:-836:-3538"
+  ],
+  "name": "Arathi Highlands - Kosco Copperpinch",
+  "wx": -836.2,
+  "wy": -3538.1,
+  "zone": "Arathi Highlands"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 400,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 227,
+  "instanceId": 1,
+  "members": [
+   "cm:npc15165:vendor129:-6899:-4811",
+   "cm:npc15165:vendor165:-6899:-4811",
+   "cm:npc15165:vendor197:-6899:-4811",
+   "cm:npc8137:vendor185:-6890:-4817"
+  ],
+  "name": "Thousand Needles - Gikkix",
+  "wx": -6897.0,
+  "wy": -4812.8,
+  "zone": "Thousand Needles"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 1377,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 228,
+  "instanceId": 1,
+  "members": [
+   "cm:npc15174:vendor185:-6868:730",
+   "cm:npc15419:vendor333:-6880:727"
+  ],
+  "name": "Silithus - Calandrath",
+  "wx": -6874.2,
+  "wy": 728.5,
+  "zone": "Silithus"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 1377,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 229,
+  "instanceId": 1,
+  "members": [
+   "cm:npc15175:vendor129:-6818:842",
+   "cm:npc15175:vendor171:-6818:842",
+   "cm:npc15175:vendor333:-6818:842"
+  ],
+  "name": "Silithus - Khur Hornstriker",
+  "wx": -6817.9,
+  "wy": 842.3,
+  "zone": "Silithus"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 1377,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 230,
+  "instanceId": 1,
+  "members": [
+   "cm:npc15179:vendor129:-6802:800",
+   "cm:npc15179:vendor164:-6802:800",
+   "cm:npc15179:vendor165:-6802:800",
+   "cm:npc15179:vendor171:-6802:800",
+   "cm:npc15179:vendor185:-6802:800",
+   "cm:npc15179:vendor197:-6802:800",
+   "cm:npc15179:vendor202:-6802:800",
+   "cm:npc15179:vendor333:-6802:800"
+  ],
+  "name": "Silithus - Mishta",
+  "wx": -6802.3,
+  "wy": 800.0,
+  "zone": "Silithus"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 139,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 231,
+  "instanceId": 0,
+  "members": [
+   "cm:npc16256:vendor185:2301:-5345"
+  ],
+  "name": "Eastern Plaguelands - Jessica Chambers",
+  "wx": 2300.9,
+  "wy": -5345.1,
+  "zone": "Eastern Plaguelands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 232,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1632:trainer165:-9376:-74",
+   "cm:npc6306:trainer393:-9380:-70"
+  ],
+  "name": "Elwynn Forest - Adele Fielder",
+  "wx": -9378.0,
+  "wy": -72.0,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 233,
+  "instanceId": 1,
+  "members": [
+   "cm:npc16458:vendor185:2730:1498"
+  ],
+  "name": "Stonetalon Mountains - Innkeeper Faralia",
+  "wx": 2729.9,
+  "wy": 1498.1,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 234,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1651:trainer356:-9382:-117"
+  ],
+  "name": "Elwynn Forest - Lee Brown",
+  "wx": -9382.1,
+  "wy": -117.0,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 41,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 235,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1672:vendor129:-10519:-1211",
+   "cm:npc1672:vendor165:-10519:-1211",
+   "cm:npc1672:vendor197:-10519:-1211"
+  ],
+  "name": "Deadwind Pass - Lohgan Eva",
+  "wx": -10518.8,
+  "wy": -1210.9,
+  "zone": "Deadwind Pass"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 41,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 236,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1676:trainer202:-10596:-1256"
+  ],
+  "name": "Deadwind Pass - Finbus Geargrind",
+  "wx": -10595.5,
+  "wy": -1256.0,
+  "zone": "Deadwind Pass"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 44,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 237,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1680:trainer356:-9315:-2157"
+  ],
+  "name": "Redridge Mountains - Matthew Hooper",
+  "wx": -9315.4,
+  "wy": -2156.7,
+  "zone": "Redridge Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 238,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1681:trainer186:-5367:-3015"
+  ],
+  "name": "Loch Modan - Brock Stoneseeker",
+  "wx": -5366.9,
+  "wy": -3014.9,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 239,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1683:trainer356:-5218:-3112"
+  ],
+  "name": "Loch Modan - Warg Deepwater",
+  "wx": -5217.7,
+  "wy": -3112.4,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 240,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1685:vendor185:-5653:-4269"
+  ],
+  "name": "Loch Modan - Xandar Goodbeard",
+  "wx": -5652.9,
+  "wy": -4268.6,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 241,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1692:vendor165:-5633:-496",
+   "cm:npc1692:vendor197:-5633:-496"
+  ],
+  "name": "Dun Morogh - Golorn Frostbeard",
+  "wx": -5633.4,
+  "wy": -496.5,
+  "zone": "Dun Morogh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 242,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1694:vendor202:-5500:-665"
+  ],
+  "name": "Dun Morogh - Loslor Rudge",
+  "wx": -5499.7,
+  "wy": -664.6,
+  "zone": "Dun Morogh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 243,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1697:vendor129:-5388:302",
+   "cm:npc1697:vendor185:-5388:302"
+  ],
+  "name": "Dun Morogh - Keeg Gibn",
+  "wx": -5387.6,
+  "wy": 302.3,
+  "zone": "Dun Morogh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 244,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1700:trainer356:-5198:55"
+  ],
+  "name": "Dun Morogh - Paxton Ganter",
+  "wx": -5197.7,
+  "wy": 54.8,
+  "zone": "Dun Morogh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 245,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1701:trainer186:-5698:-1612"
+  ],
+  "name": "Dun Morogh - Dank Drizzlecut",
+  "wx": -5697.9,
+  "wy": -1612.2,
+  "zone": "Dun Morogh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 246,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1702:trainer202:-5531:-669",
+   "cm:npc5392:trainer186:-5529:-661"
+  ],
+  "name": "Dun Morogh - Bronk Guzzlegear",
+  "wx": -5530.0,
+  "wy": -664.9,
+  "zone": "Dun Morogh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 247,
+  "instanceId": 0,
+  "members": [
+   "cm:npc1703:trainer197:-4716:-1060",
+   "cm:npc5153:trainer197:-4724:-1055",
+   "cm:npc5154:vendor129:-4719:-1053",
+   "cm:npc5154:vendor165:-4719:-1053",
+   "cm:npc5154:vendor197:-4719:-1053",
+   "cm:npc8681:vendor129:-4724:-1056",
+   "cm:npc8681:vendor165:-4724:-1056",
+   "cm:npc8681:vendor197:-4724:-1056"
+  ],
+  "name": "Ironforge - Jormund Stonebrow",
+  "wx": -4721.0,
+  "wy": -1055.4,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 248,
+  "instanceId": 1,
+  "members": [
+   "cm:npc2084:vendor185:7074:-3970"
+  ],
+  "name": "Felwood - Natheril Raincaller",
+  "wx": 7073.9,
+  "wy": -3969.7,
+  "zone": "Felwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 28,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 249,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2114:trainer182:2267:332"
+  ],
+  "name": "Western Plaguelands - Faruza",
+  "wx": 2267.3,
+  "wy": 331.6,
+  "zone": "Western Plaguelands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 28,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 250,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2118:vendor165:2260:276",
+   "cm:npc2118:vendor197:2260:276"
+  ],
+  "name": "Western Plaguelands - Abigail Shiel",
+  "wx": 2259.7,
+  "wy": 275.6,
+  "zone": "Western Plaguelands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 28,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 251,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2132:trainer171:2265:348"
+  ],
+  "name": "Western Plaguelands - Carolai Anise",
+  "wx": 2265.2,
+  "wy": 347.6,
+  "zone": "Western Plaguelands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 130,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 252,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2140:vendor185:550:1603"
+  ],
+  "name": "Silverpine Forest - Edwin Harly",
+  "wx": 549.6,
+  "wy": 1603.0,
+  "zone": "Silverpine Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 253,
+  "instanceId": 0,
+  "members": [
+   "cm:npc223:trainer165:1504:193",
+   "cm:npc4588:trainer165:1510:200",
+   "cm:npc4589:vendor129:1504:201",
+   "cm:npc4589:vendor165:1504:201",
+   "cm:npc4589:vendor197:1504:201",
+   "cm:npc7087:trainer393:1499:200"
+  ],
+  "name": "Undercity - Arthur Moore",
+  "wx": 1504.2,
+  "wy": 199.3,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 41,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 254,
+  "instanceId": 0,
+  "members": [
+   "cm:npc227:vendor185:-10532:-1155",
+   "cm:npc274:vendor185:-10510:-1156",
+   "cm:npc6790:vendor185:-10516:-1161",
+   "cm:npc960:vendor129:-10528:-1159",
+   "cm:npc960:vendor164:-10528:-1159",
+   "cm:npc960:vendor165:-10528:-1159",
+   "cm:npc960:vendor185:-10528:-1159",
+   "cm:npc960:vendor197:-10528:-1159",
+   "cm:npc960:vendor202:-10528:-1159",
+   "cm:npc960:vendor333:-10528:-1159"
+  ],
+  "name": "Deadwind Pass - Barkeep Hann",
+  "wx": -10525.7,
+  "wy": -1158.7,
+  "zone": "Deadwind Pass"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 618,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 255,
+  "instanceId": 1,
+  "members": [
+   "cm:npc2303:vendor185:7147:-4006"
+  ],
+  "name": "Winterspring - Lyranne Feathersong",
+  "wx": 7147.0,
+  "wy": -4005.6,
+  "zone": "Winterspring"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 256,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2327:trainer129:-8513:802"
+  ],
+  "name": "Stormwind City - Shaina Fuller",
+  "wx": -8513.3,
+  "wy": 802.1,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 257,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2352:vendor185:-857:-571",
+   "cm:npc2364:vendor185:-864:-569",
+   "cm:npc2366:vendor185:-850:-584",
+   "cm:npc3542:vendor129:-859:-560",
+   "cm:npc3542:vendor171:-859:-560",
+   "cm:npc3542:vendor333:-859:-560"
+  ],
+  "name": "Hillsbrad Foothills - Barkeep Kelly",
+  "wx": -857.9,
+  "wy": -567.1,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 258,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2367:trainer356:-902:-558"
+  ],
+  "name": "Hillsbrad Foothills - Donald Rabonne",
+  "wx": -902.1,
+  "wy": -558.3,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 259,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2381:vendor129:-774:-499",
+   "cm:npc2381:vendor164:-774:-499",
+   "cm:npc2381:vendor165:-774:-499",
+   "cm:npc2381:vendor185:-774:-499",
+   "cm:npc2381:vendor197:-774:-499",
+   "cm:npc2381:vendor202:-774:-499",
+   "cm:npc2381:vendor333:-774:-499",
+   "cm:npc3541:vendor185:-774:-506"
+  ],
+  "name": "Hillsbrad Foothills - Micha Yance",
+  "wx": -774.0,
+  "wy": -500.1,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 36,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 260,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2388:vendor185:-6:-942",
+   "cm:npc2397:vendor129:-14:-952",
+   "cm:npc2397:vendor185:-14:-952"
+  ],
+  "name": "Alterac Mountains - Derak Nightfall",
+  "wx": -11.3,
+  "wy": -948.9,
+  "zone": "Alterac Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 36,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 261,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2390:trainer182:-16:-908",
+   "cm:npc2391:trainer171:-9:-906"
+  ],
+  "name": "Alterac Mountains - Aranae Venomblood",
+  "wx": -12.8,
+  "wy": -906.8,
+  "zone": "Alterac Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 36,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 262,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2393:vendor129:-6:-927",
+   "cm:npc2393:vendor164:-6:-927",
+   "cm:npc2393:vendor165:-6:-927",
+   "cm:npc2393:vendor185:-6:-927",
+   "cm:npc2393:vendor197:-6:-927",
+   "cm:npc2393:vendor202:-6:-927",
+   "cm:npc2393:vendor333:-6:-927"
+  ],
+  "name": "Alterac Mountains - Christoph Jeffcoat",
+  "wx": -6.2,
+  "wy": -926.6,
+  "zone": "Alterac Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 36,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 263,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2394:vendor129:-48:-914",
+   "cm:npc2394:vendor165:-48:-914",
+   "cm:npc2394:vendor197:-48:-914"
+  ],
+  "name": "Alterac Mountains - Mallen Swain",
+  "wx": -47.6,
+  "wy": -914.2,
+  "zone": "Alterac Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 36,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 264,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2399:trainer197:-43:-973"
+  ],
+  "name": "Alterac Mountains - Daryl Stack",
+  "wx": -43.4,
+  "wy": -973.3,
+  "zone": "Alterac Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 36,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 265,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2401:vendor185:-25:-935"
+  ],
+  "name": "Alterac Mountains - Kayren Soothallow",
+  "wx": -24.8,
+  "wy": -935.2,
+  "zone": "Alterac Mountains"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 36,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 266,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2480:vendor129:774:-287",
+   "cm:npc2480:vendor171:774:-287",
+   "cm:npc2480:vendor333:774:-287"
+  ],
+  "name": "Alterac Mountains - Bro'kin",
+  "wx": 774.5,
+  "wy": -287.3,
+  "zone": "Alterac Mountains"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 10,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 267,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2481:vendor129:-10695:346",
+   "cm:npc2481:vendor171:-10695:346",
+   "cm:npc2481:vendor333:-10695:346"
+  ],
+  "name": "Duskwood - Bliztik",
+  "wx": -10695.1,
+  "wy": 346.3,
+  "zone": "Duskwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 10,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 268,
+  "instanceId": 0,
+  "members": [
+   "cm:npc258:vendor129:-10008:65",
+   "cm:npc258:vendor185:-10008:65"
+  ],
+  "name": "Duskwood - Joshua Maclure",
+  "wx": -10008.3,
+  "wy": 65.2,
+  "zone": "Duskwood"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 269,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2622:vendor129:-14437:408",
+   "cm:npc2622:vendor171:-14437:408",
+   "cm:npc2622:vendor333:-14437:408"
+  ],
+  "name": "Stranglethorn Vale - Sly Garrett",
+  "wx": -14437.3,
+  "wy": 408.2,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 270,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2627:trainer197:-14438:385",
+   "cm:npc2670:vendor129:-14440:389",
+   "cm:npc2670:vendor165:-14440:389",
+   "cm:npc2670:vendor197:-14440:389"
+  ],
+  "name": "Stranglethorn Vale - Grarnik Goodstitch",
+  "wx": -14439.1,
+  "wy": 387.9,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 271,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2664:vendor129:-14331:419",
+   "cm:npc2664:vendor185:-14331:419"
+  ],
+  "name": "Stranglethorn Vale - Kelsey Yance",
+  "wx": -14331.2,
+  "wy": 419.3,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 41,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 272,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2668:vendor129:-10537:-1215",
+   "cm:npc2668:vendor165:-10537:-1215",
+   "cm:npc2668:vendor197:-10537:-1215",
+   "cm:npc2669:vendor129:-10537:-1210",
+   "cm:npc2669:vendor165:-10537:-1210",
+   "cm:npc2669:vendor197:-10537:-1210"
+  ],
+  "name": "Deadwind Pass - Danielle Zipstitch",
+  "wx": -10536.8,
+  "wy": -1212.6,
+  "zone": "Deadwind Pass"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 273,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2672:vendor129:-14678:498",
+   "cm:npc2672:vendor165:-14678:498",
+   "cm:npc2672:vendor197:-14678:498"
+  ],
+  "name": "Stranglethorn Vale - Cowardly Crosby",
+  "wx": -14677.5,
+  "wy": 497.9,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 11,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 274,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2682:vendor202:-2858:-1481"
+  ],
+  "name": "Wetlands - Fradd Swiftgear",
+  "wx": -2857.9,
+  "wy": -1481.3,
+  "zone": "Wetlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 275,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2683:vendor202:-4923:726"
+  ],
+  "name": "Dun Morogh - Namdo Bizzfizzle",
+  "wx": -4923.1,
+  "wy": 725.5,
+  "zone": "Dun Morogh"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 36,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 276,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2684:vendor202:844:-541"
+  ],
+  "name": "Alterac Mountains - Rizz Loosebolt",
+  "wx": 843.6,
+  "wy": -541.1,
+  "zone": "Alterac Mountains"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 277,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2685:vendor202:-14364:402"
+  ],
+  "name": "Stranglethorn Vale - Mazk Snipeshot",
+  "wx": -14364.5,
+  "wy": 402.1,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 278,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2687:vendor202:-12667:-1032",
+   "cm:npc8679:vendor202:-12668:-1037"
+  ],
+  "name": "Stranglethorn Vale - Gnaz Blunderflame",
+  "wx": -12667.1,
+  "wy": -1034.5,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 47,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 279,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2688:vendor202:498:-2897"
+  ],
+  "name": "The Hinterlands - Ruppo Zipcoil",
+  "wx": 497.5,
+  "wy": -2896.6,
+  "zone": "The Hinterlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 44,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 280,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2697:vendor129:-9601:-3503",
+   "cm:npc2697:vendor165:-9601:-3503",
+   "cm:npc2697:vendor197:-9601:-3503",
+   "cm:npc6295:trainer393:-9607:-3499"
+  ],
+  "name": "Redridge Mountains - Wilma Ranthal",
+  "wx": -9602.7,
+  "wy": -3502.2,
+  "zone": "Redridge Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 281,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2698:vendor129:-416:-1878",
+   "cm:npc2698:vendor165:-416:-1878",
+   "cm:npc2698:vendor197:-416:-1878"
+  ],
+  "name": "Hillsbrad Foothills - George Candarte",
+  "wx": -415.5,
+  "wy": -1878.0,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 282,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2699:vendor129:-14404:403",
+   "cm:npc2699:vendor165:-14404:403",
+   "cm:npc2699:vendor197:-14404:403"
+  ],
+  "name": "Stranglethorn Vale - Rikqiz",
+  "wx": -14404.0,
+  "wy": 402.9,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1638,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 283,
+  "instanceId": 1,
+  "members": [
+   "cm:npc2798:trainer129:-997:207"
+  ],
+  "name": "Thunder Bluff - Pand Stonebinder",
+  "wx": -997.3,
+  "wy": 206.7,
+  "zone": "Thunder Bluff"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 284,
+  "instanceId": 1,
+  "members": [
+   "cm:npc2803:vendor185:6150:-1942"
+  ],
+  "name": "Felwood - Malygen",
+  "wx": 6150.4,
+  "wy": -1941.8,
+  "zone": "Felwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 285,
+  "instanceId": 1,
+  "members": [
+   "cm:npc2806:vendor185:5093:-356"
+  ],
+  "name": "Felwood - Bale",
+  "wx": 5093.0,
+  "wy": -356.5,
+  "zone": "Felwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 45,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 286,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2808:vendor185:-1276:-2539",
+   "cm:npc2810:vendor129:-1271:-2540",
+   "cm:npc2810:vendor164:-1271:-2540",
+   "cm:npc2810:vendor165:-1271:-2540",
+   "cm:npc2810:vendor171:-1271:-2540",
+   "cm:npc2810:vendor185:-1271:-2540",
+   "cm:npc2810:vendor197:-1271:-2540",
+   "cm:npc2810:vendor202:-1271:-2540",
+   "cm:npc2810:vendor333:-1271:-2540",
+   "cm:npc2812:vendor129:-1262:-2534",
+   "cm:npc2812:vendor171:-1262:-2534",
+   "cm:npc2812:vendor333:-1262:-2534"
+  ],
+  "name": "Arathi Highlands - Drovnar Strongbrew",
+  "wx": -1269.5,
+  "wy": -2538.5,
+  "zone": "Arathi Highlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 45,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 287,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2816:vendor129:-1257:-2489",
+   "cm:npc2816:vendor165:-1257:-2489",
+   "cm:npc2816:vendor197:-1257:-2489"
+  ],
+  "name": "Arathi Highlands - Androd Fadran",
+  "wx": -1257.2,
+  "wy": -2489.4,
+  "zone": "Arathi Highlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 45,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 288,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2818:trainer185:-945:-3534"
+  ],
+  "name": "Arathi Highlands - Slagg",
+  "wx": -944.9,
+  "wy": -3533.6,
+  "zone": "Arathi Highlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 45,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 289,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2819:vendor129:-964:-3561",
+   "cm:npc2819:vendor165:-964:-3561",
+   "cm:npc2819:vendor197:-964:-3561"
+  ],
+  "name": "Arathi Highlands - Tunkk",
+  "wx": -963.5,
+  "wy": -3560.8,
+  "zone": "Arathi Highlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 45,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 290,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2820:vendor185:-910:-3535",
+   "cm:npc2821:vendor129:-919:-3534",
+   "cm:npc2821:vendor164:-919:-3534",
+   "cm:npc2821:vendor165:-919:-3534",
+   "cm:npc2821:vendor171:-919:-3534",
+   "cm:npc2821:vendor185:-919:-3534",
+   "cm:npc2821:vendor197:-919:-3534",
+   "cm:npc2821:vendor202:-919:-3534",
+   "cm:npc2821:vendor333:-919:-3534",
+   "cm:npc9501:vendor185:-912:-3525"
+  ],
+  "name": "Arathi Highlands - Graud",
+  "wx": -917.4,
+  "wy": -3533.0,
+  "zone": "Arathi Highlands"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 291,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2832:vendor129:-14452:495",
+   "cm:npc2832:vendor185:-14452:495",
+   "cm:npc6807:vendor185:-14458:495"
+  ],
+  "name": "Stranglethorn Vale - Innkeeper Skindle",
+  "wx": -14453.7,
+  "wy": 495.4,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 292,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2834:trainer356:-14449:468"
+  ],
+  "name": "Stranglethorn Vale - Myizz Luckycatch",
+  "wx": -14449.2,
+  "wy": 468.4,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 293,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2837:trainer171:-14487:432",
+   "cm:npc2848:vendor129:-14492:425",
+   "cm:npc2848:vendor171:-14492:425",
+   "cm:npc2848:vendor333:-14492:425"
+  ],
+  "name": "Stranglethorn Vale - Jaxin Chong",
+  "wx": -14490.4,
+  "wy": 426.8,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 294,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2844:vendor164:-14362:372"
+  ],
+  "name": "Stranglethorn Vale - Hurklor",
+  "wx": -14361.9,
+  "wy": 372.2,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 295,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2846:vendor129:-14468:418",
+   "cm:npc2846:vendor165:-14468:418",
+   "cm:npc2846:vendor197:-14468:418"
+  ],
+  "name": "Stranglethorn Vale - Blixrez Goodstitch",
+  "wx": -14467.5,
+  "wy": 418.3,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 296,
+  "instanceId": 1,
+  "members": [
+   "cm:npc2855:trainer197:1813:-4563",
+   "cm:npc3363:trainer197:1807:-4573"
+  ],
+  "name": "Orgrimmar - Magar",
+  "wx": 1810.0,
+  "wy": -4568.3,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 51,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 297,
+  "instanceId": 0,
+  "members": [
+   "cm:npc2908:vendor185:-6651:-2157",
+   "cm:npc9356:vendor185:-6650:-2149"
+  ],
+  "name": "Searing Gorge - Grawl",
+  "wx": -6650.7,
+  "wy": -2153.2,
+  "zone": "Searing Gorge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1638,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 298,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3001:trainer186:-1253:158"
+  ],
+  "name": "Thunder Bluff - Brek Stonehoof",
+  "wx": -1252.9,
+  "wy": 158.0,
+  "zone": "Thunder Bluff"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1638,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 299,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3013:trainer182:-1131:-5",
+   "cm:npc3014:vendor129:-1125:-1",
+   "cm:npc3014:vendor171:-1125:-1",
+   "cm:npc3014:vendor333:-1125:-1"
+  ],
+  "name": "Thunder Bluff - Komin Winterhoof",
+  "wx": -1126.8,
+  "wy": -1.7,
+  "zone": "Thunder Bluff"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1638,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 300,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3026:trainer185:-1220:-13",
+   "cm:npc3027:vendor129:-1215:-16",
+   "cm:npc3027:vendor185:-1215:-16"
+  ],
+  "name": "Thunder Bluff - Aska Mistrunner",
+  "wx": -1216.5,
+  "wy": -14.6,
+  "zone": "Thunder Bluff"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1638,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 301,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3028:trainer356:-1173:-69"
+  ],
+  "name": "Thunder Bluff - Kah Mistrunner",
+  "wx": -1172.8,
+  "wy": -69.2,
+  "zone": "Thunder Bluff"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 302,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3067:trainer185:-2263:-285",
+   "cm:npc3069:trainer165:-2255:-286",
+   "cm:npc6290:trainer393:-2252:-288"
+  ],
+  "name": "Mulgore - Chaw Stronghide",
+  "wx": -2256.6,
+  "wy": -286.6,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 303,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3081:vendor165:-2266:-324",
+   "cm:npc3081:vendor197:-2266:-324"
+  ],
+  "name": "Mulgore - Wunna Darkmane",
+  "wx": -2265.6,
+  "wy": -324.4,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 44,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 304,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3085:vendor129:-9204:-2149",
+   "cm:npc3085:vendor185:-9204:-2149",
+   "cm:npc3091:vendor129:-9234:-2161",
+   "cm:npc3091:vendor165:-9234:-2161",
+   "cm:npc3091:vendor197:-9234:-2161",
+   "cm:npc5620:vendor185:-9211:-2151",
+   "cm:npc6727:vendor185:-9224:-2157"
+  ],
+  "name": "Redridge Mountains - Bartender Wental",
+  "wx": -9221.0,
+  "wy": -2155.5,
+  "zone": "Redridge Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 44,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 305,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3086:vendor185:-9216:-2067",
+   "cm:npc3087:trainer185:-9204:-2065"
+  ],
+  "name": "Redridge Mountains - Crystal Boughman",
+  "wx": -9210.1,
+  "wy": -2066.1,
+  "zone": "Redridge Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 44,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 306,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3090:vendor129:-9171:-2115",
+   "cm:npc3090:vendor171:-9171:-2115",
+   "cm:npc3090:vendor333:-9171:-2115"
+  ],
+  "name": "Redridge Mountains - Gerald Crawley",
+  "wx": -9170.7,
+  "wy": -2115.4,
+  "zone": "Redridge Mountains"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 44,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 307,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3096:vendor129:-9726:-3187",
+   "cm:npc3096:vendor165:-9726:-3187",
+   "cm:npc3096:vendor197:-9726:-3187"
+  ],
+  "name": "Redridge Mountains - Captured Servant of Azora",
+  "wx": -9726.2,
+  "wy": -3187.3,
+  "zone": "Redridge Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 41,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 308,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3133:vendor202:-10587:-1272"
+  ],
+  "name": "Deadwind Pass - Herble Baubbletump",
+  "wx": -10586.6,
+  "wy": -1272.5,
+  "zone": "Deadwind Pass"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 41,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 309,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3135:vendor129:-10515:-1312",
+   "cm:npc3135:vendor171:-10515:-1312",
+   "cm:npc3135:vendor333:-10515:-1312"
+  ],
+  "name": "Deadwind Pass - Malissa",
+  "wx": -10514.6,
+  "wy": -1311.5,
+  "zone": "Deadwind Pass"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 310,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3168:vendor165:329:-4764",
+   "cm:npc3168:vendor197:329:-4764"
+  ],
+  "name": "Durotar - Flakk",
+  "wx": 328.7,
+  "wy": -4763.8,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 11,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 311,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3179:trainer356:-3763:-724"
+  ],
+  "name": "Wetlands - Harold Riggs",
+  "wx": -3762.8,
+  "wy": -723.9,
+  "zone": "Wetlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 312,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3184:trainer171:-798:-4892"
+  ],
+  "name": "Durotar - Miao'zan",
+  "wx": -798.3,
+  "wy": -4892.3,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 313,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3185:trainer182:-838:-4894"
+  ],
+  "name": "Durotar - Mishiki",
+  "wx": -838.4,
+  "wy": -4894.0,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 314,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3187:vendor165:-793:-4945",
+   "cm:npc3187:vendor197:-793:-4945"
+  ],
+  "name": "Durotar - Tai'tasi",
+  "wx": -792.6,
+  "wy": -4945.0,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 38,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 315,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3290:trainer202:-4735:-3260"
+  ],
+  "name": "Loch Modan - Deek Fizzlebizz",
+  "wx": -4734.8,
+  "wy": -3260.2,
+  "zone": "Loch Modan"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 46,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 316,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3298:vendor185:-8354:-2734"
+  ],
+  "name": "Burning Steppes - Gabrielle Chase",
+  "wx": -8354.4,
+  "wy": -2734.1,
+  "zone": "Burning Steppes"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 317,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3313:vendor185:1520:-4356",
+   "cm:npc5817:vendor129:1522:-4352",
+   "cm:npc5817:vendor164:1522:-4352",
+   "cm:npc5817:vendor165:1522:-4352",
+   "cm:npc5817:vendor171:1522:-4352",
+   "cm:npc5817:vendor185:1522:-4352",
+   "cm:npc5817:vendor197:1522:-4352",
+   "cm:npc5817:vendor202:1522:-4352",
+   "cm:npc5817:vendor333:1522:-4352"
+  ],
+  "name": "Orgrimmar - Shimra",
+  "wx": 1522.1,
+  "wy": -4352.8,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 318,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3332:trainer356:2001:-4660"
+  ],
+  "name": "Orgrimmar - Lumak",
+  "wx": 2000.6,
+  "wy": -4659.7,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 319,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3334:vendor129:1811:-4271",
+   "cm:npc3334:vendor171:1811:-4271",
+   "cm:npc3334:vendor333:1811:-4271"
+  ],
+  "name": "Orgrimmar - Rekkul",
+  "wx": 1811.0,
+  "wy": -4270.9,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 320,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3350:vendor185:1892:-4327"
+  ],
+  "name": "Orgrimmar - Asoran",
+  "wx": 1891.6,
+  "wy": -4326.8,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 321,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3357:trainer186:2030:-4706"
+  ],
+  "name": "Orgrimmar - Makaru",
+  "wx": 2029.9,
+  "wy": -4706.2,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 322,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3364:vendor129:1793:-4565",
+   "cm:npc3364:vendor165:1793:-4565",
+   "cm:npc3364:vendor197:1793:-4565"
+  ],
+  "name": "Orgrimmar - Borya",
+  "wx": 1792.7,
+  "wy": -4565.4,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 323,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3365:trainer165:1861:-4562",
+   "cm:npc3366:vendor129:1848:-4565",
+   "cm:npc3366:vendor165:1848:-4565",
+   "cm:npc3366:vendor197:1848:-4565",
+   "cm:npc5811:trainer165:1855:-4568",
+   "cm:npc7088:trainer393:1849:-4569"
+  ],
+  "name": "Orgrimmar - Kamari",
+  "wx": 1851.5,
+  "wy": -4565.6,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 324,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3367:vendor129:1816:-4530",
+   "cm:npc3367:vendor164:1816:-4530",
+   "cm:npc3367:vendor165:1816:-4530",
+   "cm:npc3367:vendor171:1816:-4530",
+   "cm:npc3367:vendor185:1816:-4530",
+   "cm:npc3367:vendor197:1816:-4530",
+   "cm:npc3367:vendor202:1816:-4530",
+   "cm:npc3367:vendor333:1816:-4530"
+  ],
+  "name": "Orgrimmar - Felika",
+  "wx": 1816.2,
+  "wy": -4530.5,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 325,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3373:trainer129:1483:-4160"
+  ],
+  "name": "Orgrimmar - Arnok",
+  "wx": 1482.7,
+  "wy": -4159.9,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 326,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3399:trainer185:1769:-4486",
+   "cm:npc3400:vendor129:1779:-4488",
+   "cm:npc3400:vendor185:1779:-4488"
+  ],
+  "name": "Orgrimmar - Zamja",
+  "wx": 1775.8,
+  "wy": -4487.3,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 327,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3404:trainer182:1905:-4461",
+   "cm:npc3405:vendor129:1905:-4452",
+   "cm:npc3405:vendor171:1905:-4452",
+   "cm:npc3405:vendor333:1905:-4452"
+  ],
+  "name": "Orgrimmar - Jandi",
+  "wx": 1904.9,
+  "wy": -4453.9,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 328,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3411:vendor185:-188:-348"
+  ],
+  "name": "Stonetalon Mountains - Denni'ka",
+  "wx": -188.4,
+  "wy": -347.6,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 329,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3481:vendor185:-411:-2613",
+   "cm:npc3482:vendor129:-417:-2614",
+   "cm:npc3482:vendor164:-417:-2614",
+   "cm:npc3482:vendor165:-417:-2614",
+   "cm:npc3482:vendor197:-417:-2614"
+  ],
+  "name": "Mulgore - Barg",
+  "wx": -415.7,
+  "wy": -2614.1,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 330,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3484:trainer197:-529:-2667",
+   "cm:npc3485:vendor129:-529:-2672",
+   "cm:npc3485:vendor165:-529:-2672",
+   "cm:npc3485:vendor197:-529:-2672"
+  ],
+  "name": "Mulgore - Kil'hala",
+  "wx": -528.9,
+  "wy": -2670.5,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 331,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3490:vendor129:-428:-2585",
+   "cm:npc3490:vendor171:-428:-2585",
+   "cm:npc3490:vendor182:-428:-2585",
+   "cm:npc3490:vendor333:-428:-2585"
+  ],
+  "name": "Mulgore - Hula'mahi",
+  "wx": -428.2,
+  "wy": -2584.9,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 332,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3494:trainer202:-841:-3727",
+   "cm:npc3495:vendor202:-838:-3725",
+   "cm:npc8738:trainer202:-837:-3730"
+  ],
+  "name": "Durotar - Tinkerwiz",
+  "wx": -838.6,
+  "wy": -3727.3,
+  "zone": "Durotar"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 333,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3498:vendor185:-1009:-3652",
+   "cm:npc3499:vendor129:-1002:-3652",
+   "cm:npc3499:vendor165:-1002:-3652",
+   "cm:npc3499:vendor197:-1002:-3652",
+   "cm:npc3499:vendor333:-1002:-3652"
+  ],
+  "name": "Durotar - Jazzik",
+  "wx": -1003.4,
+  "wy": -3652.3,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 85,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 334,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3523:trainer197:2165:657"
+  ],
+  "name": "Tirisfal Glades",
+  "wx": 2164.9,
+  "wy": 656.9,
+  "zone": "Tirisfal Glades"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 130,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 335,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3530:trainer197:-329:1531"
+  ],
+  "name": "Silverpine Forest - Pyrewood Tailor",
+  "wx": -329.0,
+  "wy": 1531.2,
+  "zone": "Silverpine Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 8,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 336,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3546:vendor185:-10947:-3369"
+  ],
+  "name": "Swamp of Sorrows - Bernie Heisten",
+  "wx": -10946.6,
+  "wy": -3369.3,
+  "zone": "Swamp of Sorrows"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 28,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 337,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3548:vendor129:2330:242",
+   "cm:npc3548:vendor171:2330:242",
+   "cm:npc3548:vendor182:2330:242",
+   "cm:npc3548:vendor333:2330:242"
+  ],
+  "name": "Western Plaguelands - Selina Weston",
+  "wx": 2330.4,
+  "wy": 242.5,
+  "zone": "Western Plaguelands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 28,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 338,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3549:trainer165:2026:77",
+   "cm:npc6289:trainer393:2029:70"
+  ],
+  "name": "Western Plaguelands - Rand Rhobart",
+  "wx": 2027.7,
+  "wy": 73.2,
+  "zone": "Western Plaguelands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 130,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 339,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3551:vendor129:496:1648",
+   "cm:npc3551:vendor171:496:1648",
+   "cm:npc3551:vendor333:496:1648"
+  ],
+  "name": "Silverpine Forest - Patrice Dwyer",
+  "wx": 496.0,
+  "wy": 1647.9,
+  "zone": "Silverpine Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 130,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 340,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3555:trainer186:534:1627",
+   "cm:npc3556:vendor129:528:1635",
+   "cm:npc3556:vendor165:528:1635",
+   "cm:npc3556:vendor197:528:1635",
+   "cm:npc3556:vendor333:528:1635",
+   "cm:npc3557:trainer164:516:1636",
+   "cm:npc6739:vendor185:511:1636"
+  ],
+  "name": "Silverpine Forest - Guillaume Sorouy",
+  "wx": 524.8,
+  "wy": 1633.9,
+  "zone": "Silverpine Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 341,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3561:vendor129:10099:2594",
+   "cm:npc3561:vendor171:10099:2594",
+   "cm:npc3561:vendor333:10099:2594"
+  ],
+  "name": "Darnassus - Kyrai",
+  "wx": 10099.1,
+  "wy": 2594.0,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 342,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3577:vendor185:-155:820"
+  ],
+  "name": "Hillsbrad Foothills - Dalaran Brewmaster",
+  "wx": -154.8,
+  "wy": 820.2,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 343,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3603:trainer171:9768:880",
+   "cm:npc3604:trainer182:9773:876"
+  ],
+  "name": "Teldrassil - Cyndra Kindwhisper",
+  "wx": 9770.5,
+  "wy": 877.7,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 344,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3605:trainer165:10153:1682"
+  ],
+  "name": "Teldrassil - Nadyia Maneweaver",
+  "wx": 10153.3,
+  "wy": 1682.3,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 345,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3606:trainer333:10672:1946"
+  ],
+  "name": "Teldrassil - Alanna Raveneye",
+  "wx": 10671.9,
+  "wy": 1945.5,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 346,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3607:trainer356:8658:970"
+  ],
+  "name": "Teldrassil - Androl Oakhand",
+  "wx": 8657.6,
+  "wy": 969.6,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 347,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3614:vendor165:9892:1000",
+   "cm:npc3614:vendor197:9892:1000",
+   "cm:npc4266:vendor185:9890:995",
+   "cm:npc6094:trainer129:9903:1000"
+  ],
+  "name": "Teldrassil - Byancie",
+  "wx": 9894.1,
+  "wy": 998.7,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 16,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 348,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3621:vendor185:3580:-4384"
+  ],
+  "name": "Azshara - Kurll",
+  "wx": 3579.9,
+  "wy": -4383.5,
+  "zone": "Azshara"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 400,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 349,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3689:vendor185:-4902:-1360"
+  ],
+  "name": "Thousand Needles - Laer Stepperunner",
+  "wx": -4901.5,
+  "wy": -1360.0,
+  "zone": "Thousand Needles"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 350,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3703:trainer165:-2404:-1921",
+   "cm:npc3704:trainer197:-2400:-1930",
+   "cm:npc5944:vendor129:-2396:-1938",
+   "cm:npc5944:vendor165:-2396:-1938",
+   "cm:npc5944:vendor197:-2396:-1938"
+  ],
+  "name": "Mulgore - Krulmoo Fullmoon",
+  "wx": -2398.7,
+  "wy": -1932.9,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 51,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 351,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3708:vendor185:-7498:-2191"
+  ],
+  "name": "Searing Gorge - Gruna",
+  "wx": -7498.1,
+  "wy": -2191.4,
+  "zone": "Searing Gorge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 352,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3779:vendor129:7122:-3978",
+   "cm:npc3779:vendor164:7122:-3978",
+   "cm:npc3779:vendor165:7122:-3978",
+   "cm:npc3779:vendor171:7122:-3978",
+   "cm:npc3779:vendor185:7122:-3978",
+   "cm:npc3779:vendor197:7122:-3978",
+   "cm:npc3779:vendor202:7122:-3978",
+   "cm:npc3779:vendor333:7122:-3978"
+  ],
+  "name": "Felwood - Syurana",
+  "wx": 7122.5,
+  "wy": -3977.7,
+  "zone": "Felwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 353,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3881:vendor185:306:-4666"
+  ],
+  "name": "Durotar - Grimtak",
+  "wx": 305.7,
+  "wy": -4665.9,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 354,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3882:vendor185:-560:-4217"
+  ],
+  "name": "Durotar - Zlagk",
+  "wx": -560.1,
+  "wy": -4217.2,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 355,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3883:vendor185:-2941:-246"
+  ],
+  "name": "Mulgore - Moodan Sungrain",
+  "wx": -2940.8,
+  "wy": -246.0,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 356,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3884:vendor185:-2379:-399"
+  ],
+  "name": "Mulgore - Jhawna Oatwind",
+  "wx": -2379.0,
+  "wy": -399.3,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 357,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3934:vendor185:-407:-2645",
+   "cm:npc5871:vendor185:-393:-2642"
+  ],
+  "name": "Mulgore - Innkeeper Boorand Plainswind",
+  "wx": -400.2,
+  "wy": -2643.3,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 358,
+  "instanceId": 0,
+  "members": [
+   "cm:npc3937:vendor185:-9468:62"
+  ],
+  "name": "Elwynn Forest - Kira Songshine",
+  "wx": -9468.4,
+  "wy": 61.7,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 359,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3954:vendor129:2670:-325",
+   "cm:npc3954:vendor164:2670:-325",
+   "cm:npc3954:vendor165:2670:-325",
+   "cm:npc3954:vendor171:2670:-325",
+   "cm:npc3954:vendor185:2670:-325",
+   "cm:npc3954:vendor197:2670:-325",
+   "cm:npc3954:vendor202:2670:-325",
+   "cm:npc3954:vendor333:2670:-325"
+  ],
+  "name": "Stonetalon Mountains - Dalria",
+  "wx": 2669.6,
+  "wy": -325.3,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 360,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3955:vendor129:2094:-1153",
+   "cm:npc3955:vendor164:2094:-1153",
+   "cm:npc3955:vendor165:2094:-1153",
+   "cm:npc3955:vendor171:2094:-1153",
+   "cm:npc3955:vendor185:2094:-1153",
+   "cm:npc3955:vendor197:2094:-1153",
+   "cm:npc3955:vendor202:2094:-1153",
+   "cm:npc3955:vendor333:2094:-1153"
+  ],
+  "name": "Stonetalon Mountains - Shandrina",
+  "wx": 2094.2,
+  "wy": -1153.4,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 361,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3956:vendor129:2098:-1232",
+   "cm:npc3956:vendor171:2098:-1232",
+   "cm:npc3956:vendor333:2098:-1232",
+   "cm:npc3964:trainer171:2093:-1232",
+   "cm:npc3965:trainer182:2091:-1223"
+  ],
+  "name": "Stonetalon Mountains - Cylania Rootstalker",
+  "wx": 2095.5,
+  "wy": -1230.1,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 362,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3958:vendor129:2757:-306",
+   "cm:npc3958:vendor165:2757:-306",
+   "cm:npc3958:vendor197:2757:-306"
+  ],
+  "name": "Stonetalon Mountains - Lardan",
+  "wx": 2757.3,
+  "wy": -306.5,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 363,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3959:vendor185:2755:-442"
+  ],
+  "name": "Stonetalon Mountains - Nantar",
+  "wx": 2754.8,
+  "wy": -441.9,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 364,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3961:vendor185:2752:-412"
+  ],
+  "name": "Stonetalon Mountains - Maliynn",
+  "wx": 2751.8,
+  "wy": -412.0,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 365,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3962:vendor185:2718:-310"
+  ],
+  "name": "Stonetalon Mountains - Haljan Oakheart",
+  "wx": 2717.7,
+  "wy": -309.7,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 366,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3967:trainer165:2670:-375"
+  ],
+  "name": "Stonetalon Mountains - Aayndia Floralwind",
+  "wx": 2670.3,
+  "wy": -374.7,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 367,
+  "instanceId": 1,
+  "members": [
+   "cm:npc3969:vendor129:2772:-404",
+   "cm:npc3969:vendor171:2772:-404",
+   "cm:npc3969:vendor333:2772:-404"
+  ],
+  "name": "Stonetalon Mountains - Fahran Silentblade",
+  "wx": 2771.8,
+  "wy": -404.3,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 368,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4082:vendor185:1006:1006"
+  ],
+  "name": "Stonetalon Mountains - Grawnal",
+  "wx": 1006.4,
+  "wy": 1005.5,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 369,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4083:vendor171:911:921",
+   "cm:npc4083:vendor333:911:921"
+  ],
+  "name": "Stonetalon Mountains - Jeeda",
+  "wx": 911.1,
+  "wy": 920.7,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 370,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4084:vendor185:2716:1513"
+  ],
+  "name": "Stonetalon Mountains - Chylina",
+  "wx": 2715.9,
+  "wy": 1513.0,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 371,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4156:trainer356:9838:2432"
+  ],
+  "name": "Darnassus - Astaia",
+  "wx": 9838.5,
+  "wy": 2431.6,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 372,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4167:vendor185:10126:2582"
+  ],
+  "name": "Darnassus - Dendrythis",
+  "wx": 10126.0,
+  "wy": 2582.5,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 373,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4169:vendor185:9733:2255"
+  ],
+  "name": "Darnassus - Jaeana",
+  "wx": 9732.6,
+  "wy": 2255.2,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 374,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4170:vendor185:9864:2253"
+  ],
+  "name": "Darnassus - Ellandrieth",
+  "wx": 9864.5,
+  "wy": 2253.3,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 375,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4181:vendor185:9921:2204",
+   "cm:npc4241:vendor185:9918:2190"
+  ],
+  "name": "Darnassus - Fyrenna",
+  "wx": 9919.4,
+  "wy": 2197.4,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 376,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4182:vendor185:6565:489"
+  ],
+  "name": "Felwood - Dalmond",
+  "wx": 6565.0,
+  "wy": 488.9,
+  "zone": "Felwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 377,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4190:vendor185:6386:524"
+  ],
+  "name": "Felwood - Kyndri",
+  "wx": 6385.8,
+  "wy": 524.5,
+  "zone": "Felwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 378,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4191:vendor185:6429:510"
+  ],
+  "name": "Felwood - Allyndia",
+  "wx": 6428.8,
+  "wy": 510.3,
+  "zone": "Felwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 379,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4192:vendor185:6416:529"
+  ],
+  "name": "Felwood - Taldan",
+  "wx": 6416.0,
+  "wy": 529.1,
+  "zone": "Felwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 380,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4194:vendor129:4999:73",
+   "cm:npc4194:vendor164:4999:73",
+   "cm:npc4194:vendor165:4999:73",
+   "cm:npc4194:vendor197:4999:73",
+   "cm:npc4195:vendor185:4987:80"
+  ],
+  "name": "Felwood - Tiyani",
+  "wx": 4996.6,
+  "wy": 74.3,
+  "zone": "Felwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 381,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4204:trainer182:9758:2431",
+   "cm:npc4216:vendor129:9751:2425",
+   "cm:npc4216:vendor171:9751:2425",
+   "cm:npc4216:vendor333:9751:2425"
+  ],
+  "name": "Darnassus - Firodren Mooncaller",
+  "wx": 9753.1,
+  "wy": 2426.3,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 382,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4210:trainer185:10088:2419",
+   "cm:npc4223:vendor129:10086:2425",
+   "cm:npc4223:vendor185:10086:2425"
+  ],
+  "name": "Darnassus - Alegorn",
+  "wx": 10086.7,
+  "wy": 2422.9,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 383,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4211:trainer129:10152:2391"
+  ],
+  "name": "Darnassus - Dannelor",
+  "wx": 10152.1,
+  "wy": 2391.1,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 384,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4229:vendor129:10114:2293",
+   "cm:npc4229:vendor164:10114:2293",
+   "cm:npc4229:vendor165:10114:2293",
+   "cm:npc4229:vendor171:10114:2293",
+   "cm:npc4229:vendor185:10114:2293",
+   "cm:npc4229:vendor197:10114:2293",
+   "cm:npc4229:vendor202:10114:2293",
+   "cm:npc4229:vendor333:10114:2293"
+  ],
+  "name": "Darnassus - Mythrin'dir",
+  "wx": 10113.6,
+  "wy": 2293.2,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 385,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4254:trainer186:-4708:-1109"
+  ],
+  "name": "Ironforge - Geofram Bouldertoe",
+  "wx": -4708.0,
+  "wy": -1108.9,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 386,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4265:vendor129:9752:903",
+   "cm:npc4265:vendor185:9752:903",
+   "cm:npc6286:trainer185:9751:906"
+  ],
+  "name": "Teldrassil - Zarrin",
+  "wx": 9751.7,
+  "wy": 903.9,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 400,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 387,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4453:vendor202:-6229:-3872"
+  ],
+  "name": "Thousand Needles - Wizzle Brassbolts",
+  "wx": -6228.9,
+  "wy": -3871.6,
+  "zone": "Thousand Needles"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 388,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4552:trainer185:1590:277",
+   "cm:npc4553:vendor129:1602:275",
+   "cm:npc4553:vendor185:1602:275"
+  ],
+  "name": "Undercity - Eunice Burch",
+  "wx": 1598.2,
+  "wy": 275.9,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 389,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4554:vendor185:1559:248",
+   "cm:npc4775:vendor129:1554:258",
+   "cm:npc4775:vendor164:1554:258",
+   "cm:npc4775:vendor165:1554:258",
+   "cm:npc4775:vendor171:1554:258",
+   "cm:npc4775:vendor185:1554:258",
+   "cm:npc4775:vendor197:1554:258",
+   "cm:npc4775:vendor202:1554:258",
+   "cm:npc4775:vendor333:1554:258"
+  ],
+  "name": "Undercity - Felicia Doan",
+  "wx": 1554.8,
+  "wy": 256.9,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 390,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4555:vendor185:1565:210"
+  ],
+  "name": "Undercity - Eleanor Rusk",
+  "wx": 1564.8,
+  "wy": 209.6,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 391,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4561:vendor129:1639:259",
+   "cm:npc4561:vendor164:1639:259",
+   "cm:npc4561:vendor165:1639:259",
+   "cm:npc4561:vendor171:1639:259",
+   "cm:npc4561:vendor185:1639:259",
+   "cm:npc4561:vendor197:1639:259",
+   "cm:npc4561:vendor202:1639:259",
+   "cm:npc4561:vendor333:1639:259"
+  ],
+  "name": "Undercity - Daniel Bartlett",
+  "wx": 1638.7,
+  "wy": 258.7,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 392,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4571:vendor185:1707:174"
+  ],
+  "name": "Undercity - Morley Bates",
+  "wx": 1706.9,
+  "wy": 173.5,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 393,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4573:trainer356:1678:99"
+  ],
+  "name": "Undercity - Armand Cromwell",
+  "wx": 1677.8,
+  "wy": 99.0,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 394,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4578:trainer197:1737:42"
+  ],
+  "name": "Undercity - Josephine Lister",
+  "wx": 1736.6,
+  "wy": 41.9,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 395,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4585:vendor129:1550:152",
+   "cm:npc4585:vendor171:1550:152",
+   "cm:npc4585:vendor333:1550:152"
+  ],
+  "name": "Undercity - Ezekiel Graves",
+  "wx": 1550.3,
+  "wy": 151.7,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 396,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4591:trainer129:1525:171"
+  ],
+  "name": "Undercity - Mary Edras",
+  "wx": 1525.0,
+  "wy": 171.4,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 397,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4598:trainer186:1638:336"
+  ],
+  "name": "Undercity - Brom Killian",
+  "wx": 1638.2,
+  "wy": 335.6,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 398,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4609:trainer171:1401:385",
+   "cm:npc4610:vendor129:1400:377",
+   "cm:npc4610:vendor171:1400:377",
+   "cm:npc4610:vendor333:1400:377"
+  ],
+  "name": "Undercity - Doctor Marsh",
+  "wx": 1400.2,
+  "wy": 379.0,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 399,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4614:trainer182:1561:355",
+   "cm:npc4615:vendor129:1565:348",
+   "cm:npc4615:vendor171:1565:348",
+   "cm:npc4615:vendor333:1565:348"
+  ],
+  "name": "Undercity - Martha Alliestar",
+  "wx": 1563.8,
+  "wy": 349.9,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 400,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4782:vendor185:381:-2128"
+  ],
+  "name": "Hillsbrad Foothills - Truk Wildbeard",
+  "wx": 380.8,
+  "wy": -2128.1,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 400,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 401,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4875:vendor185:-5468:-2433"
+  ],
+  "name": "Thousand Needles - Turhaw",
+  "wx": -5467.5,
+  "wy": -2432.6,
+  "zone": "Thousand Needles"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 400,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 402,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4878:vendor171:-5456:-2420",
+   "cm:npc4878:vendor333:-5456:-2420"
+  ],
+  "name": "Thousand Needles - Montarr",
+  "wx": -5456.4,
+  "wy": -2419.9,
+  "zone": "Thousand Needles"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 403,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4879:vendor185:-3117:-2902"
+  ],
+  "name": "Mulgore - Ogg'marr",
+  "wx": -3117.4,
+  "wy": -2902.0,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 15,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 404,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4893:vendor185:-3616:-4475",
+   "cm:npc6272:vendor185:-3616:-4471"
+  ],
+  "name": "Dustwallow Marsh - Bartender Lillian",
+  "wx": -3615.9,
+  "wy": -4473.0,
+  "zone": "Dustwallow Marsh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 15,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 405,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4896:vendor185:-3844:-4516"
+  ],
+  "name": "Dustwallow Marsh - Charity Mipsy",
+  "wx": -3843.5,
+  "wy": -4516.1,
+  "zone": "Dustwallow Marsh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 15,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 406,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4897:vendor129:-3834:-4463",
+   "cm:npc4897:vendor164:-3834:-4463",
+   "cm:npc4897:vendor165:-3834:-4463",
+   "cm:npc4897:vendor171:-3834:-4463",
+   "cm:npc4897:vendor185:-3834:-4463",
+   "cm:npc4897:vendor197:-3834:-4463",
+   "cm:npc4897:vendor202:-3834:-4463",
+   "cm:npc4897:vendor333:-3834:-4463"
+  ],
+  "name": "Dustwallow Marsh - Helenia Olden",
+  "wx": -3834.5,
+  "wy": -4462.9,
+  "zone": "Dustwallow Marsh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 15,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 407,
+  "instanceId": 1,
+  "members": [
+   "cm:npc4898:trainer182:-3697:-4335",
+   "cm:npc4899:vendor129:-3702:-4339",
+   "cm:npc4899:vendor171:-3702:-4339",
+   "cm:npc4899:vendor333:-3702:-4339",
+   "cm:npc4900:trainer171:-3701:-4332"
+  ],
+  "name": "Dustwallow Marsh - Alchemist Narett",
+  "wx": -3700.6,
+  "wy": -4336.7,
+  "zone": "Dustwallow Marsh"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 40,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 408,
+  "instanceId": 0,
+  "members": [
+   "cm:npc491:vendor185:-10501:1022"
+  ],
+  "name": "Westfall - Quartermaster Lewis",
+  "wx": -10500.6,
+  "wy": 1021.6,
+  "zone": "Westfall"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 409,
+  "instanceId": 0,
+  "members": [
+   "cm:npc4981:vendor185:-8847:570"
+  ],
+  "name": "Stormwind City - Ben Trias",
+  "wx": -8847.3,
+  "wy": 570.0,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 410,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5100:vendor129:-4958:-1015",
+   "cm:npc5100:vendor164:-4958:-1015",
+   "cm:npc5100:vendor165:-4958:-1015",
+   "cm:npc5100:vendor185:-4958:-1015",
+   "cm:npc5100:vendor197:-4958:-1015",
+   "cm:npc5100:vendor202:-4958:-1015",
+   "cm:npc5100:vendor333:-4958:-1015",
+   "cm:npc5101:vendor185:-4962:-1024"
+  ],
+  "name": "Ironforge - Bryllia Ironbrand",
+  "wx": -4958.6,
+  "wy": -1016.2,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 411,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5111:vendor129:-4841:-857",
+   "cm:npc5111:vendor185:-4841:-857",
+   "cm:npc5112:vendor129:-4842:-861",
+   "cm:npc5112:vendor185:-4842:-861"
+  ],
+  "name": "Ironforge - Gwenna Firebrew",
+  "wx": -4841.5,
+  "wy": -859.0,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 412,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5137:trainer182:-4881:-1156",
+   "cm:npc5138:vendor129:-4883:-1149",
+   "cm:npc5138:vendor171:-4883:-1149",
+   "cm:npc5138:vendor333:-4883:-1149",
+   "cm:npc5150:trainer129:-4877:-1149"
+  ],
+  "name": "Ironforge - Nissa Firestone",
+  "wx": -4881.5,
+  "wy": -1150.4,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 413,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5140:vendor129:-4969:-1285",
+   "cm:npc5140:vendor185:-4969:-1285",
+   "cm:npc5570:vendor129:-4975:-1287"
+  ],
+  "name": "Ironforge - Bruuk Barleybeard",
+  "wx": -4971.1,
+  "wy": -1285.5,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 414,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5159:trainer185:-4762:-1189",
+   "cm:npc5160:vendor129:-4766:-1187",
+   "cm:npc5160:vendor185:-4766:-1187"
+  ],
+  "name": "Ironforge - Daryl Riknussun",
+  "wx": -4764.8,
+  "wy": -1187.5,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 415,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5161:trainer356:-4606:-1094"
+  ],
+  "name": "Ironforge - Grimnur Stonebrand",
+  "wx": -4605.7,
+  "wy": -1093.6,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 416,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5163:vendor129:-4711:-1080",
+   "cm:npc5163:vendor164:-4711:-1080",
+   "cm:npc5163:vendor165:-4711:-1080",
+   "cm:npc5163:vendor171:-4711:-1080",
+   "cm:npc5163:vendor185:-4711:-1080",
+   "cm:npc5163:vendor197:-4711:-1080",
+   "cm:npc5163:vendor202:-4711:-1080",
+   "cm:npc5163:vendor333:-4711:-1080"
+  ],
+  "name": "Ironforge - Burbik Gearspanner",
+  "wx": -4711.1,
+  "wy": -1080.5,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 417,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5169:vendor129:-4642:-1132",
+   "cm:npc5169:vendor171:-4642:-1132",
+   "cm:npc5169:vendor333:-4642:-1132"
+  ],
+  "name": "Ironforge - Tynnus Venomsprout",
+  "wx": -4641.6,
+  "wy": -1132.2,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 418,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5482:trainer185:-8611:365",
+   "cm:npc5483:vendor129:-8608:358",
+   "cm:npc5483:vendor185:-8608:358"
+  ],
+  "name": "Stormwind City - Stephen Ryback",
+  "wx": -8609.2,
+  "wy": 360.5,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 419,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5493:trainer356:-8803:768"
+  ],
+  "name": "Stormwind City - Arnold Leland",
+  "wx": -8802.6,
+  "wy": 767.5,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 420,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5502:trainer182:-8721:1176"
+  ],
+  "name": "Stormwind City - Shylamiir",
+  "wx": -8721.0,
+  "wy": 1175.5,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 421,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5513:trainer186:-8434:693"
+  ],
+  "name": "Stormwind City - Gelman Stonehand",
+  "wx": -8434.0,
+  "wy": 693.4,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 422,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5566:trainer182:-8970:780"
+  ],
+  "name": "Stormwind City - Tannysa",
+  "wx": -8970.0,
+  "wy": 779.6,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 423,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5567:trainer197:-8959:816"
+  ],
+  "name": "Stormwind City - Sellandus",
+  "wx": -8958.8,
+  "wy": 816.4,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 440,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 424,
+  "instanceId": 1,
+  "members": [
+   "cm:npc5594:vendor129:-7115:-3730",
+   "cm:npc5594:vendor171:-7115:-3730",
+   "cm:npc5594:vendor333:-7115:-3730"
+  ],
+  "name": "Tanaris - Alchemist Pestlezugg",
+  "wx": -7115.3,
+  "wy": -3729.9,
+  "zone": "Tanaris"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1637,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 425,
+  "instanceId": 1,
+  "members": [
+   "cm:npc5611:vendor129:1641:-4447",
+   "cm:npc5611:vendor185:1641:-4447",
+   "cm:npc6929:vendor185:1634:-4439"
+  ],
+  "name": "Orgrimmar - Barkeep Morag",
+  "wx": 1638.5,
+  "wy": -4444.5,
+  "zone": "Orgrimmar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 28,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 426,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5688:vendor185:2270:245",
+   "cm:npc5695:trainer333:2284:242"
+  ],
+  "name": "Western Plaguelands - Vance Undergloom",
+  "wx": 2276.8,
+  "wy": 243.5,
+  "zone": "Western Plaguelands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 28,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 427,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5690:trainer356:2302:-2"
+  ],
+  "name": "Western Plaguelands - Clyde Kellen",
+  "wx": 2301.5,
+  "wy": -1.9,
+  "zone": "Western Plaguelands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 130,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 428,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5757:vendor333:244:1643"
+  ],
+  "name": "Silverpine Forest - Lilly",
+  "wx": 243.8,
+  "wy": 1643.3,
+  "zone": "Silverpine Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 130,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 429,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5758:vendor333:-635:1187"
+  ],
+  "name": "Silverpine Forest - Leo Sarn",
+  "wx": -635.2,
+  "wy": 1186.7,
+  "zone": "Silverpine Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 28,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 430,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5759:trainer129:2246:240"
+  ],
+  "name": "Western Plaguelands - Nurse Neela",
+  "wx": 2246.1,
+  "wy": 239.8,
+  "zone": "Western Plaguelands"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 431,
+  "instanceId": 1,
+  "members": [
+   "cm:npc5783:vendor129:-799:-2028",
+   "cm:npc5783:vendor165:-799:-2028",
+   "cm:npc5783:vendor197:-799:-2028",
+   "cm:npc5784:trainer165:-810:-2035"
+  ],
+  "name": "Mulgore - Waldor",
+  "wx": -801.8,
+  "wy": -2029.6,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 432,
+  "instanceId": 0,
+  "members": [
+   "cm:npc5814:vendor185:-12434:212"
+  ],
+  "name": "Stranglethorn Vale - Innkeeper Thulbek",
+  "wx": -12434.4,
+  "wy": 211.6,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 400,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 433,
+  "instanceId": 1,
+  "members": [
+   "cm:npc5848:vendor129:-4083:-2402"
+  ],
+  "name": "Thousand Needles - Malgin Barleybrew",
+  "wx": -4082.7,
+  "wy": -2402.4,
+  "zone": "Thousand Needles"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 434,
+  "instanceId": 1,
+  "members": [
+   "cm:npc5938:trainer356:-2350:-239"
+  ],
+  "name": "Desolace - Uthan Stillwater",
+  "wx": -2350.5,
+  "wy": -238.7,
+  "zone": "Desolace"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 435,
+  "instanceId": 1,
+  "members": [
+   "cm:npc5939:trainer129:-2357:-357",
+   "cm:npc6747:vendor185:-2365:-347"
+  ],
+  "name": "Mulgore - Vira Younghoof",
+  "wx": -2361.2,
+  "wy": -352.0,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 436,
+  "instanceId": 1,
+  "members": [
+   "cm:npc5941:trainer356:-1068:-4778"
+  ],
+  "name": "Durotar - Lau'Tiki",
+  "wx": -1067.9,
+  "wy": -4778.1,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 437,
+  "instanceId": 1,
+  "members": [
+   "cm:npc5943:trainer129:330:-4827"
+  ],
+  "name": "Durotar - Rawrk",
+  "wx": 330.4,
+  "wy": -4826.9,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 438,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6091:vendor185:10450:780"
+  ],
+  "name": "Teldrassil - Dellylah",
+  "wx": 10450.2,
+  "wy": 779.9,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 439,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6287:trainer393:10136:1672"
+  ],
+  "name": "Teldrassil - Radnaal Maneweaver",
+  "wx": 10135.7,
+  "wy": 1671.5,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 440,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6288:trainer393:2086:-1182"
+  ],
+  "name": "Stonetalon Mountains - Jayla",
+  "wx": 2086.5,
+  "wy": -1182.1,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 441,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6387:trainer393:-2380:-1944"
+  ],
+  "name": "Mulgore - Dranh",
+  "wx": -2380.1,
+  "wy": -1944.5,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 400,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 442,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6495:vendor185:-6203:-3955"
+  ],
+  "name": "Thousand Needles - Riznek",
+  "wx": -6203.1,
+  "wy": -3954.7,
+  "zone": "Thousand Needles"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 443,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6567:vendor129:-3112:-2820",
+   "cm:npc6567:vendor165:-3112:-2820",
+   "cm:npc6567:vendor197:-3112:-2820"
+  ],
+  "name": "Mulgore - Ghok'kah",
+  "wx": -3112.5,
+  "wy": -2820.1,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 440,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 444,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6568:vendor129:-7134:-3739",
+   "cm:npc6568:vendor165:-7134:-3739",
+   "cm:npc6568:vendor197:-7134:-3739"
+  ],
+  "name": "Tanaris - Vizzklick",
+  "wx": -7133.5,
+  "wy": -3738.6,
+  "zone": "Tanaris"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 45,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 445,
+  "instanceId": 0,
+  "members": [
+   "cm:npc6574:vendor129:-1008:-3484",
+   "cm:npc6574:vendor165:-1008:-3484",
+   "cm:npc6574:vendor197:-1008:-3484"
+  ],
+  "name": "Arathi Highlands - Jun'ha",
+  "wx": -1008.1,
+  "wy": -3483.5,
+  "zone": "Arathi Highlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 400,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 446,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6576:vendor129:-4496:-741",
+   "cm:npc6576:vendor165:-4496:-741",
+   "cm:npc6576:vendor197:-4496:-741"
+  ],
+  "name": "Thousand Needles - Brienna Starglow",
+  "wx": -4495.8,
+  "wy": -740.7,
+  "zone": "Thousand Needles"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 447,
+  "instanceId": 0,
+  "members": [
+   "cm:npc66:vendor165:-9494:84",
+   "cm:npc66:vendor197:-9494:84"
+  ],
+  "name": "Elwynn Forest - Tharynn Bouden",
+  "wx": -9494.1,
+  "wy": 83.9,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 400,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 448,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6730:vendor202:-6252:-3851"
+  ],
+  "name": "Thousand Needles - Jinky Twizzlefixxit",
+  "wx": -6251.8,
+  "wy": -3851.1,
+  "zone": "Thousand Needles"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 449,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6731:vendor129:2365:649",
+   "cm:npc6731:vendor165:2365:649",
+   "cm:npc6731:vendor197:2365:649"
+  ],
+  "name": "Stonetalon Mountains - Harlown Darkweave",
+  "wx": 2365.0,
+  "wy": 649.0,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1657,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 450,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6735:vendor185:10128:2225"
+  ],
+  "name": "Darnassus - Innkeeper Saelienne",
+  "wx": 10127.9,
+  "wy": 2224.8,
+  "zone": "Darnassus"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 141,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 451,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6736:vendor185:9802:983"
+  ],
+  "name": "Teldrassil - Innkeeper Keldamyr",
+  "wx": 9802.2,
+  "wy": 982.6,
+  "zone": "Teldrassil"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 361,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 452,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6737:vendor185:6406:515"
+  ],
+  "name": "Felwood - Innkeeper Shaussiy",
+  "wx": 6406.5,
+  "wy": 515.4,
+  "zone": "Felwood"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 453,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6738:vendor185:2781:-433"
+  ],
+  "name": "Stonetalon Mountains - Innkeeper Kimlya",
+  "wx": 2781.2,
+  "wy": -433.0,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 454,
+  "instanceId": 0,
+  "members": [
+   "cm:npc6740:vendor185:-8868:674"
+  ],
+  "name": "Stormwind City - Innkeeper Allison",
+  "wx": -8867.8,
+  "wy": 673.7,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1497,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 455,
+  "instanceId": 0,
+  "members": [
+   "cm:npc6741:vendor185:1635:223"
+  ],
+  "name": "Undercity - Innkeeper Norman",
+  "wx": 1635.4,
+  "wy": 223.3,
+  "zone": "Undercity"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1638,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 456,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6746:vendor185:-1300:38"
+  ],
+  "name": "Thunder Bluff - Innkeeper Pala",
+  "wx": -1300.3,
+  "wy": 38.5,
+  "zone": "Thunder Bluff"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 36,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 457,
+  "instanceId": 0,
+  "members": [
+   "cm:npc6777:vendor202:7:-1623",
+   "cm:npc6779:vendor129:14:-1628",
+   "cm:npc6779:vendor171:14:-1628",
+   "cm:npc6779:vendor333:14:-1628"
+  ],
+  "name": "Alterac Mountains - Smudge Thunderwood",
+  "wx": 12.7,
+  "wy": -1626.8,
+  "zone": "Alterac Mountains"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 458,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6791:vendor185:-1050:-3665"
+  ],
+  "name": "Durotar - Innkeeper Wiley",
+  "wx": -1050.0,
+  "wy": -3664.8,
+  "zone": "Durotar"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 14,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 459,
+  "instanceId": 1,
+  "members": [
+   "cm:npc6928:vendor185:340:-4686"
+  ],
+  "name": "Durotar - Innkeeper Grosk",
+  "wx": 340.4,
+  "wy": -4686.3,
+  "zone": "Durotar"
+ },
+ {
+  "access": "contested-outpost",
+  "areaId": 8,
+  "dungeonMapId": null,
+  "faction": null,
+  "index": 460,
+  "instanceId": 0,
+  "members": [
+   "cm:npc6930:vendor185:-10487:-3259",
+   "cm:npc8177:vendor129:-10490:-3264",
+   "cm:npc8177:vendor171:-10490:-3264",
+   "cm:npc8177:vendor333:-10490:-3264",
+   "cm:npc989:vendor129:-10487:-3250",
+   "cm:npc989:vendor164:-10487:-3250",
+   "cm:npc989:vendor165:-10487:-3250",
+   "cm:npc989:vendor171:-10487:-3250",
+   "cm:npc989:vendor185:-10487:-3250",
+   "cm:npc989:vendor197:-10487:-3250",
+   "cm:npc989:vendor202:-10487:-3250",
+   "cm:npc989:vendor333:-10487:-3250"
+  ],
+  "name": "Swamp of Sorrows - Banalash",
+  "wx": -10487.8,
+  "wy": -3254.2,
+  "zone": "Swamp of Sorrows"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 10,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 461,
+  "instanceId": 0,
+  "members": [
+   "cm:npc734:vendor185:-11296:-201"
+  ],
+  "name": "Duskwood - Corporal Bluth",
+  "wx": -11295.8,
+  "wy": -201.3,
+  "zone": "Duskwood"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 462,
+  "instanceId": 0,
+  "members": [
+   "cm:npc7406:trainer202:-14417:411"
+  ],
+  "name": "Stranglethorn Vale - Oglethorpe Obnoticus",
+  "wx": -14417.0,
+  "wy": 411.3,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 463,
+  "instanceId": 0,
+  "members": [
+   "cm:npc7485:vendor185:-12414:166"
+  ],
+  "name": "Stranglethorn Vale - Nargatt",
+  "wx": -12414.0,
+  "wy": 166.2,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 464,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7714:vendor185:-2376:-1996"
+  ],
+  "name": "Mulgore - Innkeeper Byula",
+  "wx": -2376.3,
+  "wy": -1995.7,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 406,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 465,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7731:vendor185:894:928"
+  ],
+  "name": "Stonetalon Mountains - Innkeeper Jayka",
+  "wx": 893.7,
+  "wy": 927.9,
+  "zone": "Stonetalon Mountains"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 440,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 466,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7733:vendor185:-7159:-3842",
+   "cm:npc8125:vendor185:-7168:-3850",
+   "cm:npc8736:trainer202:-7150:-3830"
+  ],
+  "name": "Tanaris - Buzzek Bracketswing",
+  "wx": -7159.2,
+  "wy": -3840.7,
+  "zone": "Tanaris"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 467,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7736:vendor185:-4382:3289"
+  ],
+  "name": "Feralas - Innkeeper Shyria",
+  "wx": -4381.6,
+  "wy": 3289.4,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 468,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7737:vendor185:-4460:243"
+  ],
+  "name": "Feralas - Innkeeper Greul",
+  "wx": -4460.1,
+  "wy": 242.7,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 469,
+  "instanceId": 0,
+  "members": [
+   "cm:npc7744:vendor185:400:-2120"
+  ],
+  "name": "Hillsbrad Foothills - Innkeeper Thulfram",
+  "wx": 399.7,
+  "wy": -2119.7,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 44,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 470,
+  "instanceId": 0,
+  "members": [
+   "cm:npc777:vendor129:-9260:-2203",
+   "cm:npc777:vendor165:-9260:-2203",
+   "cm:npc777:vendor197:-9260:-2203",
+   "cm:npc777:vendor333:-9260:-2203",
+   "cm:npc791:vendor185:-9260:-2195"
+  ],
+  "name": "Redridge Mountains - Amy Davenport",
+  "wx": -9260.2,
+  "wy": -2201.6,
+  "zone": "Redridge Mountains"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 471,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7852:vendor129:-4345:3313",
+   "cm:npc7852:vendor165:-4345:3313",
+   "cm:npc7852:vendor197:-4345:3313"
+  ],
+  "name": "Feralas - Pratt McGrubben",
+  "wx": -4345.4,
+  "wy": 3312.8,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 16,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 472,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7866:trainer165:3130:-5183"
+  ],
+  "name": "Azshara - Peter Galen",
+  "wx": 3129.7,
+  "wy": -5183.0,
+  "zone": "Azshara"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 3,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 473,
+  "instanceId": 0,
+  "members": [
+   "cm:npc7867:trainer165:-6842:-3639"
+  ],
+  "name": "Badlands - Thorkaf Dragoneye",
+  "wx": -6841.5,
+  "wy": -3638.9,
+  "zone": "Badlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 51,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 474,
+  "instanceId": 0,
+  "members": [
+   "cm:npc7868:trainer165:-7230:-1741"
+  ],
+  "name": "Searing Gorge - Sarah Tanner",
+  "wx": -7230.1,
+  "wy": -1741.1,
+  "zone": "Searing Gorge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 475,
+  "instanceId": 0,
+  "members": [
+   "cm:npc7869:trainer165:-1216:-1884"
+  ],
+  "name": "Hillsbrad Foothills - Brumn Winterhoof",
+  "wx": -1215.5,
+  "wy": -1884.3,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 476,
+  "instanceId": 0,
+  "members": [
+   "cm:npc7871:trainer165:-12619:-111"
+  ],
+  "name": "Stranglethorn Vale - Se'Jib",
+  "wx": -12619.0,
+  "wy": -111.2,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 493,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 477,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7940:vendor129:7980:-2569",
+   "cm:npc7940:vendor165:7980:-2569",
+   "cm:npc7940:vendor197:7980:-2569"
+  ],
+  "name": "Moonglade - Darnall",
+  "wx": 7979.7,
+  "wy": -2569.3,
+  "zone": "Moonglade"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 478,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7941:vendor185:-4364:3284"
+  ],
+  "name": "Feralas - Mardrack Greenwell",
+  "wx": -4364.4,
+  "wy": 3284.2,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 479,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7942:vendor185:-4379:3312"
+  ],
+  "name": "Feralas - Faralorn",
+  "wx": -4379.0,
+  "wy": 3311.8,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 480,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7943:vendor185:-4510:3285"
+  ],
+  "name": "Feralas - Harklane",
+  "wx": -4509.7,
+  "wy": 3285.2,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1537,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 481,
+  "instanceId": 0,
+  "members": [
+   "cm:npc7944:trainer202:-4835:-1264"
+  ],
+  "name": "Ironforge - Tinkmaster Overspark",
+  "wx": -4834.8,
+  "wy": -1263.5,
+  "zone": "Ironforge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 482,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7946:trainer356:-4294:3200"
+  ],
+  "name": "Feralas - Brannock",
+  "wx": -4294.4,
+  "wy": 3200.0,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 483,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7947:vendor129:-4380:3266",
+   "cm:npc7947:vendor164:-4380:3266",
+   "cm:npc7947:vendor165:-4380:3266",
+   "cm:npc7947:vendor171:-4380:3266",
+   "cm:npc7947:vendor185:-4380:3266",
+   "cm:npc7947:vendor197:-4380:3266",
+   "cm:npc7947:vendor202:-4380:3266",
+   "cm:npc7947:vendor333:-4380:3266"
+  ],
+  "name": "Feralas - Vivianna",
+  "wx": -4380.1,
+  "wy": 3266.1,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 484,
+  "instanceId": 1,
+  "members": [
+   "cm:npc7949:trainer333:-4417:3249"
+  ],
+  "name": "Feralas - Xylinnia Starshine",
+  "wx": -4417.0,
+  "wy": 3249.0,
+  "zone": "Feralas"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 440,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 485,
+  "instanceId": 1,
+  "members": [
+   "cm:npc8126:trainer202:-7132:-3840"
+  ],
+  "name": "Tanaris - Nixx Sprocketspring",
+  "wx": -7132.0,
+  "wy": -3839.7,
+  "zone": "Tanaris"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 440,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 486,
+  "instanceId": 1,
+  "members": [
+   "cm:npc8128:trainer186:-7168:-3743"
+  ],
+  "name": "Tanaris - Pikkle",
+  "wx": -7167.7,
+  "wy": -3743.1,
+  "zone": "Tanaris"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 44,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 487,
+  "instanceId": 0,
+  "members": [
+   "cm:npc812:trainer182:-9238:-2042"
+  ],
+  "name": "Redridge Mountains - Alma Jainrose",
+  "wx": -9237.8,
+  "wy": -2041.7,
+  "zone": "Redridge Mountains"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 440,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 488,
+  "instanceId": 1,
+  "members": [
+   "cm:npc8139:vendor185:-6886:-4842"
+  ],
+  "name": "Tanaris - Jabbey",
+  "wx": -6886.5,
+  "wy": -4842.3,
+  "zone": "Tanaris"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 489,
+  "instanceId": 1,
+  "members": [
+   "cm:npc8143:vendor185:-4400:194"
+  ],
+  "name": "Feralas - Loorana",
+  "wx": -4400.1,
+  "wy": 194.3,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 357,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 490,
+  "instanceId": 1,
+  "members": [
+   "cm:npc8146:trainer182:-4374:161",
+   "cm:npc8158:vendor129:-4372:156",
+   "cm:npc8158:vendor171:-4372:156",
+   "cm:npc8158:vendor333:-4372:156"
+  ],
+  "name": "Feralas - Ruw",
+  "wx": -4372.7,
+  "wy": 157.0,
+  "zone": "Feralas"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 491,
+  "instanceId": 1,
+  "members": [
+   "cm:npc8152:vendor185:-1145:1931",
+   "cm:npc9636:vendor129:-1153:1942",
+   "cm:npc9636:vendor164:-1153:1942",
+   "cm:npc9636:vendor165:-1153:1942",
+   "cm:npc9636:vendor185:-1153:1942",
+   "cm:npc9636:vendor197:-1153:1942",
+   "cm:npc9636:vendor202:-1153:1942",
+   "cm:npc9636:vendor333:-1153:1942"
+  ],
+  "name": "Desolace - Harnor",
+  "wx": -1152.2,
+  "wy": 1940.2,
+  "zone": "Desolace"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 405,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 492,
+  "instanceId": 1,
+  "members": [
+   "cm:npc8153:trainer165:-1237:1750"
+  ],
+  "name": "Desolace - Narv Hidecrafter",
+  "wx": -1236.9,
+  "wy": 1749.6,
+  "zone": "Desolace"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 267,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 493,
+  "instanceId": 0,
+  "members": [
+   "cm:npc8161:vendor164:334:-2092"
+  ],
+  "name": "Hillsbrad Foothills - Harggan",
+  "wx": 333.7,
+  "wy": -2091.5,
+  "zone": "Hillsbrad Foothills"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 8,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 494,
+  "instanceId": 0,
+  "members": [
+   "cm:npc8178:vendor129:-10974:-3482",
+   "cm:npc8178:vendor171:-10974:-3482",
+   "cm:npc8178:vendor333:-10974:-3482"
+  ],
+  "name": "Swamp of Sorrows - Nina Lightbrew",
+  "wx": -10974.0,
+  "wy": -3481.8,
+  "zone": "Swamp of Sorrows"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 11,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 495,
+  "instanceId": 0,
+  "members": [
+   "cm:npc8305:vendor129:-3188:-2466",
+   "cm:npc8305:vendor171:-3188:-2466",
+   "cm:npc8305:vendor333:-3188:-2466"
+  ],
+  "name": "Wetlands - Kixxle",
+  "wx": -3188.0,
+  "wy": -2465.6,
+  "zone": "Wetlands"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 496,
+  "instanceId": 1,
+  "members": [
+   "cm:npc8306:trainer185:-535:-2980"
+  ],
+  "name": "Mulgore - Duhng",
+  "wx": -534.6,
+  "wy": -2979.6,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 215,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 497,
+  "instanceId": 1,
+  "members": [
+   "cm:npc8307:vendor129:-555:-2967",
+   "cm:npc8307:vendor185:-555:-2967"
+  ],
+  "name": "Mulgore - Tarban Hearthgrain",
+  "wx": -555.1,
+  "wy": -2966.6,
+  "zone": "Mulgore"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1638,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 498,
+  "instanceId": 1,
+  "members": [
+   "cm:npc8362:vendor185:-1300:110"
+  ],
+  "name": "Thunder Bluff - Kuruk",
+  "wx": -1300.2,
+  "wy": 110.5,
+  "zone": "Thunder Bluff"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1638,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 499,
+  "instanceId": 1,
+  "members": [
+   "cm:npc8363:vendor129:-1295:92",
+   "cm:npc8363:vendor164:-1295:92",
+   "cm:npc8363:vendor165:-1295:92",
+   "cm:npc8363:vendor171:-1295:92",
+   "cm:npc8363:vendor185:-1295:92",
+   "cm:npc8363:vendor197:-1295:92",
+   "cm:npc8363:vendor202:-1295:92",
+   "cm:npc8363:vendor333:-1295:92"
+  ],
+  "name": "Thunder Bluff - Shadi Mistrunner",
+  "wx": -1295.3,
+  "wy": 92.5,
+  "zone": "Thunder Bluff"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 40,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 500,
+  "instanceId": 0,
+  "members": [
+   "cm:npc843:vendor129:-10661:999",
+   "cm:npc843:vendor164:-10661:999",
+   "cm:npc843:vendor165:-10661:999",
+   "cm:npc843:vendor197:-10661:999"
+  ],
+  "name": "Westfall - Gina MacGregor",
+  "wx": -10661.2,
+  "wy": 999.4,
+  "zone": "Westfall"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 501,
+  "instanceId": 0,
+  "members": [
+   "cm:npc844:vendor129:-9628:-1176",
+   "cm:npc844:vendor171:-9628:-1176",
+   "cm:npc844:vendor333:-9628:-1176"
+  ],
+  "name": "Elwynn Forest - Antonio Perelli",
+  "wx": -9628.3,
+  "wy": -1176.1,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 40,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 502,
+  "instanceId": 0,
+  "members": [
+   "cm:npc8931:vendor185:-10653:1166"
+  ],
+  "name": "Westfall - Innkeeper Heather",
+  "wx": -10653.3,
+  "wy": 1166.4,
+  "zone": "Westfall"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 40,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 503,
+  "instanceId": 0,
+  "members": [
+   "cm:npc8934:vendor129:-10633:1189",
+   "cm:npc8934:vendor164:-10633:1189",
+   "cm:npc8934:vendor165:-10633:1189",
+   "cm:npc8934:vendor171:-10633:1189",
+   "cm:npc8934:vendor185:-10633:1189",
+   "cm:npc8934:vendor197:-10633:1189",
+   "cm:npc8934:vendor202:-10633:1189",
+   "cm:npc8934:vendor333:-10633:1189"
+  ],
+  "name": "Westfall - Christopher Hewen",
+  "wx": -10632.6,
+  "wy": 1188.8,
+  "zone": "Westfall"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 33,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 504,
+  "instanceId": 0,
+  "members": [
+   "cm:npc908:trainer182:-14481:452"
+  ],
+  "name": "Stranglethorn Vale - Flora Silverwind",
+  "wx": -14481.1,
+  "wy": 451.7,
+  "zone": "Stranglethorn Vale"
+ },
+ {
+  "access": "neutral-town",
+  "areaId": 51,
+  "dungeonMapId": null,
+  "faction": "N",
+  "index": 505,
+  "instanceId": 0,
+  "members": [
+   "cm:npc9544:vendor202:-7460:-2202"
+  ],
+  "name": "Searing Gorge - Yuka Screwspigot",
+  "wx": -7459.8,
+  "wy": -2201.6,
+  "zone": "Searing Gorge"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 506,
+  "instanceId": 0,
+  "members": [
+   "cm:npc955:vendor129:-9634:700",
+   "cm:npc955:vendor185:-9634:700"
+  ],
+  "name": "Elwynn Forest - Sergeant De Vries",
+  "wx": -9633.8,
+  "wy": 699.5,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 1519,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 507,
+  "instanceId": 0,
+  "members": [
+   "cm:npc9584:trainer197:-8976:1022"
+  ],
+  "name": "Stormwind City - Jalane Ayrole",
+  "wx": -8976.0,
+  "wy": 1021.8,
+  "zone": "Stormwind City"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 12,
+  "dungeonMapId": null,
+  "faction": "A",
+  "index": 508,
+  "instanceId": 0,
+  "members": [
+   "cm:npc958:vendor129:-9541:-716",
+   "cm:npc958:vendor171:-9541:-716",
+   "cm:npc958:vendor333:-9541:-716"
+  ],
+  "name": "Elwynn Forest - Dawn Brightstar",
+  "wx": -9541.1,
+  "wy": -716.5,
+  "zone": "Elwynn Forest"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 8,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 509,
+  "instanceId": 0,
+  "members": [
+   "cm:npc982:vendor185:-10451:-3290"
+  ],
+  "name": "Swamp of Sorrows - Thultash",
+  "wx": -10451.0,
+  "wy": -3290.1,
+  "zone": "Swamp of Sorrows"
+ },
+ {
+  "access": "friendly-town",
+  "areaId": 8,
+  "dungeonMapId": null,
+  "faction": "H",
+  "index": 510,
+  "instanceId": 0,
+  "members": [
+   "cm:npc983:vendor129:-10429:-3273",
+   "cm:npc983:vendor171:-10429:-3273",
+   "cm:npc983:vendor333:-10429:-3273"
+  ],
+  "name": "Swamp of Sorrows - Thultazor",
+  "wx": -10428.6,
+  "wy": -3273.0,
+  "zone": "Swamp of Sorrows"
+ }
+]

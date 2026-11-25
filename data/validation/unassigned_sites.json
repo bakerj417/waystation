@@ -1,0 +1,54 @@
+{
+ "Arathi Highlands": [
+  "hostile-camp: Arathi Highlands - 46, 93"
+ ],
+ "Ashenvale": [
+  "hostile-camp: Ashenvale - 60, 73"
+ ],
+ "Badlands": [
+  "hostile-camp: Badlands - 42, 29"
+ ],
+ "Burning Steppes": [
+  "hostile-camp: Burning Steppes - 42, 55"
+ ],
+ "Duskwood": [
+  "unknown: Duskwood - 49, 33",
+  "hostile-camp: Duskwood - 17, 34"
+ ],
+ "Eastern Plaguelands": [
+  "hostile-camp: Eastern Plaguelands - 83, 87"
+ ],
+ "Felwood": [
+  "hostile-camp: Felwood - 35, 60"
+ ],
+ "Feralas": [
+  "hostile-camp: Feralas - 58, 45",
+  "hostile-camp: Feralas - 58, 44",
+  "hostile-camp: Feralas - 58, 44",
+  "unknown: Feralas - 60, 46"
+ ],
+ "Mulgore": [
+  "hostile-camp: Mulgore - 61, 47"
+ ],
+ "Searing Gorge": [
+  "hostile-camp: Searing Gorge - 25, 25"
+ ],
+ "Swamp of Sorrows": [
+  "contested-outpost: Swamp of Sorrows - Banalash"
+ ],
+ "Tanaris": [
+  "hostile-camp: Tanaris - 65, 33",
+  "hostile-camp: Tanaris - 59, 51"
+ ],
+ "Teldrassil": [
+  "unknown: Teldrassil - 42, 67",
+  "unknown: Teldrassil - 63, 58"
+ ],
+ "Western Plaguelands": [
+  "hostile-camp: Western Plaguelands - 44, 13"
+ ],
+ "Wetlands": [
+  "hostile-camp: Wetlands - 48, 75",
+  "hostile-camp: Wetlands - 46, 17"
+ ]
+}

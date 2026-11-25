@@ -23,6 +23,7 @@ step "generated files up to date"
 
 step "python tests"
 "$PY" -I -m unittest discover -s tools/tests -p 'test_*.py'
+"$PY" -I -m unittest discover -s tools/etl/tests -p 'test_*.py'
 
 step "lua-language-server --check"
 [ -d .luals/wow-api/Annotations ] || sh scripts/fetch-wow-api.sh
