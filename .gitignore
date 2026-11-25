@@ -1,0 +1,6 @@
+.release/
+Libs/
+.luals/
+luacov.*.out
+__pycache__/
+*.pyc

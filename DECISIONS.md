@@ -180,6 +180,13 @@ Format: decision, the reasons for it, and the alternatives that were rejected. A
 
 **Rejected.** A hand-written profession → vendor table (goes stale on Forever patches); deferring services UI until after stations (leaves most professions with an empty menu).
 
+## ADR-19 Bundle only clearly licensed libraries; LibDataBroker/LibDBIcon at runtime
+**Decision.** The package bundles LibStub (public domain), CallbackHandler-1.0 (BSD) and HereBeDragons-2.0 (BSD). LibDataBroker-1.1 and LibDBIcon-1.0 are not bundled. The minimap button registers through `LibStub("LibDBIcon-1.0", true)` only when another addon has loaded both. The TOC `AddonCompartmentFunc` entry always works without any library.
+
+**Why.** LibDataBroker-1.1 has no license file in its repository, and its WowAce page says "All Rights Reserved", so bundling it in a GPL-3.0-or-later package is not clean. LibDBIcon requires LibDataBroker. On JB's machine 13 installed addons already load both (ENVIRONMENT.md › Libraries), so the button still appears in practice.
+
+**Rejected.** Bundling LDB anyway (licence risk); writing our own minimap button (more code for a duplicate of what the compartment already gives).
+
 ## 2026-11-22: Name chosen
 Joseph picked **Waystation** (/ws, folder Waystation). Replaces working name ForgeFinder. Scope: any profession.
 

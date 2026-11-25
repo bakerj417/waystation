@@ -1,0 +1,25 @@
+## Interface: 16001
+## Title: Waystation
+## Notes: Nearest craft station, trainer or supplies vendor for any profession, with waypoint and map pins.
+## Author: Baker Software Solutions
+## Version: @project-version@
+## SavedVariables: WaystationDB
+## IconTexture: Interface\Icons\Trade_BlackSmithing
+## AddonCompartmentFunc: Waystation_OnCompartmentClick
+## OptionalDeps: TomTom, LibDataBroker-1.1, LibDBIcon-1.0
+## X-License: GPL-3.0-or-later
+## X-Curse-Project-ID: 0
+## X-Wago-ID: 0
+
+embeds.xml
+Locale\enUS.lua
+src\Core\Namespace.lua
+src\Compat\Api.lua
+src\Compat\RequiredApi.generated.lua
+src\Compat\SelfCheck.lua
+src\Core\Events.lua
+src\Core\SavedVariables.lua
+src\UI\StatusLine.lua
+src\UI\SlashCommands.lua
+src\UI\Compartment.lua
+src\Core\Bootstrap.lua

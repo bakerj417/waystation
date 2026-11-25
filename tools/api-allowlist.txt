@@ -1,0 +1,46 @@
+# Blizzard API surface Waystation may use. Read by tools/gen_read_globals.py (luacheck),
+# tools/gen_required_api.py (SelfCheck) and tools/api_check.py (CI).
+#
+# [required]       game APIs the addon depends on; SelfCheck verifies each exists at login.
+#                  Only src/Compat/** may call them.
+# [ui-widgets]     widget, menu and output globals that UI code may use directly.
+# [extra-globals]  globals that exist in game but are missing from BlizzardInterfaceResources'
+#                  lists (load-on-demand frames, constants, libraries).
+
+[required]
+GetBuildInfo
+C_AddOns.GetAddOnMetadata
+C_AddOns.IsAddOnLoaded
+C_Timer.After
+C_Map.GetBestMapForUnit
+C_Map.GetPlayerMapPosition
+C_Map.GetWorldPosFromMapPos
+C_Map.GetMapPosFromWorldPos
+C_Map.GetMapInfo
+C_Map.CanSetUserWaypointOnMap
+C_Map.SetUserWaypoint
+C_Map.ClearUserWaypoint
+C_Map.HasUserWaypoint
+C_SuperTrack.SetSuperTrackedUserWaypoint
+UiMapPoint.CreateFromCoordinates
+CreateVector2D
+UnitPosition
+UnitFactionGroup
+GetProfessions
+GetProfessionInfo
+InCombatLockdown
+MenuUtil.CreateContextMenu
+
+[ui-widgets]
+CreateFrame
+print
+time
+date
+MenuUtil.CreateContextMenu
+UIParent
+GameTooltip
+
+[extra-globals]
+LibStub
+WOW_PROJECT_ID
+WOW_PROJECT_CAMELOT

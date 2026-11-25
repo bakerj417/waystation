@@ -619,12 +619,13 @@ automation/prompts/tier2-fix.md
 
 | Item | License | What it allows / requires | Our use |
 |---|---|---|---|
-| Trailsmith (alpinotv) | GPLv3 (CurseForge page) | Copying is permitted only if our addon is GPL-compatible and we preserve notices. No source repo is linked, but the shipped Lua is source | **Clean-room anyway.** UX inspiration only, with no code, strings or assets copied. Reason: there is nothing we need from it, and its "nearest station" feature is itself unverified (Q11) |
+| Trailsmith (cleytoncl3) | GPL-3.0 + section-7 terms (NOTICE.txt) | Copying is permitted only if our addon is GPL-compatible and we preserve notices. No source repo is linked, but the shipped Lua is source | **Clean-room anyway.** UX inspiration only, with no code, strings or assets copied. Reason: there is nothing we need from it, and its "nearest station" feature is itself unverified (Q11) |
 | pfQuest (Shagu) | MIT | Reuse with copyright and permission notice | Data extraction at build time. Notice in ATTRIBUTION.md |
 | VMaNGOS (pfQuest's vanilla source) | GPL-2.0 | Derived data is arguably GPL-covered (factual coordinates are weakly copyrightable, but caution is cheap) | Our GPL-3.0-or-later licence covers it if VMaNGOS is "or later". Prompt 01 records the exact VMaNGOS wording. If it is GPL-2.0-only, the data is credited and treated as factual. Open item for JB |
 | CMaNGOS classic-db | GPL-3.0 (LICENSE.md) | Same | Primary source: type-8 gameobject templates and spawns, plus NPC services. Credited |
 | HereBeDragons | BSD (TOC `X-License`) | Embed with notice | Embedded via externals |
-| LibDBIcon, LibDataBroker, LibStub, CallbackHandler | Their own permissive or public-domain licences (record in prompt 01) | Embed | Embedded |
+| LibStub (public domain), CallbackHandler (BSD) | Permissive | Embed | Embedded |
+| LibDataBroker-1.1 (no license; WowAce: All Rights Reserved), LibDBIcon-1.0 (BSD, needs LDB) | — | — | Not bundled. Used at runtime if another addon loads them (ADR-19) |
 | TomTom, AzNav, Lodestone | All Rights Reserved | Call their public surface at runtime only | Runtime adapters only, nothing bundled or copied |
 | OpenMap, Waypoint Tracker, CraftForge | MIT | Could reuse with notice | Not reused. UX reference only |
 | wago.tools DB2 exports | Blizzard game data | Common practice for addon data. No redistribution of raw tables | Derived facts only (spell-focus IDs, recipe requirements) |

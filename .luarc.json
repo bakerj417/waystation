@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LuaLS/vscode-lua/master/setting/schema.json",
+  "runtime.version": "Lua 5.1",
+  "workspace.library": [".luals/wow-api/Annotations"],
+  "workspace.ignoreDir": ["Libs", ".release", ".luals", "tests", "tools", "data", "automation"],
+  "workspace.checkThirdParty": false,
+  "diagnostics.globals": [
+    "WaystationDB",
+    "SLASH_WAYSTATION1",
+    "SLASH_WAYSTATION2",
+    "SlashCmdList",
+    "Waystation_OnCompartmentClick"
+  ],
+  "diagnostics.severity": {
+    "undefined-global": "Error",
+    "need-check-nil": "Error",
+    "param-type-mismatch": "Error",
+    "assign-type-mismatch": "Error"
+  }
+}
