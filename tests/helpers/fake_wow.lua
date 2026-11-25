@@ -11,16 +11,45 @@ function FakeWow.install(overrides)
     { index = 7, name = "Mining", skillLine = 186 }, { index = 8, name = "Engineering", skillLine = 202 },
   }
 
-  local function widget()
-    local object = { scripts = {}, events = {} }
+  local widget
+  local function run(self, script, ...)
+    if self.scripts[script] then self.scripts[script](self, ...) end
+  end
+  local function setShown(self, shown)
+    if self.shown == shown then return end
+    self.shown = shown
+    run(self, shown and "OnShow" or "OnHide")
+  end
+  local methods = {
+    SetScript = function(self, name, fn) self.scripts[name] = fn end,
+    RegisterEvent = function(self, event) self.events[event] = true end,
+    GetText = function(self) return self.text or "" end,
+    SetText = function(self, text)
+      self.text = text
+      run(self, "OnTextChanged", false)
+    end,
+    GetEffectiveScale = function() return 1 end,
+    CreateFontString = function() return widget() end,
+    CreateTexture = function() return widget() end,
+    SetTexture = function(self, texture) self.texture = texture end,
+    Show = function(self) setShown(self, true) end,
+    Hide = function(self) setShown(self, false) end,
+    SetShown = function(self, shown) setShown(self, shown and true or false) end,
+    IsShown = function(self) return self.shown end,
+    SetEnabled = function(self, enabled) self.enabled = enabled end,
+    IsEnabled = function(self) return self.enabled end,
+    SetHeight = function(self, height) self.height = height end,
+    GetHeight = function(self) return self.height end,
+    SetPoint = function(self, ...) self.point = { ... } end,
+    GetLeft = function(self) return self.left end,
+    GetTop = function(self) return self.top end,
+  }
+  function widget()
+    local object = { scripts = {}, events = {}, shown = true, enabled = true }
     return setmetatable(object, { __index = function(_, method)
-      if method == "SetScript" then return function(self, name, fn) self.scripts[name] = fn end end
-      if method == "RegisterEvent" then return function(self, event) self.events[event] = true end end
-      if method == "GetText" then return function(self) return self.text or "" end end
-      if method == "SetText" then return function(self, text) self.text = text end end
-      if method == "GetEffectiveScale" then return function() return 1 end end
-      if method == "CreateFontString" then return function() return widget() end end
-      return function(self) return self end
+      if methods[method] then return methods[method] end
+      local isMethodName = type(method) == "string" and method:match("^%u")
+      return isMethodName and function(self) return self end or nil
     end })
   end
 

@@ -15,7 +15,7 @@ function MinimapButton.click(owner, button)
     ns.Compat.SelfCheck.run()
     ns.UI.StatusLine.show()
   elseif button == "RightButton" then
-    ns.print(ns.L.SETTINGS_SOON)
+    ns.UI.Panel.toggle()
   else
     ns.UI.QuickMenu.open(owner)
   end
@@ -30,6 +30,7 @@ function MinimapButton.tooltip(tooltip)
   tooltip:AddLine(#names > 0 and L.TOOLTIP_PROFESSIONS:format(table.concat(names, ", ")) or L.TOOLTIP_NO_PROFESSIONS, 1, 1, 1)
   tooltip:AddLine(ns.UI.StatusLine.text(ns.db and ns.db.health), 0.7, 0.7, 0.7)
   tooltip:AddLine(L.TOOLTIP_HINT_LEFT, 0.5, 0.8, 1)
+  tooltip:AddLine(L.TOOLTIP_HINT_RIGHT, 0.5, 0.8, 1)
   tooltip:AddLine(L.TOOLTIP_HINT_SHIFT, 0.5, 0.8, 1)
 end
 

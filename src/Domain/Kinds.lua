@@ -6,7 +6,10 @@ local _, ns = ...
 local Kinds = {}
 ns.Kinds = Kinds
 
-Kinds.RESERVED_WORDS = { find = true, pins = true, mark = true, export = true, check = true, debug = true, report = true }
+Kinds.RESERVED_WORDS = {
+  find = true, pins = true, mark = true, export = true, check = true, debug = true, report = true,
+  panel = true,
+}
 Kinds.SERVICE_LABELS = { trainer = "%s Trainer", vendor = "%s Supplies" }
 Kinds.SERVICE_ALIASES = { trainer = { "trainer" }, vendor = { "vendor", "supplies" } }
 
