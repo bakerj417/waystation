@@ -1,0 +1,6 @@
+return {
+  include = { "src/Domain/.+" },
+  exclude = { "src/Domain/Types" },
+  statsfile = "luacov.stats.out",
+  reportfile = "luacov.report.out",
+}

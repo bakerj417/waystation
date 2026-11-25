@@ -19,6 +19,15 @@ src\Data\Requirements.generated.lua
 src\Data\Sites.generated.lua
 src\Data\Stations.generated.lua
 src\Data\Services.generated.lua
+src\Domain\Types.lua
+src\Domain\Coords.lua
+src\Domain\Kinds.lua
+src\Domain\Sites.lua
+src\Domain\StationIndex.lua
+src\Domain\ProfessionRules.lua
+src\Domain\FactionPolicy.lua
+src\Domain\Nearest.lua
+src\Domain\Search.lua
 src\Compat\Api.lua
 src\Compat\RequiredApi.generated.lua
 src\Compat\SelfCheck.lua

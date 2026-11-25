@@ -5,6 +5,7 @@ Output (data/raw/wago.json):
   requirements          {skillLine: {focusObjectId: recipeCount}}   recipes needing each spell focus
   reagents              {skillLine: [itemId, ...]}                  items used by that skill line's recipes
   skillLineNames        {skillLine: name}
+  skillLineIcons        {skillLine: icon file ID}
   factionTemplates      {templateId: [factionGroup, friendGroup, enemyGroup]}
   maps                  {mapId: {name, instanceType}}
   areaTriggers          {triggerId: [continentId, x, y]}      dungeon entrances join areatrigger_teleport
@@ -69,6 +70,11 @@ def extract(folder: Path) -> dict:
         "reagents": reagent_lists,
         "skillLineNames": {
             row["ID"]: row["DisplayName_lang"]
+            for row in rows(folder, "SkillLine")
+            if int(row["ID"]) in PROFESSION_SKILL_LINES
+        },
+        "skillLineIcons": {
+            row["ID"]: int(row["SpellIconFileID"])
             for row in rows(folder, "SkillLine")
             if int(row["ID"]) in PROFESSION_SKILL_LINES
         },

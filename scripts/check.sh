@@ -12,8 +12,11 @@ step() { printf '\n== %s\n' "$1"; }
 step luacheck
 luacheck . -q
 
-step busted
-busted
+step "busted + Domain coverage"
+rm -f luacov.stats.out luacov.report.out
+busted --coverage
+luacov
+"$PY" -I tools/coverage_gate.py luacov.report.out --min 90
 
 step "toc_lint"
 "$PY" -I tools/toc_lint.py Waystation.toc 16001

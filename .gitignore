@@ -2,6 +2,8 @@
 Libs/
 .luals/
 luacov.*.out
+luacov.stats.out
+luacov.report.out
 __pycache__/
 *.pyc
 data/raw/

@@ -56,14 +56,21 @@ def kinds_lua(kinds: list[dict], wago: dict) -> str:
 
 def requirements_lua(kinds: list[dict], wago: dict) -> str:
     kind_of = {str(f): k["id"] for k in kinds for f in k["spellFocusObjectIds"]}
-    req_lines, name_lines = [], []
+    req_lines, name_lines, icon_lines = [], [], []
     for sl in sorted(wago["requirements"], key=int):
-        ids = sorted({kind_of[f] for f in wago["requirements"][sl] if f in kind_of})
+        counts: dict[str, int] = {}
+        for focus, recipes in wago["requirements"][sl].items():
+            if focus in kind_of:
+                counts[kind_of[focus]] = counts.get(kind_of[focus], 0) + recipes
+        ids = sorted(counts, key=lambda kind: (-counts[kind], kind))
         req_lines.append(f"  [{sl}] = {{ {', '.join(lua_string(i) for i in ids)} }},")
         name_lines.append(f"  [{sl}] = {lua_string(wago['skillLineNames'].get(sl, sl))},")
-    return (HEADER + "-- skill line -> station kinds its recipes require (Forever DB2)\n"
+        icon_lines.append(f"  [{sl}] = {wago['skillLineIcons'].get(sl, 0)},")
+    return (HEADER + "-- skill line -> station kinds its recipes require, most-used first (Forever DB2)\n"
             + "ns.Generated.requirements = {\n" + "\n".join(req_lines) + "\n}\n"
-            + "ns.Generated.skillLineNames = {\n" + "\n".join(name_lines) + "\n}\n")
+            + "ns.Generated.skillLineNames = {\n" + "\n".join(name_lines) + "\n}\n"
+            + "-- skill line -> icon file ID (SkillLine.SpellIconFileID)\n"
+            + "ns.Generated.skillLineIcons = {\n" + "\n".join(icon_lines) + "\n}\n")
 
 
 def sites_lua(sites: list[dict], meta: str) -> str:
