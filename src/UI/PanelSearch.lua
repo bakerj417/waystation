@@ -37,6 +37,10 @@ function PanelSearch.submit()
   if first then navigate(first) end
 end
 
+function PanelSearch.focus()
+  if PanelSearch.box then PanelSearch.box:SetFocus() end
+end
+
 ---@param parent table the panel frame
 ---@param y number distance of the box below the panel's top edge
 ---@param inset number

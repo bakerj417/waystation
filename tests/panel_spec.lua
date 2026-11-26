@@ -39,6 +39,20 @@ describe("the panel", function()
     assert.is_true(ns.UI.Panel.isShown())
   end)
 
+  it("opens from the quick menu's Find… with the search box focused", function()
+    local state, ns = boot()
+    _G.SlashCmdList.WAYSTATION("")
+    local find
+    for _, child in ipairs(state.menus[#state.menus].children) do
+      if child.text == "Find…" then find = child end
+    end
+    find.callback()
+    assert.is_true(ns.UI.Panel.isShown())
+    assert.is_true(ns.UI.PanelSearch.box:HasFocus())
+    find.callback()
+    assert.is_true(ns.UI.Panel.isShown())
+  end)
+
   it("keeps left-click on the quick menu and never treats 'panel' as a station alias", function()
     local state, ns = boot()
     ns.UI.MinimapButton.click(nil, "LeftButton")

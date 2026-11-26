@@ -60,7 +60,7 @@ function QuickMenu.build(root)
     end
   end
   root:CreateDivider()
-  root:CreateButton(ns.L.MENU_FIND, function() ns.UI.FindBox.show() end)
+  root:CreateButton(ns.L.MENU_FIND, function() ns.UI.Panel.openSearch() end)
   if ctx then addAllStations(root, ctx) end
   root:CreateButton(ns.L.MENU_CLEAR, function()
     ns.WaypointService.clear()

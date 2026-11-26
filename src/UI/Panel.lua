@@ -118,3 +118,10 @@ function Panel.toggle()
   if not Panel.frame then Panel.frame = create() end
   Panel.frame:SetShown(not Panel.frame:IsShown())
 end
+
+---Shows the panel (creating it if needed) with the cursor in the search box.
+function Panel.openSearch()
+  if not Panel.frame then Panel.frame = create() end
+  Panel.frame:Show()
+  ns.UI.PanelSearch.focus()
+end
