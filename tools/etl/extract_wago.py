@@ -10,6 +10,8 @@ Output (data/raw/wago.json):
   maps                  {mapId: {name, instanceType}}
   areaTriggers          {triggerId: [continentId, x, y]}      dungeon entrances join areatrigger_teleport
   taxiNodes             [[continentId, x, y, town]]           flight points, used to name towns
+  tools                 {itemId: {name, icon, skillLines, aliases}}  tools (totems) profession recipes need:
+                        items in a required TotemCategory (same type, mask covers it) or named directly
 """
 import csv
 import sys
@@ -47,6 +49,49 @@ def reagents_by_spell(folder: Path) -> dict[int, set[int]]:
             item = int(row[f"Reagent_{slot}"])
             if item > 0:
                 result[int(row["SpellID"])].add(item)
+    return result
+
+
+def required_tools(folder: Path, spells: dict[int, set[int]]) -> tuple[dict[int, set[int]], dict[int, set[int]]]:
+    """Per profession: required TotemCategory IDs and directly named totem item IDs -> skill lines."""
+    skill_lines_of: dict[int, set[int]] = defaultdict(set)
+    for skill_line in PROFESSION_SKILL_LINES:
+        for spell in spells.get(skill_line, set()):
+            skill_lines_of[spell].add(skill_line)
+    categories: dict[int, set[int]] = defaultdict(set)
+    items: dict[int, set[int]] = defaultdict(set)
+    for row in rows(folder, "SpellTotems"):
+        lines = skill_lines_of.get(int(row["SpellID"]), set())
+        for slot in range(2):
+            category, item = int(row[f"RequiredTotemCategoryID_{slot}"]), int(row[f"Totem_{slot}"])
+            if category:
+                categories[category] |= lines
+            if item:
+                items[item] |= lines
+    return categories, items
+
+
+def tools(folder: Path, spells: dict[int, set[int]]) -> dict[str, dict]:
+    required, direct = required_tools(folder, spells)
+    category_info = {
+        int(row["ID"]): (row["Name_lang"], int(row["TotemCategoryType"]), int(row["TotemCategoryMask"]))
+        for row in rows(folder, "TotemCategory")
+    }
+    icons = {int(row["ID"]): int(row["IconFileDataID"]) for row in rows(folder, "Item")}
+    result: dict[str, dict] = {}
+    for row in rows(folder, "ItemSparse"):
+        item, own = int(row["ID"]), int(row["TotemCategoryID"] or 0)
+        lines, aliases = set(direct.get(item, set())), set()
+        if own in category_info:
+            _, own_type, own_mask = category_info[own]
+            for category, needed_by in required.items():
+                name, kind, mask = category_info.get(category, ("", -1, 0))
+                if needed_by and kind == own_type and own_mask & mask == mask:
+                    lines |= needed_by
+                    aliases.add(name.lower())
+        if lines:
+            result[str(item)] = {"name": row["Display_lang"], "icon": icons.get(item, 0),
+                                 "skillLines": sorted(lines), "aliases": sorted(aliases)}
     return result
 
 
@@ -93,6 +138,7 @@ def extract(folder: Path) -> dict:
             for row in rows(folder, "TaxiNodes")
             if row["Name_lang"] and not row["Name_lang"].startswith(("Transport", "Quest"))
         ],
+        "tools": tools(folder, spells),
         "factionTemplates": {
             row["ID"]: [int(row["FactionGroup"]), int(row["FriendGroup"]), int(row["EnemyGroup"])]
             for row in rows(folder, "FactionTemplate")

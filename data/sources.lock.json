@@ -12,7 +12,7 @@
   },
   "wago": {
     "build": "1.60.1.71139",
-    "tables": ["SpellFocusObject", "SkillLine", "SkillLineAbility", "SpellCastingRequirements", "SpellReagents", "FactionTemplate", "ItemSparse", "AreaTrigger", "Map", "TaxiNodes"],
+    "tables": ["SpellFocusObject", "SkillLine", "SkillLineAbility", "SpellCastingRequirements", "SpellReagents", "FactionTemplate", "ItemSparse", "AreaTrigger", "Map", "TaxiNodes", "SpellTotems", "TotemCategory", "Item"],
     "downloaded": "2026-11-25",
     "license": "Blizzard game data (derived facts only)"
   }

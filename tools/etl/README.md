@@ -7,11 +7,11 @@ repo, and is only ever parsed as text.
 | Step | Input | Output |
 |---|---|---|
 | `fetch_sources.py` | `sources.lock.json` | `<root>/pfquest`, `<root>/classic-db/*.sql.gz`, `<root>/wago/<build>/*.csv` |
-| `extract_wago.py` | wago.tools DB2 CSV, Forever build | `data/raw/wago.json`: focus names, recipe focus requirements and reagents per skill line, faction templates, maps, area triggers |
+| `extract_wago.py` | wago.tools DB2 CSV, Forever build | `data/raw/wago.json`: focus names, recipe focus requirements and reagents per skill line, faction templates, maps, area triggers, profession tools (SpellTotems + TotemCategory masks + ItemSparse/Item) |
 | `extract_cmangos.py` | CMaNGOS classic-db dump (primary) | `data/raw/cmangos.json`: spell-focus spawns, trainers/vendors, NPCs near stations, dungeon triggers |
 | `extract_pfquest.py` | pfQuest checkout (cross-check) | `data/raw/pfquest.json`: station-like object spawns, zone rectangles, area triggers |
 | `check_positions.py` | raw CMaNGOS + pfQuest | `data/validation/position_check.json` (gate: median ≤ 5 yd, ≤ 10 % over 10 yd) |
-| `extract_npc_services.py` | raw CMaNGOS + wago | `data/raw/services.json` (fails if a profession has no trainer) |
+| `extract_npc_services.py` | raw CMaNGOS + wago | `data/raw/services.json`: trainers, supplies vendors, tool vendors (fails if a profession has no trainer) |
 | `normalize.py` | raw files + `curated/kinds.json` | `data/normalized/stations.json`, `services.json` |
 | `build_sites.py` | normalized + `curated/sites.json` | `data/normalized/sites.json`, `data/validation/unassigned_sites.json` |
 | `generate_lua.py` | normalized + wago + kinds | `src/Data/*.generated.lua` |
@@ -37,3 +37,4 @@ Coordinates are instance world yards: `wx, wy` = server `position_x, position_y`
 - Battlegrounds are dropped. Dungeon and raid stations are kept, placed at the dungeon entrance, `access: "instance"`.
 - Site faction comes from NPCs within 60 yd (3:1 majority); curated overrides in `data/curated/sites.json` need evidence.
 - Supplies vendor = sells ≥ 3 distinct reagents of a profession's recipes.
+- Tool = an item whose TotemCategory (same type, mask covering the required one) or item ID a profession recipe requires; only tools some vendor sells are emitted (crafted tools like Arclight Spanner have no vendor).

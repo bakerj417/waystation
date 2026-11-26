@@ -1,7 +1,8 @@
 local _, ns = ...
 
 ---Which needs of a site get a world-map pin (PLAN §8.2): a need is hidden when the user switched it off,
----or when "only relevant" is on and the character's professions do not need it.
+---or when "only relevant" is on and the character's professions do not need it. Tool vendors are
+---search-only and never pinned.
 ---@class WSPinRules
 local PinRules = {}
 ns.PinRules = PinRules
@@ -24,6 +25,7 @@ end
 ---@param relevant table<WSNeed, boolean>
 ---@return boolean
 function PinRules.shows(need, settings, relevant)
+  if need:sub(1, 5) == "tool:" then return false end
   if settings.byKind[need] == false then return false end
   return not settings.onlyRelevant or relevant[need] == true
 end

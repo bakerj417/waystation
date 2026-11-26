@@ -81,6 +81,24 @@ describe("Search", function()
     assert.are.equal("trainer:165", hits[1].need)
   end)
 
+  it("finds the closest vendor selling a profession tool, by item or tool-category name", function()
+    local hits = ns.Search.query("blacksmith hammer", ns.StationIndex, Domain.ctx())
+    assert.are.equal(2, #hits)
+    assert.are.equal("tool:5956", hits[1].need)
+    assert.are.equal("Elwynn Forest - Goldshire", hits[1].site.name)
+    assert.are.equal("Goldshire Smith", hits[1].site.npcNames["tool:5956"])
+    local kind = ns.Kinds.get("tool:5956")
+    assert.are.same({ "Blacksmith Hammer", 133057, "tool" }, { kind.label, kind.icon, kind.serviceType })
+    assert.are.equal("tool:5956", ns.Search.query("hammer", ns.StationIndex, Domain.ctx())[1].need)
+    assert.is_nil(ns.Kinds.get("tool:1"))
+  end)
+
+  it("never pins tool vendors, even with every pin type on", function()
+    local site = { kinds = { ["tool:5956"] = true, anvil = true } }
+    local settings = { byKind = {}, onlyRelevant = false }
+    assert.are.same({ "anvil" }, ns.PinRules.visibleNeeds(site, settings, { ["tool:5956"] = true }, { anvil = 1 }))
+  end)
+
   it("matches substrings and honours the limit", function()
     assert.are.equal(1, #ns.Search.query("warv", ns.StationIndex))
     assert.are.equal(2, #ns.Search.query("stormwind", ns.StationIndex, nil, 2))

@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Search finds the closest vendor selling a profession tool (Blacksmith Hammer, Mining Pick, Skinning Knife, Flint and Tinder), by item name or any word of it. Tool vendors are search-only, never map pins.
 - World-map search restyled as a Spotlight-style bar (large borderless field, highlighted row, Up/Down/Tab to move, Enter to go). The map button can be dragged anywhere and remembers its spot.
 - Quick menu and panel list only needs that have a reachable place; unknown or closed-off ones are left out.
 - Map pins: size and opacity settings; "Pins: on/off" and "Mine/All" quick buttons in the panel and the world-map search.

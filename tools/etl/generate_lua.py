@@ -73,6 +73,20 @@ def requirements_lua(kinds: list[dict], wago: dict) -> str:
             + "ns.Generated.skillLineIcons = {\n" + "\n".join(icon_lines) + "\n}\n")
 
 
+def tools_lua(wago: dict, services: list[dict]) -> str:
+    sold = {s["subtype"] for s in services if s["serviceType"] == "tool" and s["siteId"]}
+    lines = []
+    for item in sorted(sold):
+        tool = wago.get("tools", {}).get(str(item))
+        if tool:
+            lines.append(f"  [{item}] = {{ {lua_string(tool['name'])}, {tool['icon']}, "
+                         f"{{ {', '.join(str(sl) for sl in tool['skillLines'])} }}, "
+                         f"{{ {', '.join(lua_string(a) for a in tool['aliases'])} }} }},")
+    return (HEADER + "-- item ID -> { name, icon file ID, skill lines whose recipes need it, tool category names };\n"
+            + "-- only tools some vendor sells (Forever DB2 SpellTotems, TotemCategory, ItemSparse)\n"
+            + "ns.Generated.tools = {\n" + "\n".join(lines) + "\n}\n")
+
+
 def sites_lua(sites: list[dict], meta: str) -> str:
     rows = [[s["name"], s["faction"], s["access"], s["areaId"], s["instanceId"], s["wx"], s["wy"]] for s in sites]
     return (HEADER + flat_table("sites", "stride 7: name, faction (A/H/N/false), access, areaId, instanceId, wx, wy; "
@@ -92,7 +106,7 @@ def stations_lua(stations: list[dict], kind_index: dict[str, int]) -> str:
 def services_lua(services: list[dict]) -> str:
     rows = sorted({(s["serviceType"], s["subtype"], s["siteId"], s["name"]) for s in services if s["siteId"]},
                   key=lambda r: (r[2], r[0], r[1], r[3]))
-    return HEADER + flat_table("services", "stride 4: serviceType, skillLine, siteIndex, npc name",
+    return HEADER + flat_table("services", "stride 4: serviceType, skillLine (item ID for tools), siteIndex, npc name",
                                [list(r) for r in rows])
 
 
@@ -111,6 +125,7 @@ def render_all() -> dict[str, str]:
         "Sites.generated.lua": sites_lua(read_json(NORMALIZED / "sites.json"), meta),
         "Stations.generated.lua": stations_lua(read_json(NORMALIZED / "stations.json"), kind_index),
         "Services.generated.lua": services_lua(read_json(NORMALIZED / "services.json")),
+        "Tools.generated.lua": tools_lua(wago, read_json(NORMALIZED / "services.json")),
     }
 
 

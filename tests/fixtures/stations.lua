@@ -8,6 +8,7 @@ return {
   requirements = { [164] = { "anvil", "forge" }, [186] = { "forge" }, [165] = {}, [129] = {} },
   skillLineNames = { [164] = "Blacksmithing", [165] = "Leatherworking", [186] = "Mining", [129] = "First Aid", [197] = "Tailoring" },
   skillLineIcons = { [164] = 136241, [165] = 136247 },
+  tools = { [5956] = { "Blacksmith Hammer", 133057, { 164, 202 }, { "blacksmith hammer" } } },
   sites = {
     "Stormwind City - Dwarven District", "A", "friendly-town", 1519, 0, -8423, 620,
     "Elwynn Forest - Goldshire", "A", "friendly-town", 12, 0, -9460, 40,
@@ -31,5 +32,7 @@ return {
     "vendor", 165, 2, "Leather Vendor",
     "trainer", 129, 2, "Medic",
     "trainer", 197, 2, "Tailor",
+    "tool", 5956, 2, "Goldshire Smith",
+    "tool", 5956, 3, "Booty Trader",
   },
 }

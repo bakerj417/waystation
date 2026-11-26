@@ -1,6 +1,6 @@
 local _, ns = ...
 
----Name search over sites (PLAN §7.5): need alias or label prefix scores 3, a site-name word prefix 2,
+---Name search over sites (PLAN §7.5): a need alias or label word prefix scores 3, a site-name word prefix 2,
 ---a substring of the site name 1. Every token must match. Ties break by distance when a context is given.
 ---@class WSSearch
 local Search = {}
@@ -24,15 +24,27 @@ local function startsWith(text, token)
   return text:sub(1, #token) == token
 end
 
+---@param text string lowercased
+---@param token string
+---@return boolean
+local function anyWordStartsWith(text, token)
+  for word in text:gmatch("[%w']+") do
+    if startsWith(word, token) then return true end
+  end
+  return false
+end
+
+---A token matches a need when some word of its label or an alias starts with it ("hammer" finds
+---"Blacksmith Hammer").
 ---@param token string
 ---@param need WSNeed
 ---@return boolean
 local function needMatches(token, need)
   local kind = ns.Kinds.get(need)
   if not kind then return false end
-  if startsWith(kind.label:lower(), token) then return true end
+  if anyWordStartsWith(kind.label:lower(), token) then return true end
   for _, alias in ipairs(kind.aliases) do
-    if startsWith(alias, token) then return true end
+    if anyWordStartsWith(alias, token) then return true end
   end
   return false
 end

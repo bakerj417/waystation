@@ -1,7 +1,8 @@
 local _, ns = ...
 
----Registry of needs: station kinds from Kinds.generated.lua plus one trainer and one supplies-vendor need
----per profession skill line ("trainer:202", "vendor:165"), labelled from the generated skill-line names.
+---Registry of needs: station kinds from Kinds.generated.lua, one trainer and one supplies-vendor need
+---per profession skill line ("trainer:202", "vendor:165"), and one need per profession tool sold by
+---vendors ("tool:5956"), labelled from the generated skill-line and tool names.
 ---@class WSKinds
 local Kinds = {}
 ns.Kinds = Kinds
@@ -21,6 +22,8 @@ local byId = {}
 local skillLineNames = {}
 ---@type table<integer, integer>
 local skillLineIcons = {}
+---@type table<integer, table> item ID -> { name, icon, skillLines, aliases }
+local tools = {}
 
 ---@param aliases string[]
 ---@return string[] accepted
@@ -32,11 +35,12 @@ function Kinds.acceptedAliases(aliases)
   return accepted
 end
 
----@param generated { kinds: table[]?, skillLineNames: table<integer, string>?, skillLineIcons: table<integer, integer>? }
+---@param generated { kinds: table[]?, skillLineNames: table<integer, string>?, skillLineIcons: table<integer, integer>?, tools: table<integer, table>? }
 function Kinds.load(generated)
   stations, byId = {}, {}
   skillLineNames = generated.skillLineNames or {}
   skillLineIcons = generated.skillLineIcons or {}
+  tools = generated.tools or {}
   for _, row in ipairs(generated.kinds or {}) do
     ---@type WSKind
     local kind = { id = row[1], label = row[2], icon = row[3], aliases = Kinds.acceptedAliases(row[4]), skillLines = row[5] }
@@ -45,17 +49,32 @@ function Kinds.load(generated)
   end
 end
 
----@param serviceType "trainer"|"vendor"
----@param skillLine integer
+---@param serviceType "trainer"|"vendor"|"tool"
+---@param skillLine integer skill line, or item ID for a tool
 ---@return WSNeed
 function Kinds.serviceNeed(serviceType, skillLine)
   return serviceType .. ":" .. skillLine
 end
 
 ---@param need WSNeed
+---@param itemId integer
+---@return WSKind?
+local function toolKind(need, itemId)
+  local tool = tools[itemId]
+  if not tool then return nil end
+  local aliases = { tool[1]:lower() }
+  for _, alias in ipairs(tool[4] or {}) do aliases[#aliases + 1] = alias end
+  ---@type WSKind
+  local kind = { id = need, label = tool[1], icon = tool[2], aliases = aliases, skillLines = tool[3], serviceType = "tool" }
+  byId[need] = kind
+  return kind
+end
+
+---@param need WSNeed
 ---@return WSKind?
 local function serviceKind(need)
   local serviceType, skillLineText = need:match("^(%a+):(%d+)$")
+  if serviceType == "tool" then return toolKind(need, tonumber(skillLineText) --[[@as integer]]) end
   local template = serviceType and Kinds.SERVICE_LABELS[serviceType]
   local skillLine = tonumber(skillLineText)
   local profession = skillLine and skillLineNames[skillLine]
