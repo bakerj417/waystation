@@ -1,0 +1,88 @@
+local _, ns = ...
+
+---The Waystation page under the game's Settings → AddOns: map pin look and the world-map search.
+---Every control is a proxy setting over ns.db.profile, so the slash commands and quick buttons
+---stay in sync with it.
+---@class WSOptions
+local Options = {}
+ns.UI.Options = Options
+
+---@type table? the registered Settings category
+Options.category = nil
+
+---@param category table
+---@param key string
+---@param name string
+---@param get fun(): boolean
+---@param set fun(value: boolean)
+---@param tooltip string
+local function checkbox(category, key, name, get, set, tooltip)
+  local setting = Settings.RegisterProxySetting(category, "Waystation_" .. key, Settings.VarType.Boolean, name, true, get, set)
+  Settings.CreateCheckbox(category, setting, tooltip)
+end
+
+---@param category table
+---@param key string
+---@param name string
+---@param range { min: number, max: number, step: number, default: number, format: fun(value: number): string }
+---@param get fun(): number
+---@param set fun(value: number)
+local function slider(category, key, name, range, get, set)
+  local setting = Settings.RegisterProxySetting(category, "Waystation_" .. key, Settings.VarType.Number, name, range.default, get, set)
+  local options = Settings.CreateSliderOptions(range.min, range.max, range.step)
+  local labels = MinimalSliderWithSteppersMixin and MinimalSliderWithSteppersMixin.Label
+  if labels then options:SetLabelFormatter(labels.Right, range.format) end
+  Settings.CreateSlider(category, setting, options, nil)
+end
+
+---@param category table
+local function addPinControls(category)
+  local L, MapPins, PinFrame = ns.L, ns.UI.MapPins, ns.UI.PinFrame
+  checkbox(category, "PinsShown", L.OPT_PINS_SHOWN, MapPins.isEnabled, MapPins.setEnabled, L.OPT_PINS_SHOWN_TIP)
+  checkbox(category, "PinsMine", L.OPT_PINS_MINE, function() return MapPins.settings().onlyRelevant end,
+    MapPins.setOnlyRelevant, L.OPT_PINS_MINE_TIP)
+  slider(category, "PinSize", L.OPT_PIN_SIZE,
+    { min = PinFrame.MIN_SIZE, max = PinFrame.MAX_SIZE, step = 1, default = PinFrame.SIZE,
+      format = function(value) return ("%d px"):format(value) end },
+    function() return MapPins.settings().size or PinFrame.SIZE end, MapPins.setSize)
+  slider(category, "PinAlpha", L.OPT_PIN_ALPHA,
+    { min = PinFrame.MIN_ALPHA * 100, max = 100, step = 5, default = 100,
+      format = function(value) return ("%d%%"):format(value) end },
+    function() return math.floor((MapPins.settings().alpha or 1) * 100 + 0.5) end,
+    function(value) MapPins.setAlpha(value / 100) end)
+end
+
+---@param category table
+local function addMapSearchControls(category)
+  local L, Button = ns.L, ns.UI.MapSearchButton
+  checkbox(category, "MapSearch", L.OPT_MAP_SEARCH, function() return Button.settings().enabled end,
+    Button.setEnabled, L.OPT_MAP_SEARCH_TIP)
+  local setting = Settings.RegisterProxySetting(category, "Waystation_MapSearchCorner", Settings.VarType.String,
+    L.OPT_MAP_SEARCH_CORNER, "BOTTOMRIGHT", function() return Button.settings().corner end, Button.setCorner)
+  Settings.CreateDropdown(category, setting, function()
+    local container = Settings.CreateControlTextContainer()
+    for _, corner in ipairs(Button.CORNERS) do container:Add(corner, L["CORNER_" .. corner]) end
+    return container:GetData()
+  end, nil)
+end
+
+function Options.register()
+  if Options.category or not Settings or not Settings.RegisterVerticalLayoutCategory then return end
+  local category = Settings.RegisterVerticalLayoutCategory(ns.L.ADDON)
+  addPinControls(category)
+  addMapSearchControls(category)
+  Settings.RegisterAddOnCategory(category)
+  Options.category = category
+end
+
+function Options.open()
+  local category = Options.category
+  if category and Settings.OpenToCategory then
+    Settings.OpenToCategory(category:GetID())
+  else
+    ns.print(ns.L.OPT_UNAVAILABLE)
+  end
+end
+
+ns.events.on("WS_LOGIN", Options, Options.register)
+ns.UI.SlashCommands.register("options", Options.open)

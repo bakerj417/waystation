@@ -10,6 +10,8 @@ ns.PinRules = PinRules
 ---@field enabled boolean?
 ---@field byKind table<WSNeed, boolean>
 ---@field onlyRelevant boolean
+---@field size number?
+---@field alpha number?
 
 ---@param need WSNeed
 ---@return boolean

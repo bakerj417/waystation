@@ -15276,6 +15276,7 @@ read_globals = {
   "SetWatchingHonorAsXP",
   "SetZoneText",
   "SettingMixin",
+  "Settings",
   "SettingsAdvancedCheckboxSliderMixin",
   "SettingsAdvancedControlNarrationMixin",
   "SettingsAdvancedDropdownMixin",

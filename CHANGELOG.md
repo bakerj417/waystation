@@ -1,6 +1,10 @@
 # Changelog
 
 ## Unreleased
+- Map pins: size and opacity settings; "Pins: on/off" and "Mine/All" quick buttons in the panel and the world-map search.
+- World-map search: an anvil search button in a chosen corner of the world map opens a spotlight search over the map (can be switched off).
+- Settings page under Settings → AddOns → Waystation, `/ws options`, and "Options…" in the quick menu.
+- Panel on right-click and `/ws panel` (search + quick buttons); "Find…" opens it with the search box focused. World-map pins with per-need toggles (`/ws pins`). AzNav handoff for other continents.
 - M2: quick menu grouped by profession (stations, trainer, supplies vendor), `/ws <station>`, `/ws find`, `/ws clear`, `/ws debug nearest <station>`, TomTom → native map pin → chat waypoint chain, minimap button when LibDBIcon is present, addon compartment entry.
 - M1: station, trainer and supplies-vendor data for the old world from CMaNGOS classic-db, cross-checked with pfQuest, with Forever 1.60.1 recipe requirements from DB2; sites named by town, faction from nearby NPCs.
 - M0 scaffold: TOC for Forever (16001), namespace, events, SavedVariables schema 1 with migration, API self-check, addon compartment entry.

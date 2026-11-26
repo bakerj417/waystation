@@ -187,6 +187,22 @@ Format: decision, the reasons for it, and the alternatives that were rejected. A
 
 **Rejected.** Bundling LDB anyway (licence risk); writing our own minimap button (more code for a duplicate of what the compartment already gives).
 
+## ADR-20 Plugin seams (proposed, not yet built)
+**Decision (proposed).** The core stays the simple finder: the minimap quick menu and the right-click panel with search and quick buttons. Extras (world-map pins, world-map search, learning mode) are written so they can later ship as separate `Waystation_<Name>` addons that declare `## Dependencies: Waystation`. They would talk to the core through one public global table `Waystation` (`API_VERSION`, `RegisterPlugin`, read-only queries, menu/panel/settings/slash registries, events). Each plugin would keep its own SavedVariables. Plugins would live in this repo under `plugins/`. Full research: `docs/PLUGINS.md`.
+
+**Why.** JB (2026-11-26): "build it in a way where you can expand upon it by downloading small plugins ... We don't have to split it up now but we can later." A plugin addon can't see the private `ns`, so it needs a public surface. A dependency-based load order needs no core knowledge of plugin names.
+
+**Open.** Adding the `Waystation` global needs the owner's OK (CLAUDE.md allows four globals today). Until the split, pins and map-search code stay in `src/UI/` and the new modules (`PinToggles`, `MapSearchButton`, `MapSearchOverlay`) are kept self-contained so they can move as a group.
+
+**Rejected.** A LibStub library (solves multiple embedded copies, which can't happen here). `AllowAddOnTableAccess` (exposes all of `ns`, so every internal rename breaks plugins). A message-only bus (poor for queries). LoadOnDemand modules (the core would need to know plugin names).
+
+## ADR-21 Pin look, pin quick buttons and the world-map search
+**Decision.** Pin size (8–32 px, default 14) and opacity (20–100 %, default 100 %) are profile settings. Two quick buttons, "Pins: on/off" and "Mine/All", sit in the panel footer and in the world-map search. A small anvil-and-magnifier button sits in a configurable corner of the world map and opens a spotlight-style search over the map; Enter goes to the first match. Everything is on the game's Settings → AddOns → Waystation page (6 controls), plus `/ws options`. The map button can be switched off.
+
+**Why.** JB (2026-11-26): the map pins felt like "too much". They asked for size and opacity, quick on/off and mine/all buttons, and a world-map search in a chosen corner.
+
+**Rejected.** A custom settings window (the Blizzard Settings API is verified on Forever and keeps us out of layout code). Map jumping on a result (not asked for; the waypoint already shows the way).
+
 ## 2026-11-22: Name chosen
 Joseph picked **Waystation** (/ws, folder Waystation). Replaces working name ForgeFinder. Scope: any profession.
 

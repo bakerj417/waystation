@@ -1,12 +1,15 @@
 local _, ns = ...
 
----World-map pin buttons (14 px, the need's game icon, a count badge when a site shows several needs).
+---World-map pin buttons (the need's game icon, a count badge when a site shows several needs; size and
+---opacity come from the pin settings).
 ---Buttons are reused across refreshes; HereBeDragons-Pins parents and positions them on the map canvas.
 ---@class WSPinFrame
 local PinFrame = {}
 ns.UI.PinFrame = PinFrame
 
 PinFrame.SIZE = 14
+PinFrame.MIN_SIZE, PinFrame.MAX_SIZE = 8, 32
+PinFrame.MIN_ALPHA = 0.2
 ---Set by the AzNav handoff (M4); shift-click does nothing until then.
 ---@type fun(site: WSSite, need: WSNeed)?
 PinFrame.onShiftClick = nil
@@ -63,6 +66,10 @@ function PinFrame.acquire(site, needs)
   local button = pool[used] or create()
   pool[used] = button
   button.site, button.needs = site, needs
+  local settings = ns.db.profile.pins
+  local size = settings.size or PinFrame.SIZE
+  button:SetSize(size, size)
+  button:SetAlpha(settings.alpha or 1)
   local kind = ns.Kinds.get(needs[1])
   button.icon:SetTexture(kind and kind.icon or 134400)
   button.badge:SetText(#needs > 1 and tostring(#needs) or "")

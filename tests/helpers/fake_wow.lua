@@ -43,6 +43,8 @@ function FakeWow.install(overrides)
     SetEnabled = function(self, enabled) self.enabled = enabled end,
     IsEnabled = function(self) return self.enabled end,
     SetHeight = function(self, height) self.height = height end,
+    SetSize = function(self, width, height) self.width, self.height = width, height end,
+    SetAlpha = function(self, alpha) self.alpha = alpha end,
     GetHeight = function(self) return self.height end,
     SetPoint = function(self, ...) self.point = { ... } end,
     GetLeft = function(self) return self.left end,
@@ -126,6 +128,42 @@ function FakeWow.install(overrides)
     table.insert(state.menus, root)
     return root
   end }
+  state.settings = { categories = {}, controls = {}, opened = nil }
+  local function setting(kind)
+    return function(_, variable, varType, name, default, get, set)
+      return { kind = kind, variable = variable, varType = varType, name = name, default = default, get = get, set = set }
+    end
+  end
+  local function control(kind)
+    return function(category, s, options)
+      table.insert(state.settings.controls, { kind = kind, category = category, setting = s, options = options })
+    end
+  end
+  _G.Settings = {
+    VarType = { Boolean = "boolean", String = "string", Number = "number" },
+    RegisterVerticalLayoutCategory = function(name) return { name = name, GetID = function() return 77 end } end,
+    RegisterAddOnCategory = function(category) table.insert(state.settings.categories, category) end,
+    RegisterProxySetting = setting("proxy"),
+    CreateCheckbox = control("checkbox"),
+    CreateSlider = control("slider"),
+    CreateDropdown = control("dropdown"),
+    CreateSliderOptions = function(min, max, step)
+      return { min = min, max = max, step = step, SetLabelFormatter = function(self, _, fn) self.format = fn end }
+    end,
+    CreateControlTextContainer = function()
+      local data = {}
+      return { Add = function(_, value, label) table.insert(data, { value = value, label = label }) end,
+        GetData = function() return data end }
+    end,
+    OpenToCategory = function(id) state.settings.opened = id end,
+  }
+  _G.MinimalSliderWithSteppersMixin = { Label = { Right = 2 } }
+  if not overrides.noWorldMap then
+    _G.WorldMapFrame = widget()
+    _G.WorldMapFrame.ScrollContainer = widget()
+  else
+    _G.WorldMapFrame = nil
+  end
   _G.SlashCmdList = {}
   _G.WaystationDB = overrides.savedVariables
 

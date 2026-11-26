@@ -3,7 +3,8 @@ local _, ns = ...
 ---@class WSProfile
 ---@field minimap { hide: boolean, minimapPos: number }
 ---@field panel { relativePoint: string, x: number, y: number }
----@field pins { byKind: table<string, boolean>, onlyRelevant: boolean }
+---@field pins { enabled: boolean, byKind: table<string, boolean>, onlyRelevant: boolean, size: number, alpha: number }
+---@field mapSearch { enabled: boolean, corner: string }
 ---@field strip { enabled: boolean, host: string }
 ---@field waypoint { strategy: string }
 ---@field faction { includeNeutral: boolean, includeContested: boolean, includeHostile: boolean }
@@ -31,7 +32,8 @@ function SavedVariables.defaults()
     profile = {
       minimap = { hide = false, minimapPos = 220 },
       panel = { relativePoint = "CENTER", x = -130, y = 150 },
-      pins = { byKind = {}, onlyRelevant = true },
+      pins = { enabled = true, byKind = {}, onlyRelevant = true, size = 14, alpha = 1 },
+      mapSearch = { enabled = true, corner = "BOTTOMRIGHT" },
       strip = { enabled = true, host = "auto" },
       waypoint = { strategy = "auto" },
       faction = { includeNeutral = true, includeContested = true, includeHostile = false },

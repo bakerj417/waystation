@@ -18,14 +18,6 @@ PanelSearch.rows = nil
 PanelSearch.hits = {}
 
 ---@param hit WSSearchHit
----@return string
-local function hitText(hit)
-  local where = hit.distance and ns.L.DISTANCE:format(hit.distance) or ns.L.OTHER_CONTINENT
-  if not hit.need then return ns.L.PANEL_RESULT_SITE:format(hit.site.name, where) end
-  return ns.L.MENU_NEAREST:format(ns.UI.Navigate.label(hit.need, hit.site), hit.site.name, where)
-end
-
----@param hit WSSearchHit
 local function navigate(hit)
   ns.UI.Panel.navigate(hit.site, hit.need, hit.distance, nil)
 end
@@ -75,9 +67,8 @@ function PanelSearch.render(y, ctx)
   PanelRow.reset(rows)
   y = y + PanelSearch.BOX_HEIGHT + PanelSearch.GAP
   for _, hit in ipairs(PanelSearch.hits) do
-    local kind = hit.need and ns.Kinds.get(hit.need)
-    local icon = kind and kind.icon ~= 0 and kind.icon or nil
-    y = PanelRow.add(rows, y, { text = hitText(hit), icon = icon, onClick = function() navigate(hit) end })
+    local Navigate = ns.UI.Navigate
+    y = PanelRow.add(rows, y, { text = Navigate.hitText(hit), icon = Navigate.hitIcon(hit), onClick = function() navigate(hit) end })
   end
   if #PanelSearch.hits == 0 and text:find("%S") then
     y = PanelRow.add(rows, y, { text = ns.L.MENU_NO_RESULTS })

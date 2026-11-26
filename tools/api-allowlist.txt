@@ -42,6 +42,9 @@ UIParent
 GameTooltip
 IsShiftKeyDown
 GetCursorPosition
+WorldMapFrame
+Settings
+MinimalSliderWithSteppersMixin
 
 [extra-globals]
 LibStub
@@ -49,3 +52,4 @@ HBD_PINS_WORLDMAP_SHOW_CONTINENT
 HBD_PINS_WORLDMAP_SHOW_PARENT
 WOW_PROJECT_ID
 WOW_PROJECT_CAMELOT
+Settings

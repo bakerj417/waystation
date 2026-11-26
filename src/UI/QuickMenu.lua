@@ -70,6 +70,7 @@ function QuickMenu.build(root)
     root:CreateDivider()
     ns.UI.PinsMenu.build(root:CreateButton(ns.L.MENU_PINS), ctx)
   end
+  root:CreateButton(ns.L.MENU_OPTIONS, function() ns.UI.Options.open() end)
 end
 
 ---@param owner table? frame the menu belongs to; the cursor position is used when omitted

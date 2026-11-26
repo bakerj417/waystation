@@ -75,6 +75,19 @@ function MapPins.setEnabled(on)
   ns.events.fire("WS_PINS_CHANGED")
 end
 
+---@param size number pixels, clamped to the PinFrame limits
+function MapPins.setSize(size)
+  local PinFrame = ns.UI.PinFrame
+  MapPins.settings().size = math.max(PinFrame.MIN_SIZE, math.min(PinFrame.MAX_SIZE, math.floor(size + 0.5)))
+  ns.events.fire("WS_PINS_CHANGED")
+end
+
+---@param alpha number 0..1, clamped so pins never vanish completely
+function MapPins.setAlpha(alpha)
+  MapPins.settings().alpha = math.max(ns.UI.PinFrame.MIN_ALPHA, math.min(1, alpha))
+  ns.events.fire("WS_PINS_CHANGED")
+end
+
 ---@return boolean
 function MapPins.isEnabled()
   return MapPins.settings().enabled ~= false

@@ -15,6 +15,22 @@ function Navigate.label(need, site)
   return npc and ("%s (%s)"):format(kind.label, npc) or kind.label
 end
 
+---One line for a search hit: "<need> — <site>, <distance>" or "<site>, <distance>".
+---@param hit WSSearchHit
+---@return string
+function Navigate.hitText(hit)
+  local where = hit.distance and ns.L.DISTANCE:format(hit.distance) or ns.L.OTHER_CONTINENT
+  if not hit.need then return ns.L.PANEL_RESULT_SITE:format(hit.site.name, where) end
+  return ns.L.MENU_NEAREST:format(Navigate.label(hit.need, hit.site), hit.site.name, where)
+end
+
+---@param hit WSSearchHit
+---@return (string|integer)?
+function Navigate.hitIcon(hit)
+  local kind = hit.need and ns.Kinds.get(hit.need)
+  return kind and kind.icon ~= 0 and kind.icon or nil
+end
+
 ---@param site WSSite
 ---@param need WSNeed?
 ---@param distance number?

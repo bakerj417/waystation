@@ -15,6 +15,7 @@ embeds.xml
 Locale\enUS.lua
 Locale\enUS_Pins.lua
 Locale\enUS_Travel.lua
+Locale\enUS_Options.lua
 src\Core\Namespace.lua
 src\Data\Kinds.generated.lua
 src\Data\Requirements.generated.lua
@@ -48,6 +49,7 @@ src\Navigation\Handoff.lua
 src\UI\StatusLine.lua
 src\UI\Navigate.lua
 src\UI\QuickMenu.lua
+src\UI\PinToggles.lua
 src\UI\PanelRow.lua
 src\UI\PanelSearch.lua
 src\UI\PanelQuickButtons.lua
@@ -59,5 +61,8 @@ src\UI\MapPins.lua
 src\UI\PinsMenu.lua
 src\UI\SlashCommands.lua
 src\UI\PinsCommand.lua
+src\UI\MapSearchOverlay.lua
+src\UI\MapSearchButton.lua
+src\UI\Options.lua
 src\UI\Compartment.lua
 src\Core\Bootstrap.lua

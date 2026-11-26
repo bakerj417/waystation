@@ -17,6 +17,8 @@ Panel.REFRESH_EVENTS = { "ZONE_CHANGED", "ZONE_CHANGED_INDOORS", "ZONE_CHANGED_N
 Panel.frame = nil
 ---@type table?
 Panel.clearButton = nil
+---@type WSPinToggleButtons?
+Panel.pinToggles = nil
 
 ---@param frame table
 local function place(frame)
@@ -59,6 +61,7 @@ local function addChrome(frame)
     ns.print(ns.L.WAYPOINT_CLEARED)
   end)
   Panel.clearButton = clear
+  Panel.pinToggles = ns.UI.PinToggles.attach(frame, "BOTTOMLEFT", frame, Panel.PADDING, 8)
 end
 
 ---@return table

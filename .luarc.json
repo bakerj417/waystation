@@ -10,6 +10,9 @@
     "SLASH_WAYSTATION2",
     "SlashCmdList",
     "UiMapPoint",
+    "Settings",
+    "WorldMapFrame",
+    "MinimalSliderWithSteppersMixin",
     "HBD_PINS_WORLDMAP_SHOW_CONTINENT",
     "HBD_PINS_WORLDMAP_SHOW_PARENT",
     "Waystation_OnCompartmentClick"
