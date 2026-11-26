@@ -24,8 +24,6 @@ ns.L = {
 
   MENU_NEAREST = "%s — %s, %s",
   MENU_POSITION_UNAVAILABLE = "Position unavailable here",
-  MENU_NONE_KNOWN = "%s — no known location yet",
-  MENU_NONE_ALLOWED = "%s — none open to you",
   MENU_FIND = "Find…",
   MENU_ALL = "All stations",
   MENU_CLEAR = "Clear waypoint",
@@ -36,8 +34,6 @@ ns.L = {
   FIND_RESULTS = "Results for '%s':",
   FIND_ROW = "  %d. %s — %s%s",
   PANEL_QUICK = "%s · %s",
-  PANEL_NONE_KNOWN = "%s · not known yet",
-  PANEL_NONE_ALLOWED = "%s · none open to you",
   PANEL_RESULT_SITE = "%s, %s",
   PANEL_CLEAR = "Clear",
 

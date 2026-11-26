@@ -1,8 +1,9 @@
 local _, ns = ...
 
----A small floating search button (anvil with a magnifier) in a chosen corner of the world map.
----Clicking it opens the spotlight search. Attaches once the world map exists; never touches the
----map's own frames beyond parenting to it.
+---A small floating search button (anvil with a magnifier) on the world map. Click opens the
+---spotlight search; drag moves it. The spot is saved as an offset from the nearest corner of the
+---map canvas, so it stays put when the map is resized. Never touches the map's own frames beyond
+---parenting to it.
 ---@class WSMapSearchButton
 local MapSearchButton = {}
 ns.UI.MapSearchButton = MapSearchButton
@@ -18,7 +19,7 @@ MapSearchButton.button = nil
 ---@type table?
 MapSearchButton.anchor = nil
 
----@return { enabled: boolean, corner: string }
+---@return { enabled: boolean, corner: string, x: number?, y: number? }
 function MapSearchButton.settings()
   return ns.db.profile.mapSearch
 end
@@ -38,12 +39,29 @@ function MapSearchButton.place()
   local settings = MapSearchButton.settings()
   local corner = MapSearchButton.isCorner(settings.corner) and settings.corner or "BOTTOMRIGHT"
   local inset = MapSearchButton.INSET
-  local x = corner:find("LEFT") and inset or -inset
-  local y = corner:find("TOP") and -inset or inset
+  local x = settings.x or (corner:find("LEFT") and inset or -inset)
+  local y = settings.y or (corner:find("TOP") and -inset or inset)
   button:ClearAllPoints()
   button:SetPoint(corner, anchor, corner, x, y)
   button:SetShown(settings.enabled)
   if not settings.enabled then ns.UI.MapSearchOverlay.hide() end
+end
+
+---Saves the dragged spot as an offset from whichever canvas corner is closest to the button.
+---@param button table
+function MapSearchButton.saveDrag(button)
+  local anchor = MapSearchButton.anchor
+  if not anchor then return end
+  local left, right, top, bottom = button:GetLeft(), button:GetRight(), button:GetTop(), button:GetBottom()
+  local aLeft, aRight, aTop, aBottom = anchor:GetLeft(), anchor:GetRight(), anchor:GetTop(), anchor:GetBottom()
+  if not (left and right and top and bottom and aLeft and aRight and aTop and aBottom) then return end
+  local useLeft = (left + right) / 2 - aLeft < aRight - (left + right) / 2
+  local useTop = aTop - (top + bottom) / 2 < (top + bottom) / 2 - aBottom
+  local settings = MapSearchButton.settings()
+  settings.corner = (useTop and "TOP" or "BOTTOM") .. (useLeft and "LEFT" or "RIGHT")
+  settings.x = useLeft and left - aLeft or right - aRight
+  settings.y = useTop and top - aTop or bottom - aBottom
+  MapSearchButton.place()
 end
 
 ---@param host table
@@ -67,10 +85,19 @@ local function create(host)
   local highlight = button:CreateTexture(nil, "HIGHLIGHT")
   highlight:SetAllPoints(button)
   highlight:SetColorTexture(1, 1, 1, 0.2)
+  button:SetMovable(true)
+  button:SetClampedToScreen(true)
+  button:RegisterForDrag("LeftButton")
+  button:SetScript("OnDragStart", function(self) self:StartMoving() end)
+  button:SetScript("OnDragStop", function(self)
+    self:StopMovingOrSizing()
+    MapSearchButton.saveDrag(self)
+  end)
   button:SetScript("OnClick", function() ns.UI.MapSearchOverlay.toggle() end)
   button:SetScript("OnEnter", function(self)
     GameTooltip:SetOwner(self, "ANCHOR_LEFT")
     GameTooltip:AddLine(ns.L.MAP_SEARCH_TIP)
+    GameTooltip:AddLine(ns.L.MAP_SEARCH_DRAG, 0.5, 0.8, 1)
     GameTooltip:Show()
   end)
   button:SetScript("OnLeave", function() GameTooltip:Hide() end)
@@ -95,10 +122,12 @@ function MapSearchButton.setEnabled(enabled)
   MapSearchButton.place()
 end
 
+---Snaps the button back into a corner, dropping any dragged offset.
 ---@param corner string one of MapSearchButton.CORNERS
 function MapSearchButton.setCorner(corner)
   if not MapSearchButton.isCorner(corner) then return end
-  MapSearchButton.settings().corner = corner
+  local settings = MapSearchButton.settings()
+  settings.corner, settings.x, settings.y = corner, nil, nil
   MapSearchButton.place()
 end
 

@@ -49,6 +49,8 @@ function FakeWow.install(overrides)
     SetPoint = function(self, ...) self.point = { ... } end,
     GetLeft = function(self) return self.left end,
     GetTop = function(self) return self.top end,
+    GetRight = function(self) return self.right end,
+    GetBottom = function(self) return self.bottom end,
   }
   function widget()
     local object = { scripts = {}, events = {}, shown = true, enabled = true }
@@ -204,6 +206,16 @@ function FakeWow.fire(state, event, ...)
   for _, frame in ipairs(state.frames) do
     if frame.events[event] and frame.scripts.OnEvent then frame.scripts.OnEvent(frame, event, ...) end
   end
+end
+
+---@param node table
+---@param pattern string
+---@return table? the first direct child whose text matches
+function FakeWow.topMenuItem(node, pattern)
+  for _, child in ipairs(node.children or {}) do
+    if child.text and child.text:find(pattern) then return child end
+  end
+  return nil
 end
 
 ---@param node table

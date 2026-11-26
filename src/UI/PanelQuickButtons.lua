@@ -1,6 +1,7 @@
 local _, ns = ...
 
----The panel's quick buttons: one "nearest" button per need, under a header per profession.
+---The panel's quick buttons: one "nearest" button per need that has a reachable place, under a
+---header per profession. Needs with nowhere to go are left out.
 ---@class WSPanelQuickButtons
 local PanelQuickButtons = {}
 ns.UI.PanelQuickButtons = PanelQuickButtons
@@ -17,27 +18,6 @@ function PanelQuickButtons.attach(parent, inset, width)
   PanelQuickButtons.rows = ns.UI.PanelRow.newList(parent, inset, width)
 end
 
----@param need WSNeed
----@param ctx WSContext
----@return WSPanelRowSpec?
-local function buttonSpec(need, ctx)
-  local L = ns.L
-  local kind = ns.Kinds.get(need)
-  if not kind then return nil end
-  local icon = kind.icon ~= 0 and kind.icon or nil
-  local result = ns.Finder.nearest(need, ctx)
-  local site = result.site
-  if not site then
-    local template = result.reason == "none-allowed" and L.PANEL_NONE_ALLOWED or L.PANEL_NONE_KNOWN
-    return { text = template:format(kind.label), icon = icon }
-  end
-  local where = result.sameInstance and L.DISTANCE:format(result.distance or 0) or L.OTHER_CONTINENT
-  return {
-    text = L.PANEL_QUICK:format(kind.label, where), icon = icon,
-    onClick = function() ns.UI.Panel.navigate(site, need, result.distance, result.hubName) end,
-  }
-end
-
 ---@param y number distance of the first row below the panel's top edge
 ---@param ctx WSContext?
 ---@return number nextY
@@ -47,18 +27,26 @@ function PanelQuickButtons.render(y, ctx)
   local PanelRow = ns.UI.PanelRow
   PanelRow.reset(rows)
   if not ctx then return PanelRow.add(rows, y, { text = ns.L.MENU_POSITION_UNAVAILABLE }) end
-  local buttons = 0
+  local L, buttons = ns.L, 0
   for _, group in ipairs(ns.Finder.groups(ctx.skillLines)) do
+    local available = ns.UI.QuickMenu.availableRows(group, ctx)
     if buttons >= PanelQuickButtons.MAX_BUTTONS then break end
-    local title = ns.Kinds.professionName(group.skillLine) or tostring(group.skillLine)
-    y = PanelRow.add(rows, y, { text = title, header = true })
-    for _, need in ipairs(group.needs) do
-      local spec = buttons < PanelQuickButtons.MAX_BUTTONS and buttonSpec(need, ctx)
-      if spec then
-        y = PanelRow.add(rows, y, spec)
-        buttons = buttons + 1
-      end
+    if #available > 0 then
+      local title = ns.Kinds.professionName(group.skillLine) or tostring(group.skillLine)
+      y = PanelRow.add(rows, y, { text = title, header = true })
+    end
+    for _, row in ipairs(available) do
+      if buttons >= PanelQuickButtons.MAX_BUTTONS then break end
+      local result, need, kind = row.result, row.need, ns.Kinds.get(row.need)
+      local site = result.site --[[@as WSSite]]
+      local where = result.sameInstance and L.DISTANCE:format(result.distance or 0) or L.OTHER_CONTINENT
+      y = PanelRow.add(rows, y, {
+        text = L.PANEL_QUICK:format(row.label, where), icon = kind and kind.icon ~= 0 and kind.icon or nil,
+        onClick = function() ns.UI.Panel.navigate(site, need, result.distance, result.hubName) end,
+      })
+      buttons = buttons + 1
     end
   end
+  if buttons == 0 then y = PanelRow.add(rows, y, { text = L.MENU_NOTHING_NEARBY }) end
   return y
 end

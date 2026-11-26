@@ -61,6 +61,7 @@ src\UI\MapPins.lua
 src\UI\PinsMenu.lua
 src\UI\SlashCommands.lua
 src\UI\PinsCommand.lua
+src\UI\MapSearchResults.lua
 src\UI\MapSearchOverlay.lua
 src\UI\MapSearchButton.lua
 src\UI\Options.lua

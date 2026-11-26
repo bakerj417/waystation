@@ -24,7 +24,7 @@ describe("the whole addon in a fake client", function()
     assert.are.equal("ok", _G.WaystationDB.health.ok and "ok" or "failed")
   end)
 
-  it("opens the quick menu from /ws with groups for each profession", function()
+  it("opens the quick menu from /ws with groups for each profession, leaving out needs with nowhere to go", function()
     local state = boot()
     _G.SlashCmdList.WAYSTATION("")
     local menu = state.menus[#state.menus]
@@ -32,7 +32,8 @@ describe("the whole addon in a fake client", function()
     assert.is_truthy(FakeWow.findMenuItem(menu, "^Engineering$"))
     assert.is_truthy(FakeWow.findMenuItem(menu, "^Forge — Stormwind City"))
     assert.is_truthy(FakeWow.findMenuItem(menu, "^Mining Trainer — "))
-    assert.is_truthy(FakeWow.findMenuItem(menu, "^Anarchist's Workbench — no known location yet"))
+    assert.is_nil(FakeWow.topMenuItem(menu, "^Anarchist's Workbench"))
+    assert.is_nil(FakeWow.topMenuItem(menu, "^Black Forge"))
     assert.is_truthy(FakeWow.findMenuItem(menu, "^All stations$"))
   end)
 

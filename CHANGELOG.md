@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+- World-map search restyled as a Spotlight-style bar (large borderless field, highlighted row, Up/Down/Tab to move, Enter to go). The map button can be dragged anywhere and remembers its spot.
+- Quick menu and panel list only needs that have a reachable place; unknown or closed-off ones are left out.
 - Map pins: size and opacity settings; "Pins: on/off" and "Mine/All" quick buttons in the panel and the world-map search.
 - World-map search: an anvil search button in a chosen corner of the world map opens a spotlight search over the map (can be switched off).
 - Settings page under Settings → AddOns → Waystation, `/ws options`, and "Options…" in the quick menu.

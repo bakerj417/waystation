@@ -63,7 +63,7 @@ local function addMapSearchControls(category)
     local container = Settings.CreateControlTextContainer()
     for _, corner in ipairs(Button.CORNERS) do container:Add(corner, L["CORNER_" .. corner]) end
     return container:GetData()
-  end, nil)
+  end, L.OPT_MAP_SEARCH_CORNER_TIP)
 end
 
 function Options.register()

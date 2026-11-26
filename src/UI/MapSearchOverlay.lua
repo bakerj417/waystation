@@ -1,26 +1,33 @@
 local _, ns = ...
 
----Spotlight-style search over the world map: one wide search box, the closest matches live as you
----type, Enter goes to the first, Escape closes. Pin toggles sit underneath.
+---Spotlight-style search over the world map: a wide, borderless search field with a magnifier,
+---live results under a hairline, and a quiet footer with the pin toggles and key hints.
+---Up/Down or Tab move the highlight, Enter goes there, Escape closes.
 ---@class WSMapSearchOverlay
 local MapSearchOverlay = {}
 ns.UI.MapSearchOverlay = MapSearchOverlay
 
-MapSearchOverlay.WIDTH = 360
-MapSearchOverlay.PADDING = 10
-MapSearchOverlay.BOX_HEIGHT = 24
-MapSearchOverlay.GAP = 6
-MapSearchOverlay.TOP_OFFSET = 60
-MapSearchOverlay.RESULTS = 8
+MapSearchOverlay.WIDTH = 520
+MapSearchOverlay.PADDING = 8
+MapSearchOverlay.BOX_HEIGHT = 40
+MapSearchOverlay.FONT, MapSearchOverlay.FONT_SIZE = "Fonts\\FRIZQT__.TTF", 18
+MapSearchOverlay.FOOTER_HEIGHT = 24
+MapSearchOverlay.TOP_OFFSET = 70
+MapSearchOverlay.BACKGROUND = { 0.09, 0.09, 0.10, 0.95 }
+MapSearchOverlay.EDGE = { 0.32, 0.32, 0.34, 1 }
+MapSearchOverlay.BACKDROP = {
+  bgFile = "Interface\\Buttons\\WHITE8X8",
+  edgeFile = "Interface\\Tooltips\\UI-Tooltip-Border",
+  edgeSize = 12,
+  insets = { left = 3, right = 3, top = 3, bottom = 3 },
+}
 
 ---@type table?
 MapSearchOverlay.frame = nil
 ---@type table?
 MapSearchOverlay.box = nil
----@type WSPanelRowList?
-MapSearchOverlay.rows = nil
----@type WSSearchHit[]
-MapSearchOverlay.hits = {}
+---@type table?
+MapSearchOverlay.divider = nil
 ---@type WSPinToggleButtons?
 MapSearchOverlay.pinToggles = nil
 
@@ -31,54 +38,62 @@ local function navigate(hit)
 end
 
 function MapSearchOverlay.render()
-  local frame, box, rows = MapSearchOverlay.frame, MapSearchOverlay.box, MapSearchOverlay.rows
-  if not frame or not box or not rows then return end
-  local PanelRow, Navigate, P = ns.UI.PanelRow, ns.UI.Navigate, MapSearchOverlay
+  local frame, box = MapSearchOverlay.frame, MapSearchOverlay.box
+  if not frame or not box then return end
+  local P, Results = MapSearchOverlay, ns.UI.MapSearchResults
   local text = box:GetText()
-  P.hits = text:find("%S") and ns.Finder.search(text, ns.Finder.context(), P.RESULTS) or {}
-  PanelRow.reset(rows)
-  local y = P.PADDING + P.BOX_HEIGHT + P.GAP
-  for _, hit in ipairs(P.hits) do
-    y = PanelRow.add(rows, y, { text = Navigate.hitText(hit), icon = Navigate.hitIcon(hit), onClick = function() navigate(hit) end })
-  end
-  if #P.hits == 0 and text:find("%S") then y = PanelRow.add(rows, y, { text = ns.L.MENU_NO_RESULTS }) end
-  if rows.used > 0 then y = y + P.GAP end
-  frame:SetHeight(y + ns.UI.PinToggles.HEIGHT + P.PADDING)
-end
-
----@param frame table
-local function addBackground(frame)
-  local border = frame:CreateTexture(nil, "BACKGROUND", nil, -1)
-  border:SetPoint("TOPLEFT", frame, "TOPLEFT", -1, 1)
-  border:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", 1, -1)
-  border:SetColorTexture(0.55, 0.45, 0.2, 1)
-  local background = frame:CreateTexture(nil, "BACKGROUND")
-  background:SetAllPoints(frame)
-  background:SetColorTexture(0.04, 0.04, 0.04, 0.94)
+  local hits = text:find("%S") and ns.Finder.search(text, ns.Finder.context(), Results.MAX) or {}
+  local top = P.PADDING + P.BOX_HEIGHT
+  local y = Results.render(hits, text, top + P.PADDING / 2)
+  local hasRows = Results.used > 0
+  P.divider:SetShown(hasRows)
+  frame:SetHeight((hasRows and y + P.PADDING / 2 or top) + P.FOOTER_HEIGHT + P.PADDING / 2)
 end
 
 ---@param frame table
 ---@param width number
 ---@return table box
-local function addBox(frame, width)
+local function addSearchField(frame, width)
   local P = MapSearchOverlay
-  local box = CreateFrame("EditBox", nil, frame, "InputBoxTemplate")
-  box:SetSize(width - P.GAP, P.BOX_HEIGHT)
-  box:SetPoint("TOPLEFT", frame, "TOPLEFT", P.PADDING + P.GAP, -P.PADDING)
+  local magnifier = frame:CreateTexture(nil, "ARTWORK")
+  magnifier:SetSize(20, 20)
+  magnifier:SetPoint("TOPLEFT", frame, "TOPLEFT", P.PADDING + 10, -(P.PADDING + (P.BOX_HEIGHT - 20) / 2))
+  magnifier:SetTexture(ns.UI.MapSearchButton.MAGNIFIER)
+  magnifier:SetVertexColor(0.75, 0.75, 0.75)
+  local box = CreateFrame("EditBox", nil, frame)
+  box:SetSize(width - 44, P.BOX_HEIGHT)
+  box:SetPoint("TOPLEFT", frame, "TOPLEFT", P.PADDING + 40, -P.PADDING)
+  box:SetFont(P.FONT, P.FONT_SIZE, "")
+  box:SetTextColor(1, 1, 1)
   box:SetAutoFocus(false)
-  local hint = box:CreateFontString(nil, "OVERLAY", "GameFontDisable")
-  hint:SetPoint("LEFT", box, "LEFT", 2, 0)
-  hint:SetText(ns.L.FIND_PROMPT)
+  local hint = box:CreateFontString(nil, "OVERLAY")
+  hint:SetFont(P.FONT, P.FONT_SIZE, "")
+  hint:SetTextColor(0.45, 0.45, 0.47)
+  hint:SetPoint("LEFT", box, "LEFT", 0, 0)
+  hint:SetText(ns.L.MAP_SEARCH_PROMPT)
+  local Results = ns.UI.MapSearchResults
   box:SetScript("OnTextChanged", function(self)
     hint:SetShown(self:GetText() == "")
     MapSearchOverlay.render()
   end)
+  box:SetScript("OnArrowPressed", function(_, key)
+    if key == "DOWN" then Results.move(1) elseif key == "UP" then Results.move(-1) end
+  end)
+  box:SetScript("OnTabPressed", function() Results.move(IsShiftKeyDown() and -1 or 1) end)
   box:SetScript("OnEnterPressed", function()
-    local first = MapSearchOverlay.hits[1]
-    if first then navigate(first) else MapSearchOverlay.hide() end
+    if #Results.hits > 0 then Results.choose() else MapSearchOverlay.hide() end
   end)
   box:SetScript("OnEscapePressed", MapSearchOverlay.hide)
   return box
+end
+
+---@param frame table
+local function addFooter(frame)
+  local P = MapSearchOverlay
+  P.pinToggles = ns.UI.PinToggles.attach(frame, "BOTTOMLEFT", frame, P.PADDING + 6, P.PADDING / 2 + 2, true)
+  local keys = frame:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
+  keys:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -(P.PADDING + 8), P.PADDING / 2 + 7)
+  keys:SetText(ns.L.MAP_SEARCH_KEYS)
 end
 
 ---@param host table the world map frame the overlay floats over
@@ -86,15 +101,23 @@ end
 local function create(host, anchor)
   local P = MapSearchOverlay
   local width = P.WIDTH - 2 * P.PADDING
-  local frame = CreateFrame("Frame", nil, host)
+  local frame = CreateFrame("Frame", nil, host, "BackdropTemplate")
   frame:SetFrameStrata("FULLSCREEN_DIALOG")
   frame:SetWidth(P.WIDTH)
   frame:SetPoint("TOP", anchor, "TOP", 0, -P.TOP_OFFSET)
   frame:EnableMouse(true)
-  addBackground(frame)
-  P.box = addBox(frame, width)
-  P.rows = ns.UI.PanelRow.newList(frame, P.PADDING, width)
-  P.pinToggles = ns.UI.PinToggles.attach(frame, "BOTTOMLEFT", frame, P.PADDING, P.PADDING)
+  frame:SetBackdrop(P.BACKDROP)
+  frame:SetBackdropColor(P.BACKGROUND[1], P.BACKGROUND[2], P.BACKGROUND[3], P.BACKGROUND[4])
+  frame:SetBackdropBorderColor(P.EDGE[1], P.EDGE[2], P.EDGE[3], P.EDGE[4])
+  P.box = addSearchField(frame, width)
+  local divider = frame:CreateTexture(nil, "ARTWORK")
+  divider:SetHeight(1)
+  divider:SetPoint("TOPLEFT", frame, "TOPLEFT", P.PADDING, -(P.PADDING + P.BOX_HEIGHT))
+  divider:SetPoint("TOPRIGHT", frame, "TOPRIGHT", -P.PADDING, -(P.PADDING + P.BOX_HEIGHT))
+  divider:SetColorTexture(1, 1, 1, 0.08)
+  P.divider = divider
+  ns.UI.MapSearchResults.attach(frame, P.PADDING, width, navigate)
+  addFooter(frame)
   frame:Hide()
   P.frame = frame
 end
@@ -105,7 +128,7 @@ function MapSearchOverlay.attach(host, anchor)
   if not MapSearchOverlay.frame then create(host, anchor) end
 end
 
----Shows the overlay with an empty, focused search box.
+---Shows the overlay with an empty, focused search field.
 function MapSearchOverlay.open()
   local frame, box = MapSearchOverlay.frame, MapSearchOverlay.box
   if not frame or not box then return end

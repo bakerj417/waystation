@@ -1,7 +1,7 @@
 local _, ns = ...
 
----The two-click menu (PLAN §8.1): one titled group per profession with a "nearest" row per need,
----then Find…, All stations, Clear waypoint and Pins.
+---The two-click menu (PLAN §8.1): one titled group per profession with the nearest place for each
+---need that has one, then Find…, All stations, Clear waypoint, Pins and Options.
 ---@class WSQuickMenu
 local QuickMenu = {}
 ns.UI.QuickMenu = QuickMenu
@@ -12,21 +12,45 @@ local function whereText(result)
   return result.sameInstance and ns.L.DISTANCE:format(result.distance or 0) or ns.L.OTHER_CONTINENT
 end
 
----@param root table menu description
----@param need WSNeed
+---@class WSQuickRow
+---@field need WSNeed
+---@field label string
+---@field result WSNearestResult
+
+---Needs of one profession that have a reachable place; needs with none are left out.
+---@param group { skillLine: integer, needs: WSNeed[] }
 ---@param ctx WSContext
-local function addNeedRow(root, need, ctx)
-  local kind = ns.Kinds.get(need)
-  if not kind then return end
-  local result = ns.Finder.nearest(need, ctx)
-  if result.site then
-    local site = result.site
-    local text = ns.L.MENU_NEAREST:format(kind.label, site.name, whereText(result))
-    root:CreateButton(text, function() ns.UI.Navigate.go(site, need, result.distance, result.hubName) end)
-  else
-    local template = result.reason == "none-allowed" and ns.L.MENU_NONE_ALLOWED or ns.L.MENU_NONE_KNOWN
-    root:CreateButton(template:format(kind.label)):SetEnabled(false)
+---@return WSQuickRow[]
+function QuickMenu.availableRows(group, ctx)
+  local rows = {}
+  for _, need in ipairs(group.needs) do
+    local kind = ns.Kinds.get(need)
+    local result = kind and ns.Finder.nearest(need, ctx)
+    if kind and result and result.site then
+      rows[#rows + 1] = { need = need, label = kind.label, result = result }
+    end
   end
+  return rows
+end
+
+---@param root table menu description
+---@param ctx WSContext
+local function addProfessions(root, ctx)
+  local any = false
+  for _, group in ipairs(ns.Finder.groups(ctx.skillLines)) do
+    local rows = QuickMenu.availableRows(group, ctx)
+    if #rows > 0 then
+      any = true
+      root:CreateTitle(ns.Kinds.professionName(group.skillLine) or tostring(group.skillLine))
+      for _, row in ipairs(rows) do
+        local result, need = row.result, row.need
+        local site = result.site --[[@as WSSite]]
+        local text = ns.L.MENU_NEAREST:format(row.label, site.name, whereText(result))
+        root:CreateButton(text, function() ns.UI.Navigate.go(site, need, result.distance, result.hubName) end)
+      end
+    end
+  end
+  if not any then root:CreateButton(ns.L.MENU_NOTHING_NEARBY):SetEnabled(false) end
 end
 
 ---@param root table
@@ -54,10 +78,7 @@ function QuickMenu.build(root)
   if not ctx then
     root:CreateButton(ns.L.MENU_POSITION_UNAVAILABLE):SetEnabled(false)
   else
-    for _, group in ipairs(ns.Finder.groups(ctx.skillLines)) do
-      root:CreateTitle(ns.Kinds.professionName(group.skillLine) or tostring(group.skillLine))
-      for _, need in ipairs(group.needs) do addNeedRow(root, need, ctx) end
-    end
+    addProfessions(root, ctx)
   end
   root:CreateDivider()
   root:CreateButton(ns.L.MENU_FIND, function() ns.UI.Panel.openSearch() end)

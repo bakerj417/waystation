@@ -78,23 +78,30 @@ describe("the panel", function()
     assert.is_true(ns.UI.Panel.frame.height > ns.UI.Panel.HEADER_HEIGHT + ns.UI.Panel.FOOTER_HEIGHT)
   end)
 
-  it("dims a need with no known location and ignores clicks on it", function()
-    local state, ns = boot()
+  it("leaves out needs with no known or allowed place", function()
+    local _, ns = boot()
     ns.UI.Panel.toggle()
-    local row = findRow(ns.UI.PanelQuickButtons.rows, "^Anarchist's Workbench · not known yet$")
-    assert.is_false(row.enabled)
-    assert.is_false(row.button.enabled)
-    row.button.scripts.OnClick(row.button)
-    assert.is_nil(state.waypoint)
+    local rows = ns.UI.PanelQuickButtons.rows
+    assert.is_nil(findRow(rows, "^Anarchist's Workbench"))
+    assert.is_nil(findRow(rows, "^Black Forge"))
+    for i = 1, rows.used do
+      local row = rows.rows[i]
+      assert.is_true(row.enabled or row.label.text == "Mining" or row.label.text == "Engineering")
+    end
   end)
 
-  it("says 'none open to you' when the faction settings exclude every site", function()
-    local _, ns = boot({ faction = "Horde", professions = { { index = 1, name = "Blacksmithing", skillLine = 164 } } })
+  it("shows one line when the faction settings exclude every site", function()
+    local state, ns = boot()
     local nearest = ns.Finder.nearest
     ns.Finder.nearest = function() return { sameInstance = false, reason = "none-allowed" } end
     ns.UI.Panel.toggle()
+    _G.SlashCmdList.WAYSTATION("")
     ns.Finder.nearest = nearest
-    assert.is_truthy(findRow(ns.UI.PanelQuickButtons.rows, "^Anvil · none open to you$"))
+    local rows = ns.UI.PanelQuickButtons.rows
+    assert.are.equal(1, rows.used)
+    assert.are.equal("Nothing known for your professions yet", rows.rows[1].label.text)
+    assert.is_nil(FakeWow.topMenuItem(state.menus[#state.menus], "^Mining$"))
+    assert.is_truthy(FakeWow.topMenuItem(state.menus[#state.menus], "^Nothing known for your professions yet$"))
   end)
 
   it("caps the quick buttons", function()
