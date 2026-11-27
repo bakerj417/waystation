@@ -6,7 +6,7 @@ local _, ns = ...
 local MinimapButton = {}
 ns.UI.MinimapButton = MinimapButton
 
-MinimapButton.ICON = "Interface\\Icons\\Trade_BlackSmithing"
+MinimapButton.ICON = "Interface\\AddOns\\Waystation\\Media\\Icon"
 
 ---@param owner table?
 ---@param button string?

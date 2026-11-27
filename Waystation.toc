@@ -4,7 +4,7 @@
 ## Author: Baker Software Solutions
 ## Version: @project-version@
 ## SavedVariables: WaystationDB
-## IconTexture: Interface\Icons\Trade_BlackSmithing
+## IconTexture: Interface\AddOns\Waystation\Media\Icon
 ## AddonCompartmentFunc: Waystation_OnCompartmentClick
 ## OptionalDeps: TomTom, LibDataBroker-1.1, LibDBIcon-1.0
 ## X-License: GPL-3.0-or-later

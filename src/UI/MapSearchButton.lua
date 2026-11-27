@@ -1,6 +1,6 @@
 local _, ns = ...
 
----A small floating search button (anvil with a magnifier) on the world map. Click opens the
+---A small floating search button (the Waystation icon with a magnifier) on the world map. Click opens the
 ---spotlight search; drag moves it. The spot is saved as an offset from the nearest corner of the
 ---map canvas, so it stays put when the map is resized. Never touches the map's own frames beyond
 ---parenting to it.
@@ -11,7 +11,6 @@ ns.UI.MapSearchButton = MapSearchButton
 MapSearchButton.SIZE = 30
 MapSearchButton.INSET = 12
 MapSearchButton.CORNERS = { "TOPLEFT", "TOPRIGHT", "BOTTOMLEFT", "BOTTOMRIGHT" }
-MapSearchButton.ANVIL = "Interface\\Icons\\Trade_BlackSmithing"
 MapSearchButton.MAGNIFIER = "Interface\\Common\\UI-Searchbox-Icon"
 
 ---@type table?
@@ -75,9 +74,9 @@ local function create(host)
   ring:SetPoint("TOPLEFT", button, "TOPLEFT", -2, 2)
   ring:SetPoint("BOTTOMRIGHT", button, "BOTTOMRIGHT", 2, -2)
   ring:SetColorTexture(0.55, 0.45, 0.2, 0.9)
-  local anvil = button:CreateTexture(nil, "ARTWORK")
-  anvil:SetAllPoints(button)
-  anvil:SetTexture(MapSearchButton.ANVIL)
+  local icon = button:CreateTexture(nil, "ARTWORK")
+  icon:SetAllPoints(button)
+  icon:SetTexture(ns.UI.MinimapButton.ICON)
   local magnifier = button:CreateTexture(nil, "OVERLAY")
   magnifier:SetSize(size * 0.55, size * 0.55)
   magnifier:SetPoint("BOTTOMRIGHT", button, "BOTTOMRIGHT", 3, -3)

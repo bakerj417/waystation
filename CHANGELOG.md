@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- New icon: a gold map pin with an anvil inside (`Media/Icon.tga`, drawn by `tools/art/make_icon.py`), used for the addon list, compartment, minimap button and world-map search button. The map search footer shows key hints only while typing, and closing the map closes the search.
 - Search finds the closest vendor selling a profession tool (Blacksmith Hammer, Mining Pick, Skinning Knife, Flint and Tinder), by item name or any word of it. Tool vendors are search-only, never map pins.
 - World-map search restyled as a Spotlight-style bar (large borderless field, highlighted row, Up/Down/Tab to move, Enter to go). The map button can be dragged anywhere and remembers its spot.
 - Quick menu and panel list only needs that have a reachable place; unknown or closed-off ones are left out.
