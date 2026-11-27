@@ -2,7 +2,8 @@ local _, ns = ...
 
 ---Spotlight-style search over the world map: a wide, borderless search field with a magnifier,
 ---live results under a hairline, and a quiet footer with the pin toggles and key hints.
----Up/Down or Tab move the highlight, Enter goes there, Escape closes.
+---Up/Down or Tab move the highlight, Enter goes there, Escape closes. Closing the map closes it too,
+---so it never comes back open by itself.
 ---@class WSMapSearchOverlay
 local MapSearchOverlay = {}
 ns.UI.MapSearchOverlay = MapSearchOverlay
@@ -28,6 +29,8 @@ MapSearchOverlay.frame = nil
 MapSearchOverlay.box = nil
 ---@type table?
 MapSearchOverlay.divider = nil
+---@type table?
+MapSearchOverlay.keys = nil
 ---@type WSPinToggleButtons?
 MapSearchOverlay.pinToggles = nil
 
@@ -84,7 +87,17 @@ local function addSearchField(frame, width)
     if #Results.hits > 0 then Results.choose() else MapSearchOverlay.hide() end
   end)
   box:SetScript("OnEscapePressed", MapSearchOverlay.hide)
+  box:SetScript("OnEditFocusGained", function() MapSearchOverlay.showKeyHint(true) end)
+  box:SetScript("OnEditFocusLost", function() MapSearchOverlay.showKeyHint(false) end)
   return box
+end
+
+---The keys only work while typing, so the footer names them then, and otherwise says how to
+---get back in or close.
+---@param typing boolean
+function MapSearchOverlay.showKeyHint(typing)
+  local keys = MapSearchOverlay.keys
+  if keys then keys:SetText(typing and ns.L.MAP_SEARCH_KEYS or ns.L.MAP_SEARCH_UNFOCUSED) end
 end
 
 ---@param frame table
@@ -93,7 +106,8 @@ local function addFooter(frame)
   P.pinToggles = ns.UI.PinToggles.attach(frame, "BOTTOMLEFT", frame, P.PADDING + 6, P.PADDING / 2 + 2, true)
   local keys = frame:CreateFontString(nil, "OVERLAY", "GameFontDisableSmall")
   keys:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -(P.PADDING + 8), P.PADDING / 2 + 7)
-  keys:SetText(ns.L.MAP_SEARCH_KEYS)
+  P.keys = keys
+  P.showKeyHint(false)
 end
 
 ---@param host table the world map frame the overlay floats over
@@ -118,6 +132,8 @@ local function create(host, anchor)
   P.divider = divider
   ns.UI.MapSearchResults.attach(frame, P.PADDING, width, navigate)
   addFooter(frame)
+  frame:SetScript("OnMouseDown", function() P.box:SetFocus() end)
+  frame:SetScript("OnHide", MapSearchOverlay.hide)
   frame:Hide()
   P.frame = frame
 end

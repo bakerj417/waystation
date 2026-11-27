@@ -37,8 +37,12 @@ function FakeWow.install(overrides)
     Hide = function(self) setShown(self, false) end,
     SetShown = function(self, shown) setShown(self, shown and true or false) end,
     IsShown = function(self) return self.shown end,
-    SetFocus = function(self) self.focused = true end,
-    ClearFocus = function(self) self.focused = false end,
+    SetFocus = function(self)
+      if not self.focused then self.focused = true run(self, "OnEditFocusGained") end
+    end,
+    ClearFocus = function(self)
+      if self.focused then self.focused = false run(self, "OnEditFocusLost") end
+    end,
     HasFocus = function(self) return self.focused == true end,
     SetEnabled = function(self, enabled) self.enabled = enabled end,
     IsEnabled = function(self) return self.enabled end,

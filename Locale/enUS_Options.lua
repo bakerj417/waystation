@@ -10,6 +10,7 @@ L.PINS_TIP_SCOPE = "Pins for my professions only, or for every profession"
 
 L.MAP_SEARCH_PROMPT = "Search stations, trainers, vendors, towns"
 L.MAP_SEARCH_KEYS = "Up/Down select  ·  Enter go  ·  Esc close"
+L.MAP_SEARCH_UNFOCUSED = "Click here to type  ·  click the map button to close"
 L.MAP_SEARCH_TIP = "Waystation: search stations, trainers and vendors"
 
 L.OPT_PINS_SHOWN = "Show map pins"
