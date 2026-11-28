@@ -63,5 +63,6 @@ Ready to upload from `docs/listing/screenshots/` (cropped so no character names 
 | 4 | 03-panel.png | The search panel: your professions at a glance, with buttons to turn pins on or off. |
 | 5 | 05-map-search.png | The map search button opens a search box on the map. Click the button again to close it. |
 | 6 | 02-button-tooltip.png | The minimap button: click for nearest places, right-click to search, middle-click to hide. |
+| 7 | 07-settings.png | Pick TomTom or the built-in waypoint, and set how results and map pins look. |
 
-Still worth adding later: a close-up of the waypoint arrow at an anvil, and the settings page.
+Still worth adding later: a close-up of the waypoint arrow at an anvil.
