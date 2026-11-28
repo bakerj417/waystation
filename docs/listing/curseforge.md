@@ -53,13 +53,15 @@ Waystation only shows information and sets waypoints — it never automates game
 ```
 
 ## Screenshots (in this order)
-| # | Shows | Caption |
-|---|---|---|
-| 1 | Quick menu open from the minimap button, in a capital city | Nearest stations, trainers and vendors for your professions — one click to go. |
-| 2 | Search panel with "leatherworking" or "hammer" typed | Search anything: stations, trainers, vendors, towns and tools. |
-| 3 | World map with pins in a city | Map pins for your professions, sized and faded the way you like. |
-| 4 | World map Spotlight search with results | Spotlight-style search right on the world map. |
-| 5 | Waypoint/arrow pointing to an anvil, close up in the world | Follow the arrow — TomTom or the built-in waypoint. |
-| 6 | Settings page | Every feature can be switched off. |
+Ready to upload from `docs/listing/screenshots/` (cropped so no character names show).
 
-Screenshots must show your character and realm names hidden or blurred.
+| # | File | Caption |
+|---|---|---|
+| 1 | 01-nearest-menu.png | Nearest stations, trainers and vendors for every profession you have, closest first. One click sets a waypoint. |
+| 2 | 06-map-results.png | Search right on the world map: type a few letters and pick a result. |
+| 3 | 04-panel-search.png | Search stations, trainers, vendors, towns, tools and recipe reagents. |
+| 4 | 03-panel.png | The search panel: your professions at a glance, with buttons to turn pins on or off. |
+| 5 | 05-map-search.png | The map search button opens a search box on the map. Click the button again to close it. |
+| 6 | 02-button-tooltip.png | The minimap button: click for nearest places, right-click to search, middle-click to hide. |
+
+Still worth adding later: a close-up of the waypoint arrow at an anvil, and the settings page.
