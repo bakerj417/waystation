@@ -114,6 +114,8 @@ function Options.register()
   if Options.category or not Settings or not Settings.RegisterVerticalLayoutCategory then return end
   local category = Settings.RegisterVerticalLayoutCategory(ns.L.ADDON)
   addWaypointControl(category)
+  checkbox(category, "MinimapButton", ns.L.OPT_MINIMAP, ns.UI.MinimapButton.isShown, ns.UI.MinimapButton.setShown,
+    ns.L.OPT_MINIMAP_TIP)
   addResultControls(category)
   addPinControls(category)
   addMapSearchControls(category)

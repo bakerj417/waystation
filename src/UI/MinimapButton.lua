@@ -8,10 +8,15 @@ ns.UI.MinimapButton = MinimapButton
 
 MinimapButton.ICON = "Interface\\AddOns\\Waystation\\Media\\Icon"
 
----@param owner table?
+---@param owner table? the minimap button; nil from the addon compartment
 ---@param button string?
 function MinimapButton.click(owner, button)
-  if IsShiftKeyDown() then
+  if button == "MiddleButton" then
+    if owner then
+      MinimapButton.setShown(false)
+      ns.print(ns.L.MINIMAP_HIDDEN)
+    end
+  elseif IsShiftKeyDown() then
     ns.Compat.SelfCheck.run()
     ns.UI.StatusLine.show()
   elseif button == "RightButton" then
@@ -32,6 +37,20 @@ function MinimapButton.tooltip(tooltip)
   tooltip:AddLine(L.TOOLTIP_HINT_LEFT, 0.5, 0.8, 1)
   tooltip:AddLine(L.TOOLTIP_HINT_RIGHT, 0.5, 0.8, 1)
   tooltip:AddLine(L.TOOLTIP_HINT_SHIFT, 0.5, 0.8, 1)
+  tooltip:AddLine(L.TOOLTIP_HINT_MIDDLE, 0.5, 0.8, 1)
+end
+
+---@param shown boolean
+function MinimapButton.setShown(shown)
+  ns.db.profile.minimap.hide = not shown
+  local icon = LibStub("LibDBIcon-1.0", true)
+  if not icon or not icon:IsRegistered(ns.name) then return end
+  if shown then icon:Show(ns.name) else icon:Hide(ns.name) end
+end
+
+---@return boolean
+function MinimapButton.isShown()
+  return not ns.db.profile.minimap.hide
 end
 
 function MinimapButton.register()

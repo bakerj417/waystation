@@ -27,6 +27,7 @@ Waystation only shows information and sets waypoints. It never automates gamepla
 | `/ws pins on` / `off` | Show or hide map pins |
 | `/ws options` | Open the settings page |
 | `/ws clear` | Clear the waypoint |
+| `/ws minimap` | Show the minimap button again (middle-click it to hide) |
 | `/ws check` | Run the health check |
 | `/ws report` | Get a link to report a problem, with your versions already filled in |
 

@@ -38,6 +38,9 @@ ns.L = {
   TOOLTIP_HINT_LEFT = "Left-click: nearest stations",
   TOOLTIP_HINT_RIGHT = "Right-click: search and quick buttons",
   TOOLTIP_HINT_SHIFT = "Shift-click: self-check",
+  TOOLTIP_HINT_MIDDLE = "Middle-click: hide this button",
+  MINIMAP_HIDDEN = "minimap button hidden. Bring it back with /ws minimap or in Settings → AddOns → Waystation.",
+  MINIMAP_SHOWN = "minimap button shown.",
   TOOLTIP_PROFESSIONS = "Professions: %s",
   TOOLTIP_NO_PROFESSIONS = "No professions",
 }

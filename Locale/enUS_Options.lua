@@ -39,6 +39,8 @@ L.REPORT_WHERE = "map %s, instance %d, %.0f, %.0f"
 L.REPORT_NO_POSITION = "no position available"
 L.REPORT_NO_PROFESSIONS = "none"
 
+L.OPT_MINIMAP = "Minimap button"
+L.OPT_MINIMAP_TIP = "Show Waystation's minimap button (when a minimap-button library is loaded). Middle-click the button to hide it."
 L.OPT_WAYPOINT = "Waypoint"
 L.OPT_WAYPOINT_TOMTOM = "TomTom arrow (when installed)"
 L.OPT_WAYPOINT_NATIVE = "Built-in map pin"
