@@ -15,7 +15,7 @@ end
 local function findRow(list, pattern)
   for i = 1, list.used do
     local row = list.rows[i]
-    if row.label.text:find(pattern) then return row end
+    if FakeWow.plain(row.label.text):find(pattern) then return row end
   end
   return nil
 end
@@ -68,8 +68,8 @@ describe("the panel", function()
     local mining, engineering = findRow(rows, "^Mining$"), findRow(rows, "^Engineering$")
     assert.is_false(mining.enabled)
     assert.is_truthy(engineering)
-    assert.is_truthy(findRow(rows, "^Mining Trainer · %d+ yd$"))
-    local forge = findRow(rows, "^Forge · %d+ yd$")
+    assert.is_truthy(findRow(rows, "^%d+ yd  ·  Mining Trainer"))
+    local forge = findRow(rows, "^%d+ yd  ·  Forge — ")
     assert.is_true(forge.enabled)
     assert.is_truthy(forge.icon.texture)
     forge.button.scripts.OnClick(forge.button)
@@ -124,8 +124,8 @@ describe("the panel", function()
     assert.are.equal(0, rows.used)
     box:SetText("booty")
     assert.is_true(rows.used > 0 and rows.used <= ns.UI.PanelSearch.RESULTS)
-    assert.is_truthy(findRow(rows, "^Booty Bay.*, %d+ yd$"))
-    assert.is_truthy(findRow(ns.UI.PanelQuickButtons.rows, "^Forge · "))
+    assert.is_truthy(findRow(rows, "^%d+ yd  ·  .*Booty Bay"))
+    assert.is_truthy(findRow(ns.UI.PanelQuickButtons.rows, "  ·  Forge — "))
     box.scripts.OnEnterPressed(box)
     assert.is_truthy(state.waypoint)
     assert.is_truthy(printedMatching(state, "Booty Bay"))
@@ -139,7 +139,7 @@ describe("the panel", function()
     local state, ns = boot()
     ns.UI.Panel.toggle()
     ns.UI.PanelSearch.box:SetText("anvil stormwind")
-    local row = findRow(ns.UI.PanelSearch.rows, "^Anvil — Stormwind City.*, %d+ yd$")
+    local row = findRow(ns.UI.PanelSearch.rows, "^%d+ yd  ·  Anvil — Stormwind City")
     row.button.scripts.OnClick(row.button)
     assert.are.equal(1453, state.waypoint.uiMapID)
   end)

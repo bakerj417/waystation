@@ -128,3 +128,7 @@ function Panel.openSearch()
   Panel.frame:Show()
   ns.UI.PanelSearch.focus()
 end
+
+ns.events.on("WS_RESULTS_CHANGED", Panel, function()
+  if Panel.isShown() then Panel.refresh() end
+end)

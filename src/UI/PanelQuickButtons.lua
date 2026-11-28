@@ -39,9 +39,9 @@ function PanelQuickButtons.render(y, ctx)
       if buttons >= PanelQuickButtons.MAX_BUTTONS then break end
       local result, need, kind = row.result, row.need, ns.Kinds.get(row.need)
       local site = result.site --[[@as WSSite]]
-      local where = result.sameInstance and L.DISTANCE:format(result.distance or 0) or L.OTHER_CONTINENT
+      local distance = result.sameInstance and (result.distance or 0) or nil
       y = PanelRow.add(rows, y, {
-        text = L.PANEL_QUICK:format(row.label, where), icon = kind and kind.icon ~= 0 and kind.icon or nil,
+        text = ns.UI.ResultText.line(need, site, distance), icon = kind and kind.icon ~= 0 and kind.icon or nil,
         onClick = function() ns.UI.Panel.navigate(site, need, result.distance, result.hubName) end,
       })
       buttons = buttons + 1

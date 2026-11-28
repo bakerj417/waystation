@@ -48,6 +48,7 @@ src\Navigation\ChatAdapter.lua
 src\Navigation\AzNavAdapter.lua
 src\Navigation\Handoff.lua
 src\UI\StatusLine.lua
+src\UI\ResultText.lua
 src\UI\Navigate.lua
 src\UI\QuickMenu.lua
 src\UI\PinToggles.lua

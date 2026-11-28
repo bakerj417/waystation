@@ -22,7 +22,6 @@ ns.L = {
   REASON_NONE_KNOWN = "%s: no known location yet. Craft once next to one and Waystation will remember it (M5).",
   REASON_NONE_ALLOWED = "%s: none open to your faction with the current settings.",
 
-  MENU_NEAREST = "%s — %s, %s",
   MENU_POSITION_UNAVAILABLE = "Position unavailable here",
   MENU_FIND = "Find…",
   MENU_ALL = "All stations",
@@ -32,9 +31,8 @@ ns.L = {
   MENU_NO_RESULTS = "No matches",
   FIND_PROMPT = "Find a station, trainer or vendor",
   FIND_RESULTS = "Results for '%s':",
-  FIND_ROW = "  %d. %s — %s%s",
-  PANEL_QUICK = "%s · %s",
-  PANEL_RESULT_SITE = "%s, %s",
+  FIND_ROW = "  %d. %s",
+  RESULT_WHAT_WHERE = "%s — %s",
   PANEL_CLEAR = "Clear",
 
   TOOLTIP_HINT_LEFT = "Left-click: nearest stations",

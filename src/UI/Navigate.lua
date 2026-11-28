@@ -15,13 +15,11 @@ function Navigate.label(need, site)
   return npc and ("%s (%s)"):format(kind.label, npc) or kind.label
 end
 
----One line for a search hit: "<need> — <site>, <distance>" or "<site>, <distance>".
+---One line for a search hit, styled by the Results settings (see ResultText).
 ---@param hit WSSearchHit
 ---@return string
 function Navigate.hitText(hit)
-  local where = hit.distance and ns.L.DISTANCE:format(hit.distance) or ns.L.OTHER_CONTINENT
-  if not hit.need then return ns.L.PANEL_RESULT_SITE:format(hit.site.name, where) end
-  return ns.L.MENU_NEAREST:format(Navigate.label(hit.need, hit.site), hit.site.name, where)
+  return ns.UI.ResultText.line(hit.need, hit.site, hit.distance)
 end
 
 ---@param hit WSSearchHit

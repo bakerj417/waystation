@@ -1,7 +1,7 @@
 local _, ns = ...
 
----The Waystation page under the game's Settings → AddOns: waypoint style, map pin look and the
----world-map search.
+---The Waystation page under the game's Settings → AddOns: waypoint style, how result lines look,
+---map pin look and the world-map search.
 ---Every control is a proxy setting over ns.db.profile, so the slash commands and quick buttons
 ---stay in sync with it.
 ---@class WSOptions
@@ -54,37 +54,67 @@ local function addPinControls(category)
 end
 
 ---@param category table
+---@param key string
+---@param name string
+---@param default string
+---@param get fun(): string
+---@param set fun(value: string)
+---@param choices string[][] { value, label } pairs in display order
+---@param tooltip string
+local function dropdown(category, key, name, default, get, set, choices, tooltip)
+  local setting = Settings.RegisterProxySetting(category, "Waystation_" .. key, Settings.VarType.String, name, default, get, set)
+  Settings.CreateDropdown(category, setting, function()
+    local container = Settings.CreateControlTextContainer()
+    for _, choice in ipairs(choices) do container:Add(choice[1], choice[2]) end
+    return container:GetData()
+  end, tooltip)
+end
+
+---@param keys string[]
+---@param prefix string locale key prefix
+---@return string[][]
+local function choicesFor(keys, prefix)
+  local choices = {}
+  for i, key in ipairs(keys) do choices[i] = { key, ns.L[prefix .. key:upper()] } end
+  return choices
+end
+
+---@param category table
 local function addMapSearchControls(category)
   local L, Button = ns.L, ns.UI.MapSearchButton
   checkbox(category, "MapSearch", L.OPT_MAP_SEARCH, function() return Button.settings().enabled end,
     Button.setEnabled, L.OPT_MAP_SEARCH_TIP)
-  local setting = Settings.RegisterProxySetting(category, "Waystation_MapSearchCorner", Settings.VarType.String,
-    L.OPT_MAP_SEARCH_CORNER, "BOTTOMRIGHT", function() return Button.settings().corner end, Button.setCorner)
-  Settings.CreateDropdown(category, setting, function()
-    local container = Settings.CreateControlTextContainer()
-    for _, corner in ipairs(Button.CORNERS) do container:Add(corner, L["CORNER_" .. corner]) end
-    return container:GetData()
-  end, L.OPT_MAP_SEARCH_CORNER_TIP)
+  dropdown(category, "MapSearchCorner", L.OPT_MAP_SEARCH_CORNER, "BOTTOMRIGHT", function() return Button.settings().corner end,
+    Button.setCorner, choicesFor(Button.CORNERS, "CORNER_"), L.OPT_MAP_SEARCH_CORNER_TIP)
 end
 
 ---@param category table
 local function addWaypointControl(category)
   local L, profile = ns.L, ns.db.profile
-  local setting = Settings.RegisterProxySetting(category, "Waystation_Waypoint", Settings.VarType.String,
-    L.OPT_WAYPOINT, "auto", function() return profile.waypoint.strategy end,
-    function(value) profile.waypoint.strategy = value end)
-  Settings.CreateDropdown(category, setting, function()
-    local container = Settings.CreateControlTextContainer()
-    container:Add("auto", L.OPT_WAYPOINT_TOMTOM)
-    container:Add("native", L.OPT_WAYPOINT_NATIVE)
-    return container:GetData()
-  end, L.OPT_WAYPOINT_TIP)
+  dropdown(category, "Waypoint", L.OPT_WAYPOINT, "auto", function() return profile.waypoint.strategy end,
+    function(value) profile.waypoint.strategy = value end,
+    { { "auto", L.OPT_WAYPOINT_TOMTOM }, { "native", L.OPT_WAYPOINT_NATIVE } }, L.OPT_WAYPOINT_TIP)
+end
+
+---@param category table
+local function addResultControls(category)
+  local L, ResultText = ns.L, ns.UI.ResultText
+  local settings = ResultText.settings()
+  checkbox(category, "DistanceFirst", L.OPT_DISTANCE_FIRST, function() return settings.distanceFirst end,
+    function(value) ResultText.set("distanceFirst", value) end, L.OPT_DISTANCE_FIRST_TIP)
+  dropdown(category, "Detail", L.OPT_DETAIL, "short", function() return settings.detail end,
+    function(value) ResultText.set("detail", value) end, choicesFor(ResultText.DETAILS, "DETAIL_"), L.OPT_DETAIL_TIP)
+  dropdown(category, "Font", L.OPT_FONT, "default", function() return settings.font end,
+    function(value) ResultText.set("font", value) end, choicesFor(ResultText.FONT_KEYS, "FONT_"), L.OPT_FONT_TIP)
+  dropdown(category, "TextSize", L.OPT_TEXT_SIZE, "normal", function() return settings.size end,
+    function(value) ResultText.set("size", value) end, choicesFor(ResultText.SIZE_KEYS, "SIZE_"), L.OPT_TEXT_SIZE_TIP)
 end
 
 function Options.register()
   if Options.category or not Settings or not Settings.RegisterVerticalLayoutCategory then return end
   local category = Settings.RegisterVerticalLayoutCategory(ns.L.ADDON)
   addWaypointControl(category)
+  addResultControls(category)
   addPinControls(category)
   addMapSearchControls(category)
   Settings.RegisterAddOnCategory(category)

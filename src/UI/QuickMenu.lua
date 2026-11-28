@@ -6,12 +6,6 @@ local _, ns = ...
 local QuickMenu = {}
 ns.UI.QuickMenu = QuickMenu
 
----@param result WSNearestResult
----@return string
-local function whereText(result)
-  return result.sameInstance and ns.L.DISTANCE:format(result.distance or 0) or ns.L.OTHER_CONTINENT
-end
-
 ---@class WSQuickRow
 ---@field need WSNeed
 ---@field label string
@@ -45,7 +39,7 @@ local function addProfessions(root, ctx)
       for _, row in ipairs(rows) do
         local result, need = row.result, row.need
         local site = result.site --[[@as WSSite]]
-        local text = ns.L.MENU_NEAREST:format(row.label, site.name, whereText(result))
+        local text = ns.UI.ResultText.line(need, site, result.sameInstance and (result.distance or 0) or nil)
         root:CreateButton(text, function() ns.UI.Navigate.go(site, need, result.distance, result.hubName) end)
       end
     end
@@ -63,7 +57,7 @@ local function addAllStations(root, ctx)
       local sub = all:CreateButton(kind.label)
       for _, row in ipairs(rows) do
         local site, distance = row.site, row.distance
-        sub:CreateButton(("%s, %s"):format(site.name, ns.L.DISTANCE:format(distance)), function()
+        sub:CreateButton(ns.UI.ResultText.withDistance(site.name, distance), function()
           ns.UI.Navigate.go(site, kind.id, distance, nil)
         end)
       end
@@ -108,10 +102,7 @@ function QuickMenu.openResults(hits, owner)
       return
     end
     for _, hit in ipairs(hits) do
-      local label = ns.UI.Navigate.label(hit.need, hit.site)
-      local text = hit.distance and ("%s — %s, %s"):format(label, hit.site.name, ns.L.DISTANCE:format(hit.distance))
-        or ("%s — %s"):format(label, hit.site.name)
-      root:CreateButton(text, function() ns.UI.Navigate.go(hit.site, hit.need, hit.distance, nil) end)
+      root:CreateButton(ns.UI.Navigate.hitText(hit), function() ns.UI.Navigate.go(hit.site, hit.need, hit.distance, nil) end)
     end
   end)
 end

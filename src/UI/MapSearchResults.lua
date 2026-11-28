@@ -93,6 +93,8 @@ local function show(where, index, y, title, detail, iconTexture)
   local row = MapSearchResults.rows[index]
   row.icon:SetTexture(iconTexture)
   row.icon:SetShown(iconTexture ~= nil)
+  ns.UI.ResultText.style(row.title)
+  ns.UI.ResultText.style(row.detail)
   row.title:SetText(title)
   row.detail:SetText(detail)
   row.button:ClearAllPoints()
@@ -100,12 +102,15 @@ local function show(where, index, y, title, detail, iconTexture)
   row.button:Show()
 end
 
+---Title and right-hand text of a row: with "distance first" the distance leads the title,
+---otherwise it sits on the right.
 ---@param hit WSSearchHit
----@return string
-function MapSearchResults.titleFor(hit)
-  local place = ("|c%s%s|r"):format(MapSearchResults.PLACE_COLOR, hit.site.name)
-  if not hit.need then return place end
-  return ns.UI.Navigate.label(hit.need, hit.site) .. "   " .. place
+---@return string title
+---@return string detail
+function MapSearchResults.textFor(hit)
+  local ResultText = ns.UI.ResultText
+  if ResultText.settings().distanceFirst then return ResultText.line(hit.need, hit.site, hit.distance), "" end
+  return ResultText.describe(hit.need, hit.site), ResultText.distance(hit.distance)
 end
 
 ---Shows `hits` (or a "No matches" line when `query` has text) from `y` down.
@@ -120,8 +125,8 @@ function MapSearchResults.render(hits, query, y)
   for i = 1, R.used do R.rows[i].button:Hide() end
   R.hits, R.used = hits, 0
   for i, hit in ipairs(hits) do
-    local distance = hit.distance and L.DISTANCE:format(hit.distance) or L.OTHER_CONTINENT
-    show(where, i, y, R.titleFor(hit), distance, ns.UI.Navigate.hitIcon(hit))
+    local title, detail = R.textFor(hit)
+    show(where, i, y, title, detail, ns.UI.Navigate.hitIcon(hit))
     R.used, y = i, y + R.ROW_HEIGHT
   end
   if #hits == 0 and query:find("%S") then

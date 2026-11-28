@@ -7,6 +7,7 @@ local _, ns = ...
 ---@field mapSearch { enabled: boolean, corner: string }
 ---@field strip { enabled: boolean, host: string }
 ---@field waypoint { strategy: string }
+---@field results WSResultSettings
 ---@field faction { includeNeutral: boolean, includeContested: boolean, includeHostile: boolean }
 ---@field aznavHandoff boolean
 ---@field learning boolean
@@ -36,6 +37,7 @@ function SavedVariables.defaults()
       mapSearch = { enabled = true, corner = "BOTTOMRIGHT" },
       strip = { enabled = true, host = "auto" },
       waypoint = { strategy = "auto" },
+      results = { distanceFirst = true, detail = "short", font = "default", size = "normal" },
       faction = { includeNeutral = true, includeContested = true, includeHostile = false },
       aznavHandoff = true,
       learning = true,

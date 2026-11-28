@@ -49,6 +49,11 @@ function FakeWow.install(overrides)
     SetHeight = function(self, height) self.height = height end,
     SetSize = function(self, width, height) self.width, self.height = width, height end,
     SetAlpha = function(self, alpha) self.alpha = alpha end,
+    SetFont = function(self, face, size, flags) self.font = { face, size, flags } end,
+    GetFont = function(self)
+      local font = self.font or { "Fonts\\FRIZQT__.TTF", 12, "" }
+      return font[1], font[2], font[3]
+    end,
     GetHeight = function(self) return self.height end,
     SetPoint = function(self, ...) self.point = { ... } end,
     GetLeft = function(self) return self.left end,
@@ -215,9 +220,16 @@ end
 ---@param node table
 ---@param pattern string
 ---@return table? the first direct child whose text matches
+---Text with WoW colour codes removed, so tests can match what the player reads.
+---@param text string
+---@return string
+function FakeWow.plain(text)
+  return (text:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", ""))
+end
+
 function FakeWow.topMenuItem(node, pattern)
   for _, child in ipairs(node.children or {}) do
-    if child.text and child.text:find(pattern) then return child end
+    if child.text and FakeWow.plain(child.text):find(pattern) then return child end
   end
   return nil
 end
@@ -227,7 +239,7 @@ end
 ---@return table?
 function FakeWow.findMenuItem(node, pattern)
   for _, child in ipairs(node.children or {}) do
-    if child.text and child.text:find(pattern) then return child end
+    if child.text and FakeWow.plain(child.text):find(pattern) then return child end
     local found = FakeWow.findMenuItem(child, pattern)
     if found then return found end
   end

@@ -167,3 +167,7 @@ end
 function MapSearchOverlay.toggle()
   if MapSearchOverlay.isShown() then MapSearchOverlay.hide() else MapSearchOverlay.open() end
 end
+
+ns.events.on("WS_RESULTS_CHANGED", MapSearchOverlay, function()
+  if MapSearchOverlay.isShown() then MapSearchOverlay.render() end
+end)

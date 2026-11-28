@@ -79,8 +79,7 @@ local function findCommand(rest)
   local hits = ns.Finder.search(rest, ctx)
   ns.print(ns.L.FIND_RESULTS, rest)
   for i, hit in ipairs(hits) do
-    local where = hit.distance and (", " .. ns.L.DISTANCE:format(hit.distance)) or ""
-    ns.print(ns.L.FIND_ROW, i, ns.UI.Navigate.label(hit.need, hit.site), hit.site.name, where)
+    ns.print(ns.L.FIND_ROW, i, ns.UI.Navigate.hitText(hit))
   end
   ns.UI.QuickMenu.openResults(hits)
 end
