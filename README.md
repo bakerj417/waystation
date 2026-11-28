@@ -1,15 +1,47 @@
 # Waystation
 
-A small, display-only addon for **WoW: Forever**. It finds the nearest crafting station, profession trainer or supplies vendor for your professions and points you there with a TomTom arrow or the built-in waypoint.
+**Find the nearest anvil, forge, trainer or supplies vendor for your professions, in WoW: Forever.**
 
-- `/ws` — status (more commands arrive with each milestone; see `PLAN.md` §8.5)
-- `/ws check` — run the API self-check
-- `/ws debug` — toggle the debug log
+Click the minimap button and Waystation lists the closest place for each thing your professions need, then points you there with a waypoint (or a TomTom arrow if you use TomTom). It works for every profession, Alliance and Horde.
 
-Waystation never automates gameplay and never calls protected functions.
+## Features
+- **Quick menu (left-click the minimap button):** the nearest station, trainer and supplies vendor for each of your professions, one click to set a waypoint. Only places you can actually reach are listed.
+- **Search panel (right-click):** type anything — "anvil", "leatherworking trainer", "org forge", "blacksmith hammer" — and get the closest matches with distances.
+- **Profession tools:** search for a Blacksmith Hammer, Mining Pick, Skinning Knife or Flint and Tinder to find the closest vendor that sells one.
+- **World map pins:** stations, trainers and vendors for your professions on the world map. Change their size and opacity, show only yours or all of them, or turn them off with one click.
+- **World map search:** a small search button on the world map opens a Spotlight-style search; drag the button anywhere so it never covers anything.
+- **Faction aware:** never sends you into a hostile town; neutral towns like Booty Bay and Gadgetzan count for both factions. If nothing is on your continent, it points you to the nearest city that has one.
+- **Settings page:** Settings → AddOns → Waystation, or `/ws options`. Every feature can be switched off.
+
+Waystation only shows information and sets waypoints. It never automates gameplay.
+
+## Commands
+| Command | What it does |
+|---|---|
+| `/ws` | Open the quick menu |
+| `/ws panel` | Open the search panel |
+| `/ws find <text>` | Search, e.g. `/ws find tanning rack` |
+| `/ws anvil` (or any station name) | Set a waypoint to the nearest one |
+| `/ws pins on` / `off` | Show or hide map pins |
+| `/ws options` | Open the settings page |
+| `/ws clear` | Clear the waypoint |
+| `/ws check` | Run the health check |
+| `/ws report` | Get a link to report a problem, with your versions already filled in |
+
+`/waystation` works the same as `/ws`.
+
+## Works with
+- **TomTom** (optional): uses the TomTom arrow when it is installed.
+- **Minimap button addons**: shows a minimap button when LibDBIcon is loaded by another addon; otherwise use the addon compartment (the button under the minimap clock) or `/ws`.
+
+## Reporting problems
+Type `/ws report` in game, copy the link and open it in your browser — it opens a bug report with the version details filled in. For a wrong or missing anvil, trainer or vendor, use the "Wrong or missing station" form on the [issues page](https://github.com/bakerj417/waystation/issues/new/choose).
+
+## Where the data comes from
+Station, trainer and vendor locations come from the open-source CMaNGOS classic database, cross-checked with pfQuest; which stations each recipe needs comes from the WoW: Forever game data. See `ATTRIBUTION.md`.
 
 ## Development
-See `CLAUDE.md` for conventions and commands, `PLAN.md` for the design.
+See `CLAUDE.md` for conventions and commands, `PLAN.md` for the design, and `docs/RELEASING.md` for releases.
 
 ## License
 GPL-3.0-or-later. See `LICENSE` and `ATTRIBUTION.md`.

@@ -1,0 +1,64 @@
+# Store listing (CurseForge and Wago)
+
+Copy-paste text for the project pages. Keep it in sync with `README.md` when features change.
+
+## Project settings
+- **Name:** Waystation
+- **Slug:** waystation
+- **Game flavor:** WoW: Forever (1.60.1)
+- **Primary category:** Map & Minimap
+- **Other categories:** Professions, Quests & Leveling (if offered: Tradeskill)
+- **License:** GNU General Public License version 3 (GPLv3)
+- **Source:** https://github.com/bakerj417/waystation
+- **Issues:** https://github.com/bakerj417/waystation/issues
+
+## Summary (one line)
+Find the nearest anvil, forge, trainer or supplies vendor for your professions — one click to a waypoint.
+
+## Description
+```markdown
+# Waystation
+
+**Where's the nearest anvil?** Waystation knows. Click the minimap button and it lists the closest place for everything your professions need — stations, trainers and supplies vendors — and sets a waypoint with one click.
+
+Works for **every profession**, **Alliance and Horde**.
+
+## Features
+- **Quick menu** (left-click the minimap button): the nearest station, trainer and supplies vendor for each of your professions. Only places you can actually reach are listed.
+- **Search** (right-click): type anything — *anvil*, *leatherworking trainer*, *org forge*, *blacksmith hammer* — and get the closest matches with distances.
+- **Profession tools**: find the closest vendor selling a Blacksmith Hammer, Mining Pick, Skinning Knife or Flint and Tinder.
+- **World map pins** for your professions, with size and opacity settings and one-click "on/off" and "mine/all" buttons.
+- **World map search**: a clean Spotlight-style search over the map. Drag its button anywhere.
+- **Faction aware**: never sends you into a hostile town; Booty Bay, Gadgetzan and other neutral towns count for both sides. Nothing on your continent? It points you to the nearest city that has one.
+- **TomTom** arrow when TomTom is installed; otherwise the built-in map waypoint.
+- **Every feature can be switched off** (Settings → AddOns → Waystation, or `/ws options`).
+
+## Commands
+- `/ws` — quick menu
+- `/ws panel` — search panel
+- `/ws find <text>` — search from chat
+- `/ws anvil` (or any station name) — waypoint to the nearest one
+- `/ws pins on|off` — map pins
+- `/ws options` — settings
+- `/ws clear` — clear the waypoint
+- `/ws report` — report a problem (opens a prefilled bug report)
+
+## Found a wrong or missing anvil, trainer or vendor?
+Type `/ws report` in game, or open an issue on [GitHub](https://github.com/bakerj417/waystation/issues/new/choose). Location fixes ship quickly.
+
+Waystation only shows information and sets waypoints — it never automates gameplay.
+
+*Data from the open-source CMaNGOS classic database and pfQuest, checked against WoW: Forever's own recipe data. Open source under GPLv3.*
+```
+
+## Screenshots (in this order)
+| # | Shows | Caption |
+|---|---|---|
+| 1 | Quick menu open from the minimap button, in a capital city | Nearest stations, trainers and vendors for your professions — one click to go. |
+| 2 | Search panel with "leatherworking" or "hammer" typed | Search anything: stations, trainers, vendors, towns and tools. |
+| 3 | World map with pins in a city | Map pins for your professions, sized and faded the way you like. |
+| 4 | World map Spotlight search with results | Spotlight-style search right on the world map. |
+| 5 | Waypoint/arrow pointing to an anvil, close up in the world | Follow the arrow — TomTom or the built-in waypoint. |
+| 6 | Settings page | Every feature can be switched off. |
+
+Screenshots must show your character and realm names hidden or blurred.

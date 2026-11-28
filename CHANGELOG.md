@@ -1,14 +1,26 @@
 # Changelog
 
-## Unreleased
-- New icon: a gold map pin with an anvil inside (`Media/Icon.tga`, drawn by `tools/art/make_icon.py`), used for the addon list, compartment, minimap button and world-map search button. The map search footer shows key hints only while typing, and closing the map closes the search.
-- Search finds the closest vendor selling a profession tool (Blacksmith Hammer, Mining Pick, Skinning Knife, Flint and Tinder), by item name or any word of it. Tool vendors are search-only, never map pins.
-- World-map search restyled as a Spotlight-style bar (large borderless field, highlighted row, Up/Down/Tab to move, Enter to go). The map button can be dragged anywhere and remembers its spot.
-- Quick menu and panel list only needs that have a reachable place; unknown or closed-off ones are left out.
-- Map pins: size and opacity settings; "Pins: on/off" and "Mine/All" quick buttons in the panel and the world-map search.
-- World-map search: an anvil search button in a chosen corner of the world map opens a spotlight search over the map (can be switched off).
-- Settings page under Settings → AddOns → Waystation, `/ws options`, and "Options…" in the quick menu.
-- Panel on right-click and `/ws panel` (search + quick buttons); "Find…" opens it with the search box focused. World-map pins with per-need toggles (`/ws pins`). AzNav handoff for other continents.
-- M2: quick menu grouped by profession (stations, trainer, supplies vendor), `/ws <station>`, `/ws find`, `/ws clear`, `/ws debug nearest <station>`, TomTom → native map pin → chat waypoint chain, minimap button when LibDBIcon is present, addon compartment entry.
-- M1: station, trainer and supplies-vendor data for the old world from CMaNGOS classic-db, cross-checked with pfQuest, with Forever 1.60.1 recipe requirements from DB2; sites named by town, faction from nearby NPCs.
-- M0 scaffold: TOC for Forever (16001), namespace, events, SavedVariables schema 1 with migration, API self-check, addon compartment entry.
+All notable changes to Waystation. Versions follow [Semantic Versioning](https://semver.org).
+
+## [1.0.0] - Unreleased
+First public release for WoW: Forever 1.60.1.
+
+### Find the nearest
+- Quick menu on the minimap button: the closest station, trainer and supplies vendor for each of your professions, one click for a waypoint. Only reachable places are listed.
+- Search panel on right-click (`/ws panel`): type a station, profession, role, town or tool name and pick from the closest matches.
+- Profession tools: find the closest vendor selling a Blacksmith Hammer, Mining Pick, Skinning Knife or Flint and Tinder.
+- `/ws <station>` sets a waypoint to the nearest one; `/ws find <text>` searches from chat.
+- Faction aware: hostile towns are skipped, neutral towns count for both factions, and when nothing is on your continent you are pointed to the nearest city that has one.
+
+### Map
+- World map pins for your professions' stations, trainers and vendors, with size and opacity settings and quick "Pins: on/off" and "Mine/All" buttons.
+- World map search: a Spotlight-style search over the map, opened from a small button you can drag anywhere.
+
+### Waypoints
+- TomTom arrow when TomTom is installed, otherwise the built-in map waypoint, otherwise a chat link.
+
+### Everything else
+- Settings page (Settings → AddOns → Waystation, `/ws options`); every feature can be turned off.
+- `/ws report` gives a link to a prefilled bug report; `/ws check` runs a health check.
+- Minimap button when LibDBIcon is loaded by another addon, plus an addon compartment entry.
+- Data for every profession from the CMaNGOS classic database, checked against pfQuest and the Forever 1.60.1 recipe data.

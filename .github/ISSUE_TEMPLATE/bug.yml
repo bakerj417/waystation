@@ -1,0 +1,51 @@
+name: Bug report
+description: Something is broken or shows an error. Tip — type /ws report in game to fill in the details below.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! In game, type **/ws report**, copy the link and open it — the version fields below fill themselves in.
+        Please don't include your character, realm or account name.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Lua error (if any)
+      description: Paste the error text (BugSack / /console scriptErrors 1).
+      render: text
+  - type: input
+    id: addon-version
+    attributes:
+      label: Waystation version
+    validations:
+      required: true
+  - type: input
+    id: game-build
+    attributes:
+      label: Game build
+      description: e.g. 1.60.1.71139
+  - type: input
+    id: health
+    attributes:
+      label: Health check (/ws check)
+  - type: input
+    id: professions
+    attributes:
+      label: Your professions
+  - type: input
+    id: location
+    attributes:
+      label: Where you were
+  - type: checkboxes
+    id: regression
+    attributes:
+      label: Did this work before?
+      options:
+        - label: It worked in an earlier version of Waystation

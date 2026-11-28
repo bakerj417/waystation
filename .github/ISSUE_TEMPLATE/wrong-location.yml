@@ -1,0 +1,36 @@
+name: Wrong or missing station, trainer or vendor
+description: Waystation pointed you somewhere wrong, or missed a place that exists.
+labels: ["data"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What's wrong?
+      options:
+        - It sent me to a place where the station / NPC isn't there
+        - It missed a station / NPC that exists
+        - The faction or access is wrong (e.g. sent me into a hostile town)
+    validations:
+      required: true
+  - type: input
+    id: what
+    attributes:
+      label: Which station, trainer or vendor?
+      placeholder: e.g. Anvil, Leatherworking trainer, Blacksmith Hammer
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where?
+      description: Zone and town, plus map coordinates if you have them (e.g. Stormwind, Dwarven District 62.1, 33.4).
+    validations:
+      required: true
+  - type: input
+    id: addon-version
+    attributes:
+      label: Waystation version
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else?

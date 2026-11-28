@@ -1,0 +1,11 @@
+name: Idea or request
+description: Suggest something Waystation could do better.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      description: Describe what you're trying to do in game and what would help.
+    validations:
+      required: true

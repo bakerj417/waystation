@@ -1,0 +1,53 @@
+name: Release
+
+# Pushing a tag vX.Y.Z runs every check, then packages and uploads to CurseForge, Wago and GitHub
+# Releases (tags containing "beta" or "alpha" go to those channels). Running it by hand only builds
+# the zip and attaches it to the run, so the package can be inspected without publishing.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  gates:
+    uses: ./.github/workflows/ci.yml
+
+  package:
+    needs: gates
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: release
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install subversion for svn externals
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq subversion
+
+      - name: Package only (manual run)
+        if: github.event_name == 'workflow_dispatch'
+        uses: BigWigsMods/packager@v2
+        with:
+          args: -d
+
+      - name: Package and publish
+        if: github.event_name == 'push'
+        uses: BigWigsMods/packager@v2
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          WAGO_API_TOKEN: ${{ secrets.WAGO_API_TOKEN }}
+          GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Waystation-package
+          path: .release/*.zip
+          if-no-files-found: error

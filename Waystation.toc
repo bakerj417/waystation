@@ -8,8 +8,6 @@
 ## AddonCompartmentFunc: Waystation_OnCompartmentClick
 ## OptionalDeps: TomTom, LibDataBroker-1.1, LibDBIcon-1.0
 ## X-License: GPL-3.0-or-later
-## X-Curse-Project-ID: 0
-## X-Wago-ID: 0
 
 embeds.xml
 Locale\enUS.lua
@@ -33,6 +31,7 @@ src\Domain\FactionPolicy.lua
 src\Domain\Nearest.lua
 src\Domain\Search.lua
 src\Domain\PinRules.lua
+src\Domain\ReportLink.lua
 src\Compat\Api.lua
 src\Compat\Professions.lua
 src\Compat\RequiredApi.generated.lua
@@ -62,6 +61,8 @@ src\UI\MapPins.lua
 src\UI\PinsMenu.lua
 src\UI\SlashCommands.lua
 src\UI\PinsCommand.lua
+src\UI\CopyDialog.lua
+src\UI\ReportCommand.lua
 src\UI\MapSearchResults.lua
 src\UI\MapSearchOverlay.lua
 src\UI\MapSearchButton.lua

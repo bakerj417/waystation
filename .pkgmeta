@@ -2,6 +2,10 @@ package-as: Waystation
 
 enable-nolib-creation: no
 
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
 externals:
   Libs/LibStub: svn://svn.wowace.com/wow/libstub/mainline/tags/1.0
   Libs/CallbackHandler-1.0: svn://svn.wowace.com/wow/callbackhandler/mainline/trunk/CallbackHandler-1.0
@@ -13,6 +17,7 @@ ignore:
   - tests
   - tools
   - data
+  - docs
   - automation
   - scripts
   - prompts
@@ -27,3 +32,6 @@ ignore:
   - .busted
   - .luacheckrc
   - .luarc.json
+  - .luacov
+  - luacov.report.out
+  - luacov.stats.out
