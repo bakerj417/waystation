@@ -7,9 +7,9 @@ local ResultsPage = {}
 ns.UI.ResultsPage = ResultsPage
 
 ResultsPage.PART_ROW = 26
-ResultsPage.STEPPER_ROW = 44
-ResultsPage.RIGHT_COLUMN = 340
-ResultsPage.VALUE_WIDTH = 150
+ResultsPage.STEPPER_COLUMN = 180
+ResultsPage.STEPPER_HEIGHT = 50
+ResultsPage.VALUE_WIDTH = 116
 
 ---@type table? the canvas frame
 ResultsPage.frame = nil
@@ -53,16 +53,17 @@ local function partRow(part)
   return { check = check, label = label, up = up, down = down }
 end
 
----A "label  < value >" control that steps through `keys`.
+---A "label" over "< value >" control that steps through `keys`, with its top left at `x`, `y`.
+---@param x number
 ---@param y number
 ---@param label string
 ---@param keys string[]
 ---@param prefix string locale prefix for each key's label
 ---@param settingKey "place"|"font"|"size"
-local function stepper(y, label, keys, prefix, settingKey)
+local function stepper(x, y, label, keys, prefix, settingKey)
   local P, frame, ResultText = ResultsPage, ResultsPage.frame --[[@as table]], ns.UI.ResultText
   local caption = frame:CreateFontString(nil, "OVERLAY", "GameFontNormal")
-  caption:SetPoint("TOPLEFT", frame, "TOPLEFT", P.RIGHT_COLUMN, -y)
+  caption:SetPoint("TOPLEFT", frame, "TOPLEFT", x, -y)
   caption:SetText(label)
   local function step(delta)
     local current = 1
@@ -71,7 +72,7 @@ local function stepper(y, label, keys, prefix, settingKey)
   end
   local back = button(frame, "<", 24, function() step(-1) end)
   back:SetPoint("TOPLEFT", caption, "BOTTOMLEFT", 0, -4)
-  local value = frame:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
+  local value = frame:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
   value:SetWidth(P.VALUE_WIDTH)
   value:SetPoint("LEFT", back, "RIGHT", 4, 0)
   local forward = button(frame, ">", 24, function() step(1) end)
@@ -116,6 +117,12 @@ local function create()
   local panel, map = ns.UI.Panel, ns.UI.MapSearchOverlay
   local y = ns.UI.ResultsPreview.add(frame, L.RESULTS_PREVIEW_MAP, map.WIDTH - 2 * map.PADDING, true, 64)
   y = ns.UI.ResultsPreview.add(frame, L.RESULTS_PREVIEW_PANEL, panel.WIDTH - 2 * panel.PADDING, false, y)
+  local steps = { { L.OPT_PLACE, ResultText.PLACES, "PLACE_", "place" },
+    { L.OPT_FONT, ResultText.FONT_KEYS, "FONT_", "font" }, { L.OPT_TEXT_SIZE, ResultText.SIZE_KEYS, "SIZE_", "size" } }
+  for index, step in ipairs(steps) do
+    stepper(16 + (index - 1) * P.STEPPER_COLUMN, y, step[1], step[2], step[3], step[4])
+  end
+  y = y + P.STEPPER_HEIGHT
   P.heading = frame:CreateFontString(nil, "OVERLAY", "GameFontNormal")
   P.heading:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -(y + 30))
   P.partsTop = y + 52
@@ -123,10 +130,6 @@ local function create()
   for _, part in ipairs(ns.ResultLayout.PARTS) do P.partRows[part] = partRow(part) end
   P.reset = button(frame, L.RESULTS_RESET, 110, ResultText.resetOrder)
   P.reset:SetPoint("TOPLEFT", frame, "TOPLEFT", 20, -(P.partsTop + #ns.ResultLayout.PARTS * P.PART_ROW + 6))
-  y = y + 30
-  stepper(y, L.OPT_PLACE, ResultText.PLACES, "PLACE_", "place")
-  stepper(y + P.STEPPER_ROW, L.OPT_FONT, ResultText.FONT_KEYS, "FONT_", "font")
-  stepper(y + 2 * P.STEPPER_ROW, L.OPT_TEXT_SIZE, ResultText.SIZE_KEYS, "SIZE_", "size")
   ResultsPage.refresh()
 end
 
