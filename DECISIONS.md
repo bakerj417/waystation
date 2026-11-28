@@ -203,6 +203,13 @@ Format: decision, the reasons for it, and the alternatives that were rejected. A
 
 **Rejected.** A custom settings window (the Blizzard Settings API is verified on Forever and keeps us out of layout code). Map jumping on a result (not asked for; the waypoint already shows the way).
 
+## ADR-22 Vendor reagents are search-only needs in the core
+**Decision.** Every recipe reagent that some vendor sells (92 items in Forever 1.60.1) becomes a need `reagent:<itemId>`, built by the same ETL path as tools: `wago.reagentItems` → `services.json` → `Reagents.generated.lua`. They show only in search (Find…, panel, map search), never as map pins or quick-menu rows. Adds 72 sites and about 125 KB of services data.
+
+**Why.** JB (2026-11-27): cooking Jungle Stew in Darkshire, needed Shiny Red Apples and Refreshing Spring Water, and the map search could not tell where to buy them.
+
+**Rejected for now.** Shipping it as the first plugin (ADR-20). It rides on the core's search, sites and waypoint code with no UI of its own, so as a plugin it would need the whole public API, a second package and a second CurseForge project before 1.0 is out. The world-map pins and map search, which have their own UI and settings, are the better first plugins when the split happens.
+
 ## 2026-11-22: Name chosen
 Joseph picked **Waystation** (/ws, folder Waystation). Replaces working name ForgeFinder. Scope: any profession.
 

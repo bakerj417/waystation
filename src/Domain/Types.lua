@@ -14,7 +14,7 @@
 ---@field icon string|integer texture path or file ID
 ---@field aliases string[]
 ---@field skillLines integer[]
----@field serviceType "trainer"|"vendor"|"tool"|nil
+---@field serviceType "trainer"|"vendor"|"tool"|"reagent"|nil
 ---@field skillLine integer?
 
 ---@class WSSite

@@ -27,10 +27,11 @@ Works for **every profession**, **Alliance and Horde**.
 - **Quick menu** (left-click the minimap button): the nearest station, trainer and supplies vendor for each of your professions. Only places you can actually reach are listed.
 - **Search** (right-click): type anything — *anvil*, *leatherworking trainer*, *org forge*, *blacksmith hammer* — and get the closest matches with distances.
 - **Profession tools**: find the closest vendor selling a Blacksmith Hammer, Mining Pick, Skinning Knife or Flint and Tinder.
+- **Vendor reagents**: out of Shiny Red Apples or Refreshing Spring Water? Search it and get the closest vendor that sells it — every vendor-sold reagent for every profession.
 - **World map pins** for your professions, with size and opacity settings and one-click "on/off" and "mine/all" buttons.
 - **World map search**: a clean Spotlight-style search over the map. Drag its button anywhere.
 - **Faction aware**: never sends you into a hostile town; Booty Bay, Gadgetzan and other neutral towns count for both sides. Nothing on your continent? It points you to the nearest city that has one.
-- **TomTom** arrow when TomTom is installed; otherwise the built-in map waypoint.
+- **TomTom** arrow when TomTom is installed; otherwise (or if you prefer) the game's built-in map pin.
 - **Every feature can be switched off** (Settings → AddOns → Waystation, or `/ws options`).
 
 ## Commands

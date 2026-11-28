@@ -9,6 +9,7 @@ First public release for WoW: Forever 1.60.1.
 - Quick menu on the minimap button: the closest station, trainer and supplies vendor for each of your professions, one click for a waypoint. Only reachable places are listed.
 - Search panel on right-click (`/ws panel`): type a station, profession, role, town or tool name and pick from the closest matches.
 - Profession tools: find the closest vendor selling a Blacksmith Hammer, Mining Pick, Skinning Knife or Flint and Tinder.
+- Vendor reagents: search any of the 92 recipe reagents vendors sell (Shiny Red Apple, Refreshing Spring Water, Mild Spices, Coarse Thread, ...) to find the closest vendor with it.
 - `/ws <station>` sets a waypoint to the nearest one; `/ws find <text>` searches from chat.
 - Faction aware: hostile towns are skipped, neutral towns count for both factions, and when nothing is on your continent you are pointed to the nearest city that has one.
 
@@ -17,7 +18,7 @@ First public release for WoW: Forever 1.60.1.
 - World map search: a Spotlight-style search over the map, opened from a small button you can drag anywhere.
 
 ### Waypoints
-- TomTom arrow when TomTom is installed, otherwise the built-in map waypoint, otherwise a chat link.
+- TomTom arrow when TomTom is installed, otherwise the built-in map waypoint, otherwise a chat link. A setting picks the built-in map pin even when TomTom is installed.
 
 ### Everything else
 - Settings page (Settings → AddOns → Waystation, `/ws options`); every feature can be turned off.

@@ -8,6 +8,7 @@ Click the minimap button and Waystation lists the closest place for each thing y
 - **Quick menu (left-click the minimap button):** the nearest station, trainer and supplies vendor for each of your professions, one click to set a waypoint. Only places you can actually reach are listed.
 - **Search panel (right-click):** type anything — "anvil", "leatherworking trainer", "org forge", "blacksmith hammer" — and get the closest matches with distances.
 - **Profession tools:** search for a Blacksmith Hammer, Mining Pick, Skinning Knife or Flint and Tinder to find the closest vendor that sells one.
+- **Vendor reagents:** need Shiny Red Apples or Refreshing Spring Water for a recipe? Search the reagent and Waystation finds the closest vendor that sells it (every reagent a vendor sells, for every profession).
 - **World map pins:** stations, trainers and vendors for your professions on the world map. Change their size and opacity, show only yours or all of them, or turn them off with one click.
 - **World map search:** a small search button on the world map opens a Spotlight-style search; drag the button anywhere so it never covers anything.
 - **Faction aware:** never sends you into a hostile town; neutral towns like Booty Bay and Gadgetzan count for both factions. If nothing is on your continent, it points you to the nearest city that has one.
@@ -31,7 +32,7 @@ Waystation only shows information and sets waypoints. It never automates gamepla
 `/waystation` works the same as `/ws`.
 
 ## Works with
-- **TomTom** (optional): uses the TomTom arrow when it is installed.
+- **TomTom** (optional): uses the TomTom arrow when it is installed. Prefer the game's own map pin? Pick "Built-in map pin" under Settings → AddOns → Waystation → Waypoint.
 - **Minimap button addons**: shows a minimap button when LibDBIcon is loaded by another addon; otherwise use the addon compartment (the button under the minimap clock) or `/ws`.
 
 ## Reporting problems

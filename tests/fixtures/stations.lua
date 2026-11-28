@@ -9,6 +9,10 @@ return {
   skillLineNames = { [164] = "Blacksmithing", [165] = "Leatherworking", [186] = "Mining", [129] = "First Aid", [197] = "Tailoring" },
   skillLineIcons = { [164] = 136241, [165] = 136247 },
   tools = { [5956] = { "Blacksmith Hammer", 133057, { 164, 202 }, { "blacksmith hammer" } } },
+  reagents = {
+    [4536] = { "Shiny Red Apple", 133975, { 185 } },
+    [159] = { "Refreshing Spring Water", 132794, { 185 } },
+  },
   sites = {
     "Stormwind City - Dwarven District", "A", "friendly-town", 1519, 0, -8423, 620,
     "Elwynn Forest - Goldshire", "A", "friendly-town", 12, 0, -9460, 40,
@@ -34,5 +38,8 @@ return {
     "trainer", 197, 2, "Tailor",
     "tool", 5956, 2, "Goldshire Smith",
     "tool", 5956, 3, "Booty Trader",
+    "reagent", 159, 1, "Innkeeper Allison",
+    "reagent", 159, 2, "Innkeeper Farley",
+    "reagent", 4536, 2, "Innkeeper Farley",
   },
 }

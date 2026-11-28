@@ -93,10 +93,23 @@ describe("Search", function()
     assert.is_nil(ns.Kinds.get("tool:1"))
   end)
 
-  it("never pins tool vendors, even with every pin type on", function()
-    local site = { kinds = { ["tool:5956"] = true, anvil = true } }
+  it("finds the closest vendor selling a recipe reagent by any word of its name", function()
+    local apple = ns.Search.query("apple", ns.StationIndex, Domain.ctx())
+    assert.are.equal("reagent:4536", apple[1].need)
+    assert.are.equal("Elwynn Forest - Goldshire", apple[1].site.name)
+    local water = ns.Search.query("spring water", ns.StationIndex, Domain.ctx())
+    assert.are.equal(2, #water)
+    assert.are.equal("Innkeeper Allison", water[1].site.npcNames["reagent:159"])
+    local kind = ns.Kinds.get("reagent:4536")
+    assert.are.same({ "Shiny Red Apple", "reagent", { 185 } }, { kind.label, kind.serviceType, kind.skillLines })
+    assert.is_nil(ns.Kinds.get("reagent:1"))
+  end)
+
+  it("never pins tool or reagent vendors, even with every pin type on", function()
+    local site = { kinds = { ["tool:5956"] = true, ["reagent:159"] = true, anvil = true } }
     local settings = { byKind = {}, onlyRelevant = false }
-    assert.are.same({ "anvil" }, ns.PinRules.visibleNeeds(site, settings, { ["tool:5956"] = true }, { anvil = 1 }))
+    local relevant = { ["tool:5956"] = true, ["reagent:159"] = true }
+    assert.are.same({ "anvil" }, ns.PinRules.visibleNeeds(site, settings, relevant, { anvil = 1 }))
   end)
 
   it("matches substrings and honours the limit", function()
@@ -114,7 +127,7 @@ describe("generated data smoke test", function()
   it("loads the real generated files with at least 200 stations", function()
     local FakeNs = require("helpers.fake_ns")
     local ns = FakeNs.new()
-    for _, file in ipairs({ "Kinds", "Requirements", "Sites", "Stations", "Services" }) do
+    for _, file in ipairs({ "Kinds", "Requirements", "Sites", "Stations", "Services", "Tools", "Reagents" }) do
       FakeNs.load("src/Data/" .. file .. ".generated.lua", ns)
     end
     assert.is_true(#ns.Generated.stations / 3 >= 200)

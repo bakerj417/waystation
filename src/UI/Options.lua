@@ -1,6 +1,7 @@
 local _, ns = ...
 
----The Waystation page under the game's Settings → AddOns: map pin look and the world-map search.
+---The Waystation page under the game's Settings → AddOns: waypoint style, map pin look and the
+---world-map search.
 ---Every control is a proxy setting over ns.db.profile, so the slash commands and quick buttons
 ---stay in sync with it.
 ---@class WSOptions
@@ -66,9 +67,24 @@ local function addMapSearchControls(category)
   end, L.OPT_MAP_SEARCH_CORNER_TIP)
 end
 
+---@param category table
+local function addWaypointControl(category)
+  local L, profile = ns.L, ns.db.profile
+  local setting = Settings.RegisterProxySetting(category, "Waystation_Waypoint", Settings.VarType.String,
+    L.OPT_WAYPOINT, "auto", function() return profile.waypoint.strategy end,
+    function(value) profile.waypoint.strategy = value end)
+  Settings.CreateDropdown(category, setting, function()
+    local container = Settings.CreateControlTextContainer()
+    container:Add("auto", L.OPT_WAYPOINT_TOMTOM)
+    container:Add("native", L.OPT_WAYPOINT_NATIVE)
+    return container:GetData()
+  end, L.OPT_WAYPOINT_TIP)
+end
+
 function Options.register()
   if Options.category or not Settings or not Settings.RegisterVerticalLayoutCategory then return end
   local category = Settings.RegisterVerticalLayoutCategory(ns.L.ADDON)
+  addWaypointControl(category)
   addPinControls(category)
   addMapSearchControls(category)
   Settings.RegisterAddOnCategory(category)

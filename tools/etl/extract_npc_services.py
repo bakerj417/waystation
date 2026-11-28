@@ -6,6 +6,7 @@ Usage: python3 -I tools/etl/extract_npc_services.py   (reads data/raw/cmangos.js
 - Supplies vendor: NpcFlags has UNIT_NPC_FLAG_VENDOR and it sells >= 3 distinct reagents used by a skill
   line's recipes; one record per qualifying skill line.
 - Tool vendor: a vendor selling a profession tool from wago "tools"; serviceType "tool", subtype = item ID.
+- Reagent vendor: a vendor selling an item some recipe consumes; serviceType "reagent", subtype = item ID.
 Fails (exit 1) when a required profession ends up with no trainer at all.
 Output: data/raw/services.json
 """
@@ -46,10 +47,12 @@ def tool_items(creature: dict, tools: set[int]) -> list[int]:
 def derive(cmangos: dict, wago: dict) -> list[dict]:
     reagents = {int(k): set(v) for k, v in wago["reagents"].items()}
     tools = {int(k) for k in wago.get("tools", {})}
+    reagent_ids = {int(k) for k in wago.get("reagentItems", {})}
     roles: dict[str, list[tuple[str, int]]] = {}
     for entry, creature in cmangos["creatures"].items():
         found = [("vendor", sl) for sl in vendor_skill_lines(creature, reagents)]
         found += [("tool", item) for item in tool_items(creature, tools)]
+        found += [("reagent", item) for item in tool_items(creature, reagent_ids)]
         trainer = trainer_skill_line(creature)
         if trainer is not None:
             found.append(("trainer", trainer))
@@ -86,6 +89,8 @@ def main(argv: list[str]) -> int:
         print(f"  {sl}: trainers {dict(row['trainer'])}, vendors {dict(row['vendor'])}")
     tool_spawns = Counter(s["subtype"] for s in services if s["serviceType"] == "tool")
     print(f"  tools sold: {len(tool_spawns)} items, {sum(tool_spawns.values())} vendor spawns")
+    reagent_spawns = Counter(s["subtype"] for s in services if s["serviceType"] == "reagent")
+    print(f"  reagents sold: {len(reagent_spawns)} items, {sum(reagent_spawns.values())} vendor spawns")
     if missing:
         print(f"  FAIL: no trainer found for skill lines {missing}")
         return 1

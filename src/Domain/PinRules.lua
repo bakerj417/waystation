@@ -25,7 +25,7 @@ end
 ---@param relevant table<WSNeed, boolean>
 ---@return boolean
 function PinRules.shows(need, settings, relevant)
-  if need:sub(1, 5) == "tool:" then return false end
+  if need:find("^tool:") or need:find("^reagent:") then return false end
   if settings.byKind[need] == false then return false end
   return not settings.onlyRelevant or relevant[need] == true
 end

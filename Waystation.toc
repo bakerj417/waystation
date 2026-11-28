@@ -21,6 +21,7 @@ src\Data\Sites.generated.lua
 src\Data\Stations.generated.lua
 src\Data\Services.generated.lua
 src\Data\Tools.generated.lua
+src\Data\Reagents.generated.lua
 src\Domain\Types.lua
 src\Domain\Coords.lua
 src\Domain\Kinds.lua

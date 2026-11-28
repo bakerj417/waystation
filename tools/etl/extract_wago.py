@@ -95,6 +95,21 @@ def tools(folder: Path, spells: dict[int, set[int]]) -> dict[str, dict]:
     return result
 
 
+def reagent_items(folder: Path, reagent_lists: dict[str, list[int]]) -> dict[str, dict]:
+    """Every item some profession recipe consumes: {itemId: {name, icon, skillLines}}."""
+    lines_of: dict[int, set[int]] = defaultdict(set)
+    for skill_line, items in reagent_lists.items():
+        for item in items:
+            lines_of[item].add(int(skill_line))
+    icons = {int(row["ID"]): int(row["IconFileDataID"]) for row in rows(folder, "Item")}
+    return {
+        row["ID"]: {"name": row["Display_lang"], "icon": icons.get(int(row["ID"]), 0),
+                    "skillLines": sorted(lines_of[int(row["ID"])])}
+        for row in rows(folder, "ItemSparse")
+        if int(row["ID"]) in lines_of
+    }
+
+
 def extract(folder: Path) -> dict:
     spells = spells_by_skill_line(folder)
     focus = focus_by_spell(folder)
@@ -139,6 +154,7 @@ def extract(folder: Path) -> dict:
             if row["Name_lang"] and not row["Name_lang"].startswith(("Transport", "Quest"))
         ],
         "tools": tools(folder, spells),
+        "reagentItems": reagent_items(folder, reagent_lists),
         "factionTemplates": {
             row["ID"]: [int(row["FactionGroup"]), int(row["FriendGroup"]), int(row["EnemyGroup"])]
             for row in rows(folder, "FactionTemplate")

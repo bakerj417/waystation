@@ -38,3 +38,8 @@ L.REPORT_HINT = "Press Ctrl+C to copy this link, then open it in your browser."
 L.REPORT_WHERE = "map %s, instance %d, %.0f, %.0f"
 L.REPORT_NO_POSITION = "no position available"
 L.REPORT_NO_PROFESSIONS = "none"
+
+L.OPT_WAYPOINT = "Waypoint"
+L.OPT_WAYPOINT_TOMTOM = "TomTom arrow (when installed)"
+L.OPT_WAYPOINT_NATIVE = "Built-in map pin"
+L.OPT_WAYPOINT_TIP = "How Waystation shows the way. TomTom is used only when it is installed; otherwise the game's own map pin and arrow."
