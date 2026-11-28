@@ -71,6 +71,11 @@ def required_tools(folder: Path, spells: dict[int, set[int]]) -> tuple[dict[int,
     return categories, items
 
 
+def price(row: dict[str, str]) -> dict[str, int]:
+    """What a vendor charges (copper) and how many come in one purchase."""
+    return {"price": int(row["BuyPrice"] or 0), "bundle": max(1, int(row["VendorStackCount"] or 1))}
+
+
 def tools(folder: Path, spells: dict[int, set[int]]) -> dict[str, dict]:
     required, direct = required_tools(folder, spells)
     category_info = {
@@ -91,12 +96,12 @@ def tools(folder: Path, spells: dict[int, set[int]]) -> dict[str, dict]:
                     aliases.add(name.lower())
         if lines:
             result[str(item)] = {"name": row["Display_lang"], "icon": icons.get(item, 0),
-                                 "skillLines": sorted(lines), "aliases": sorted(aliases)}
+                                 "skillLines": sorted(lines), "aliases": sorted(aliases), **price(row)}
     return result
 
 
 def reagent_items(folder: Path, reagent_lists: dict[str, list[int]]) -> dict[str, dict]:
-    """Every item some profession recipe consumes: {itemId: {name, icon, skillLines}}."""
+    """Every item some profession recipe consumes: {itemId: {name, icon, skillLines, price, bundle}}."""
     lines_of: dict[int, set[int]] = defaultdict(set)
     for skill_line, items in reagent_lists.items():
         for item in items:
@@ -104,7 +109,7 @@ def reagent_items(folder: Path, reagent_lists: dict[str, list[int]]) -> dict[str
     icons = {int(row["ID"]): int(row["IconFileDataID"]) for row in rows(folder, "Item")}
     return {
         row["ID"]: {"name": row["Display_lang"], "icon": icons.get(int(row["ID"]), 0),
-                    "skillLines": sorted(lines_of[int(row["ID"])])}
+                    "skillLines": sorted(lines_of[int(row["ID"])]), **price(row)}
         for row in rows(folder, "ItemSparse")
         if int(row["ID"]) in lines_of
     }

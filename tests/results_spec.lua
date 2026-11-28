@@ -27,6 +27,24 @@ describe("result lines", function()
     assert.are.equal("Darkshire - Barkeep Hann", ResultText.describe(nil, site))
   end)
 
+  it("put the vendor price after the distance for items, with the bundle size when sold in bundles", function()
+    local _, ns = boot()
+    local ResultText = ns.UI.ResultText
+    local site = { name = "Darkshire - Barkeep Hann", npcNames = { ["reagent:4536"] = "Barkeep Hann", ["tool:5956"] = "Smith" } }
+    assert.are.equal("41 yd  ·  25c for 5  ·  Shiny Red Apple (Barkeep Hann) — Darkshire",
+      FakeWow.plain(ResultText.line("reagent:4536", site, 41)))
+    assert.are.equal("9 yd  ·  18c  ·  Blacksmith Hammer (Smith) — Darkshire", FakeWow.plain(ResultText.line("tool:5956", site, 9)))
+  end)
+
+  it("write money as gold, silver and copper", function()
+    local _, ns = boot()
+    local plain = function(copper) return FakeWow.plain(ns.Money.text(copper)) end
+    assert.are.equal("0c", plain(0))
+    assert.are.equal("50s", plain(5000))
+    assert.are.equal("1g 2s 3c", plain(10203))
+    assert.are.equal("1g 5c", plain(10005))
+  end)
+
   it("follow the order and detail settings and refresh the open panel and map search", function()
     local state, ns = boot()
     local ResultText = ns.UI.ResultText

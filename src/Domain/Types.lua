@@ -16,6 +16,8 @@
 ---@field skillLines integer[]
 ---@field serviceType "trainer"|"vendor"|"tool"|"reagent"|nil
 ---@field skillLine integer?
+---@field price integer? vendor price in copper (tools and reagents)
+---@field bundle integer? how many come in one purchase
 
 ---@class WSSite
 ---@field id string

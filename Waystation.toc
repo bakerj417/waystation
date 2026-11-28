@@ -25,6 +25,7 @@ src\Data\Tools.generated.lua
 src\Data\Reagents.generated.lua
 src\Domain\Types.lua
 src\Domain\Coords.lua
+src\Domain\Money.lua
 src\Domain\Kinds.lua
 src\Domain\Sites.lua
 src\Domain\StationIndex.lua

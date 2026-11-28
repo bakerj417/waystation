@@ -69,7 +69,10 @@ local function itemKind(need, serviceType, item)
   local aliases = { item[1]:lower() }
   for _, alias in ipairs(item[4] or {}) do aliases[#aliases + 1] = alias end
   ---@type WSKind
-  local kind = { id = need, label = item[1], icon = item[2], aliases = aliases, skillLines = item[3], serviceType = serviceType }
+  local kind = {
+    id = need, label = item[1], icon = item[2], aliases = aliases, skillLines = item[3], serviceType = serviceType,
+    price = item[5], bundle = item[6],
+  }
   byId[need] = kind
   return kind
 end

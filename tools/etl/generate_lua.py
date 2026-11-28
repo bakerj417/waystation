@@ -81,8 +81,10 @@ def tools_lua(wago: dict, services: list[dict]) -> str:
         if tool:
             lines.append(f"  [{item}] = {{ {lua_string(tool['name'])}, {tool['icon']}, "
                          f"{{ {', '.join(str(sl) for sl in tool['skillLines'])} }}, "
-                         f"{{ {', '.join(lua_string(a) for a in tool['aliases'])} }} }},")
-    return (HEADER + "-- item ID -> { name, icon file ID, skill lines whose recipes need it, tool category names };\n"
+                         f"{{ {', '.join(lua_string(a) for a in tool['aliases'])} }}, "
+                         f"{tool['price']}, {tool['bundle']} }},")
+    return (HEADER + "-- item ID -> { name, icon file ID, skill lines whose recipes need it, tool category names,\n"
+            + "--   vendor price in copper, how many come in one purchase };\n"
             + "-- only tools some vendor sells (Forever DB2 SpellTotems, TotemCategory, ItemSparse)\n"
             + "ns.Generated.tools = {\n" + "\n".join(lines) + "\n}\n")
 
@@ -94,8 +96,10 @@ def reagents_lua(wago: dict, services: list[dict]) -> str:
         reagent = wago.get("reagentItems", {}).get(str(item))
         if reagent:
             lines.append(f"  [{item}] = {{ {lua_string(reagent['name'])}, {reagent['icon']}, "
-                         f"{{ {', '.join(str(sl) for sl in reagent['skillLines'])} }} }},")
-    return (HEADER + "-- item ID -> { name, icon file ID, skill lines whose recipes use it };\n"
+                         f"{{ {', '.join(str(sl) for sl in reagent['skillLines'])} }}, {{}}, "
+                         f"{reagent['price']}, {reagent['bundle']} }},")
+    return (HEADER + "-- item ID -> { name, icon file ID, skill lines whose recipes use it, no aliases,\n"
+            + "--   vendor price in copper, how many come in one purchase };\n"
             + "-- only reagents some vendor sells (Forever DB2 SpellReagents, ItemSparse)\n"
             + "ns.Generated.reagents = {\n" + "\n".join(lines) + "\n}\n")
 

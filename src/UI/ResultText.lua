@@ -42,7 +42,18 @@ function ResultText.distance(distance)
   return ("|c%s%s|r"):format(ResultText.DISTANCE_COLOR, text)
 end
 
----What the result is and where, at the chosen detail level, without the distance.
+---What a vendor charges for an item: "25c", or "25c for 5" when it comes in a bundle.
+---@param kind WSKind
+---@return string?
+function ResultText.price(kind)
+  if not kind.price or kind.price <= 0 then return nil end
+  local text = ns.Money.text(kind.price)
+  if (kind.bundle or 1) > 1 then return ns.L.PRICE_BUNDLE:format(text, kind.bundle) end
+  return text
+end
+
+---What the result is and where, at the chosen detail level, without the distance. Items vendors
+---sell lead with their price.
 ---@param need WSNeed?
 ---@param site WSSite
 ---@return string
@@ -50,9 +61,15 @@ function ResultText.describe(need, site)
   local detail = ResultText.settings().detail
   local kind = need and ns.Kinds.get(need)
   if not kind then return site.name end
-  if detail == "name" then return kind.label end
-  local place = detail == "full" and site.name or ResultText.zone(site.name)
-  return ns.L.RESULT_WHAT_WHERE:format(ns.UI.Navigate.label(need, site), place)
+  local text
+  if detail == "name" then
+    text = kind.label
+  else
+    local place = detail == "full" and site.name or ResultText.zone(site.name)
+    text = ns.L.RESULT_WHAT_WHERE:format(ns.UI.Navigate.label(need, site), place)
+  end
+  local price = ResultText.price(kind)
+  return price and price .. ResultText.SEPARATOR .. text or text
 end
 
 ---Puts the (coloured) distance before or after `text`, as set.

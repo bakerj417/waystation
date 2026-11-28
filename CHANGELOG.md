@@ -10,6 +10,7 @@ First public release for WoW: Forever 1.60.1.
 - Search panel on right-click (`/ws panel`): type a station, profession, role, town or tool name and pick from the closest matches.
 - Profession tools: find the closest vendor selling a Blacksmith Hammer, Mining Pick, Skinning Knife or Flint and Tinder.
 - Vendor reagents: search any of the 92 recipe reagents vendors sell (Shiny Red Apple, Refreshing Spring Water, Mild Spices, Coarse Thread, ...) to find the closest vendor with it.
+- Prices: tools and reagents show what the vendor charges, right after the distance ("397 yd · 18c · Blacksmith Hammer (Neal Allen) — Menethil Harbor"). Items sold in bundles say so ("25c for 5").
 - `/ws <station>` sets a waypoint to the nearest one; `/ws find <text>` searches from chat.
 - Faction aware: hostile towns are skipped, neutral towns count for both factions, and when nothing is on your continent you are pointed to the nearest city that has one.
 

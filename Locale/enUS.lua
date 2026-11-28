@@ -11,6 +11,7 @@ ns.L = {
   UNKNOWN_COMMAND = "unknown command or station '%s'. Type /ws help to see everything you can do.",
 
   DISTANCE = "%d yd",
+  PRICE_BUNDLE = "%s for %d",
   OTHER_CONTINENT = "other continent",
   WAYPOINT_SET = "%s — %s, %s (%s)",
   WAYPOINT_FAILED = "could not set a waypoint for %s — %s",
