@@ -23,7 +23,7 @@ First public release for WoW: Forever 1.60.1.
 
 ### Everything else
 - Settings page (Settings → AddOns → Waystation, `/ws options`); every feature can be turned off.
-- Result lines lead with the distance (gold), then price, name, vendor and zone. A "Search results" settings page (under Waystation in Settings → AddOns) has a live preview of the search panel and map search, lets you show, hide and reorder each part of the line, and sets the place-name length, font and text size.
+- Result lines lead with the distance (gold), then price, name, vendor and zone. A "Search results" settings page (under Waystation in Settings → AddOns) has a live preview of the search panel and map search, lets you show, hide and reorder each part of the line, and sets the place-name length, font and text size. Its Advanced mode lets you type the line yourself, such as `{name} ({vendor}) - {distance}`, with [brackets] around text that should drop out when a part is empty.
 - `/ws report` gives a link to a prefilled bug report; `/ws check` runs a health check.
 - `/ws help`: four short help pages (getting started, searching, commands, mouse and buttons). Middle-click hides the minimap button; `/ws minimap` brings it back.
 - Minimap button when LibDBIcon is loaded by another addon, plus an addon compartment entry.

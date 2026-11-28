@@ -18,6 +18,10 @@ ResultsPage.partRows = {}
 ---@type { value: table, refresh: fun() }[]
 ResultsPage.steppers = {}
 ResultsPage.partsTop = 0
+---@type table? the parts heading
+ResultsPage.heading = nil
+---@type table? the Reset order button
+ResultsPage.reset = nil
 
 ---@param parent table
 ---@param label string
@@ -46,7 +50,7 @@ local function partRow(part)
   up:SetPoint("LEFT", check, "LEFT", 230, 0)
   local down = button(frame, ns.L.RESULTS_DOWN, 52, function() ResultText.move(part, 1) end)
   down:SetPoint("LEFT", up, "RIGHT", 4, 0)
-  return { check = check, up = up, down = down }
+  return { check = check, label = label, up = up, down = down }
 end
 
 ---A "label  < value >" control that steps through `keys`.
@@ -82,9 +86,13 @@ function ResultsPage.refresh()
   local P, frame = ResultsPage, ResultsPage.frame
   if not frame then return end
   local settings = ns.UI.ResultText.settings()
+  local advanced = ns.UI.ResultsTemplateEditor.refresh()
+  P.heading:SetText(advanced and ns.L.RESULTS_TEMPLATE or ns.L.RESULTS_PARTS)
+  P.reset:SetShown(not advanced)
   local order = ns.ResultLayout.normalize(settings.order)
   for index, part in ipairs(order) do
     local row = P.partRows[part]
+    for _, widget in ipairs({ row.check, row.label, row.up, row.down }) do widget:SetShown(not advanced) end
     row.check:ClearAllPoints()
     row.check:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -(P.partsTop + (index - 1) * P.PART_ROW))
     row.check:SetChecked(not settings.hidden[part])
@@ -108,13 +116,14 @@ local function create()
   local panel, map = ns.UI.Panel, ns.UI.MapSearchOverlay
   local y = ns.UI.ResultsPreview.add(frame, L.RESULTS_PREVIEW_MAP, map.WIDTH - 2 * map.PADDING, true, 64)
   y = ns.UI.ResultsPreview.add(frame, L.RESULTS_PREVIEW_PANEL, panel.WIDTH - 2 * panel.PADDING, false, y)
-  local heading = frame:CreateFontString(nil, "OVERLAY", "GameFontNormal")
-  heading:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -y)
-  heading:SetText(L.RESULTS_PARTS)
-  P.partsTop = y + 22
+  P.heading = frame:CreateFontString(nil, "OVERLAY", "GameFontNormal")
+  P.heading:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -(y + 30))
+  P.partsTop = y + 52
+  ns.UI.ResultsTemplateEditor.create(frame, y, P.partsTop)
   for _, part in ipairs(ns.ResultLayout.PARTS) do P.partRows[part] = partRow(part) end
-  local reset = button(frame, L.RESULTS_RESET, 110, ResultText.resetOrder)
-  reset:SetPoint("TOPLEFT", frame, "TOPLEFT", 20, -(P.partsTop + #ns.ResultLayout.PARTS * P.PART_ROW + 6))
+  P.reset = button(frame, L.RESULTS_RESET, 110, ResultText.resetOrder)
+  P.reset:SetPoint("TOPLEFT", frame, "TOPLEFT", 20, -(P.partsTop + #ns.ResultLayout.PARTS * P.PART_ROW + 6))
+  y = y + 30
   stepper(y, L.OPT_PLACE, ResultText.PLACES, "PLACE_", "place")
   stepper(y + P.STEPPER_ROW, L.OPT_FONT, ResultText.FONT_KEYS, "FONT_", "font")
   stepper(y + 2 * P.STEPPER_ROW, L.OPT_TEXT_SIZE, ResultText.SIZE_KEYS, "SIZE_", "size")

@@ -103,6 +103,45 @@ describe("result lines", function()
     assert.are.same({ "Fonts\\FRIZQT__.TTF", 10, "" }, label.font)
   end)
 
+  it("render a typed template, dropping bracketed text whose part is empty", function()
+    local _, ns = boot()
+    local T = ns.ResultTemplate
+    local values = { distance = "45 yd", name = "Anvil", place = "Ironforge" }
+    assert.are.equal("45 yd || Anvil @ Ironforge", T.render("{distance} | {name}[ ({vendor})] @ {place}", values))
+    assert.are.equal("Anvil {nmae}", T.render("{name} {nmae}", values))
+    assert.are.equal("{distance}[  ·  {price}]  ·  {name}[ ({vendor})][ — {place}]", T.fromLayout(nil, nil))
+    assert.are.equal("[{price}  ·  ]{name}  ·  {distance}", T.fromLayout({ "price", "name", "distance" }, { vendor = true, place = true }))
+    assert.is_true(T.distanceLast("{name} - {distance}"))
+    assert.is_false(T.distanceLast("{distance} {name}"))
+    assert.are.equal("{name}", T.withoutTrailingDistance("{name} - {distance}"))
+    assert.are.equal("{name}", T.withoutTrailingDistance("{name}[ ~{distance}]"))
+  end)
+
+  it("switch to advanced mode, start from the current parts and preview what is typed", function()
+    local _, ns = boot()
+    local Editor, ResultText, Page = ns.UI.ResultsTemplateEditor, ns.UI.ResultText, ns.UI.ResultsPage
+    local panel = ns.UI.ResultsPreview.boxes[#ns.UI.ResultsPreview.boxes]
+    local map = ns.UI.ResultsPreview.boxes[#ns.UI.ResultsPreview.boxes - 1]
+    ResultText.setShown("price", false)
+    assert.is_false(Editor.group.shown)
+    click(Editor.toggle, true)
+    assert.is_true(Editor.group.shown)
+    assert.is_false(Page.partRows.name.label.shown)
+    assert.are.equal("{distance}  ·  {name}[ ({vendor})][ — {place}]", Editor.box:GetText())
+    Editor.box.text = "{name} by {vendor} in {place}, {price}: {distance}"
+    Editor.box.scripts.OnTextChanged(Editor.box, true)
+    assert.are.equal("Blacksmith Hammer by Neal Allen in Menethil Harbor, 18c: 397 yd", FakeWow.plain(panel.rows[2].title.text))
+    assert.are.equal("Blacksmith Hammer by Neal Allen in Menethil Harbor, 18c", FakeWow.plain(map.rows[2].title.text))
+    assert.are.equal("397 yd", FakeWow.plain(map.rows[2].detail.text))
+    assert.are.equal("{name} by {vendor} in {place}, {price}: {distance}", ns.db.profile.results.template)
+    click(Editor.toggle, false)
+    assert.are.equal("397 yd  ·  Blacksmith Hammer (Neal Allen) — Menethil Harbor", FakeWow.plain(panel.rows[2].title.text))
+    click(Editor.toggle, true)
+    assert.are.equal("{name} by {vendor} in {place}, {price}: {distance}", Editor.box:GetText())
+    ResultText.setTemplate(nil)
+    assert.are.equal("{distance}  ·  {name}[ ({vendor})][ — {place}]", Editor.box:GetText())
+  end)
+
   it("carry the old distance-first and detail settings over", function()
     local _, ns = boot()
     local db = ns.SavedVariables.prepare({ schema = 1, profile = { results = {

@@ -39,7 +39,7 @@ function SavedVariables.defaults()
       waypoint = { strategy = "auto" },
       results = {
         order = { "distance", "price", "name", "vendor", "place" }, hidden = {}, place = "zone",
-        font = "default", size = "normal",
+        font = "default", size = "normal", advanced = false,
       },
       faction = { includeNeutral = true, includeContested = true, includeHostile = false },
       aznavHandoff = true,

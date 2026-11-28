@@ -27,6 +27,7 @@ src\Domain\Types.lua
 src\Domain\Coords.lua
 src\Domain\Money.lua
 src\Domain\ResultLayout.lua
+src\Domain\ResultTemplate.lua
 src\Domain\Kinds.lua
 src\Domain\Sites.lua
 src\Domain\StationIndex.lua
@@ -73,6 +74,7 @@ src\UI\MapSearchResults.lua
 src\UI\MapSearchOverlay.lua
 src\UI\MapSearchButton.lua
 src\UI\ResultsPreview.lua
+src\UI\ResultsTemplateEditor.lua
 src\UI\ResultsPage.lua
 src\UI\Options.lua
 src\UI\Compartment.lua

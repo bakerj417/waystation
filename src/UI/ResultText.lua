@@ -23,6 +23,8 @@ ResultText.DISTANCE_COLOR = "ffffd100"
 ---@field place "zone"|"full"
 ---@field font string a key of ResultText.FONTS, or "default"
 ---@field size "small"|"normal"|"large"
+---@field advanced boolean the line is written as a template instead of ordered parts
+---@field template string? the advanced template (see ResultTemplate)
 
 ---@return WSResultSettings
 function ResultText.settings()
@@ -71,10 +73,24 @@ function ResultText.values(need, site, distance)
 end
 
 ---@param values table<WSResultPart, string?>
+---@param withoutDistance boolean? drop a trailing distance from an advanced template
 ---@return string
-local function compose(values)
+local function compose(values, withoutDistance)
   local settings = ResultText.settings()
+  if settings.advanced then
+    local template = ResultText.template()
+    if withoutDistance then template = ns.ResultTemplate.withoutTrailingDistance(template) end
+    return ns.ResultTemplate.render(template, values)
+  end
   return ns.ResultLayout.compose(values, settings.order, settings.hidden)
+end
+
+---The advanced template, or the one matching the simple settings when none is saved yet.
+---@return string
+function ResultText.template()
+  local settings = ResultText.settings()
+  if settings.template and settings.template ~= "" then return settings.template end
+  return ns.ResultTemplate.fromLayout(settings.order, settings.hidden)
 end
 
 ---The whole line, in the chosen order.
@@ -93,7 +109,7 @@ end
 function ResultText.describe(need, site)
   local values = ResultText.values(need, site, nil)
   values.distance = nil
-  return compose(values)
+  return compose(values, true)
 end
 
 ---`text` with the distance where the chosen order puts it.
@@ -107,6 +123,7 @@ end
 ---@return boolean whether the distance is the last part shown
 function ResultText.distanceLast()
   local settings = ResultText.settings()
+  if settings.advanced then return ns.ResultTemplate.distanceLast(ResultText.template()) end
   return ns.ResultLayout.distanceLast(settings.order, settings.hidden)
 end
 
@@ -150,5 +167,22 @@ end
 function ResultText.resetOrder()
   local settings = ResultText.settings()
   settings.order, settings.hidden = ns.ResultLayout.normalize(nil), {}
+  ns.events.fire("WS_RESULTS_CHANGED")
+end
+
+---Switches between ordered parts and a typed template; the first switch starts the template from
+---the current parts.
+---@param advanced boolean
+function ResultText.setAdvanced(advanced)
+  local settings = ResultText.settings()
+  if advanced then settings.template = ResultText.template() end
+  settings.advanced = advanced
+  ns.events.fire("WS_RESULTS_CHANGED")
+end
+
+---@param template string? nil starts again from the current parts
+function ResultText.setTemplate(template)
+  local settings = ResultText.settings()
+  settings.template = template or ns.ResultTemplate.fromLayout(settings.order, settings.hidden)
   ns.events.fire("WS_RESULTS_CHANGED")
 end
