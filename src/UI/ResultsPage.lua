@@ -1,7 +1,8 @@
 local _, ns = ...
 
 ---The "Search results" page under Waystation in Settings → AddOns: two live previews, the parts
----of a result line (show/hide, move up/down), and place-name, font and size steppers.
+---of a result line (show/hide, style, colour, move up/down) or an advanced template, and font and
+---size steppers.
 ---@class WSResultsPage
 local ResultsPage = {}
 ns.UI.ResultsPage = ResultsPage
@@ -29,28 +30,7 @@ ResultsPage.reset = nil
 ---@param onClick fun()
 ---@return table
 local function button(parent, label, width, onClick)
-  local b = CreateFrame("Button", nil, parent, "UIPanelButtonTemplate")
-  b:SetSize(width, 20)
-  b:SetText(label)
-  b:SetScript("OnClick", onClick)
-  return b
-end
-
----@param part WSResultPart
----@return table row
-local function partRow(part)
-  local frame, ResultText = ResultsPage.frame --[[@as table]], ns.UI.ResultText
-  local check = CreateFrame("CheckButton", nil, frame, "UICheckButtonTemplate")
-  check:SetSize(24, 24)
-  check:SetScript("OnClick", function(self) ResultText.setShown(part, self:GetChecked() and true or false) end)
-  local label = frame:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
-  label:SetPoint("LEFT", check, "RIGHT", 4, 0)
-  label:SetText(ns.L["PART_" .. part:upper()])
-  local up = button(frame, ns.L.RESULTS_UP, 44, function() ResultText.move(part, -1) end)
-  up:SetPoint("LEFT", check, "LEFT", 230, 0)
-  local down = button(frame, ns.L.RESULTS_DOWN, 52, function() ResultText.move(part, 1) end)
-  down:SetPoint("LEFT", up, "RIGHT", 4, 0)
-  return { check = check, label = label, up = up, down = down }
+  return ns.UI.ResultsPartRow.button(parent, label, width, function() onClick() end)
 end
 
 ---A "label" over "< value >" control that steps through `keys`, with its top left at `x`, `y`.
@@ -59,7 +39,7 @@ end
 ---@param label string
 ---@param keys string[]
 ---@param prefix string locale prefix for each key's label
----@param settingKey "place"|"font"|"size"
+---@param settingKey "font"|"size"
 local function stepper(x, y, label, keys, prefix, settingKey)
   local P, frame, ResultText = ResultsPage, ResultsPage.frame --[[@as table]], ns.UI.ResultText
   local caption = frame:CreateFontString(nil, "OVERLAY", "GameFontNormal")
@@ -68,7 +48,7 @@ local function stepper(x, y, label, keys, prefix, settingKey)
   local function step(delta)
     local current = 1
     for i, key in ipairs(keys) do if key == ResultText.settings()[settingKey] then current = i end end
-    ResultText.set(settingKey, keys[(current - 1 + delta) % #keys + 1])
+    ns.UI.ResultOptions.set(settingKey, keys[(current - 1 + delta) % #keys + 1])
   end
   local back = button(frame, "<", 24, function() step(-1) end)
   back:SetPoint("TOPLEFT", caption, "BOTTOMLEFT", 0, -4)
@@ -93,12 +73,13 @@ function ResultsPage.refresh()
   local order = ns.ResultLayout.normalize(settings.order)
   for index, part in ipairs(order) do
     local row = P.partRows[part]
-    for _, widget in ipairs({ row.check, row.label, row.up, row.down }) do widget:SetShown(not advanced) end
+    for _, widget in ipairs(row.widgets) do widget:SetShown(not advanced) end
     row.check:ClearAllPoints()
     row.check:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -(P.partsTop + (index - 1) * P.PART_ROW))
     row.check:SetChecked(not settings.hidden[part])
     row.up:SetEnabled(index > 1)
     row.down:SetEnabled(index < #order)
+    ns.UI.ResultsPartRow.refresh(row, part, settings)
   end
   for _, s in ipairs(P.steppers) do s.refresh() end
 end
@@ -117,8 +98,8 @@ local function create()
   local panel, map = ns.UI.Panel, ns.UI.MapSearchOverlay
   local y = ns.UI.ResultsPreview.add(frame, L.RESULTS_PREVIEW_MAP, map.WIDTH - 2 * map.PADDING, true, 64)
   y = ns.UI.ResultsPreview.add(frame, L.RESULTS_PREVIEW_PANEL, panel.WIDTH - 2 * panel.PADDING, false, y)
-  local steps = { { L.OPT_PLACE, ResultText.PLACES, "PLACE_", "place" },
-    { L.OPT_FONT, ResultText.FONT_KEYS, "FONT_", "font" }, { L.OPT_TEXT_SIZE, ResultText.SIZE_KEYS, "SIZE_", "size" } }
+  local steps = { { L.OPT_FONT, ResultText.FONT_KEYS, "FONT_", "font" },
+    { L.OPT_TEXT_SIZE, ResultText.SIZE_KEYS, "SIZE_", "size" } }
   for index, step in ipairs(steps) do
     stepper(16 + (index - 1) * P.STEPPER_COLUMN, y, step[1], step[2], step[3], step[4])
   end
@@ -127,8 +108,8 @@ local function create()
   P.heading:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -(y + 30))
   P.partsTop = y + 52
   ns.UI.ResultsTemplateEditor.create(frame, y, P.partsTop)
-  for _, part in ipairs(ns.ResultLayout.PARTS) do P.partRows[part] = partRow(part) end
-  P.reset = button(frame, L.RESULTS_RESET, 110, ResultText.resetOrder)
+  for _, part in ipairs(ns.ResultLayout.PARTS) do P.partRows[part] = ns.UI.ResultsPartRow.create(frame, part) end
+  P.reset = button(frame, L.RESULTS_RESET, 110, ns.UI.ResultOptions.resetOrder)
   P.reset:SetPoint("TOPLEFT", frame, "TOPLEFT", 20, -(P.partsTop + #ns.ResultLayout.PARTS * P.PART_ROW + 6))
   ResultsPage.refresh()
 end

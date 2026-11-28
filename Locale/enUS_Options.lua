@@ -47,7 +47,7 @@ L.OPT_WAYPOINT_NATIVE = "Built-in map pin"
 L.OPT_WAYPOINT_TIP = "How Waystation shows the way. TomTom is used only when it is installed; otherwise the game's own map pin and arrow."
 
 L.RESULTS_PAGE = "Search results"
-L.RESULTS_INTRO = "Choose what each result line shows and in what order. The preview updates as you change things."
+L.RESULTS_INTRO = "Choose what each result line shows, how and in what order. Right-click a style or colour to go back one."
 L.RESULTS_PREVIEW_PANEL = "Preview: search panel"
 L.RESULTS_PREVIEW_MAP = "Preview: world map search"
 L.RESULTS_PARTS = "Line parts, in order"
@@ -59,23 +59,35 @@ L.RESULTS_TEMPLATE = "Your line"
 L.RESULTS_TEMPLATE_RESET = "Start from parts"
 L.RESULTS_TEMPLATE_GUIDE = table.concat({
   "Words in braces are swapped for that part of the result:",
-  "   {distance}   how far away, in yards",
-  "   {price}   vendor price (tools and reagents)",
-  "   {name}   station, trainer or item",
-  "   {vendor}   vendor or NPC name",
-  "   {place}   where it is (see Place name)",
+  "   {distance}  yards     {price}  vendor price     {name}  station or item",
+  "   {vendor}  vendor or NPC     {place}  where it is",
+  "Add a style or colour after a colon: {vendor:initial}  {vendor:first}",
+  "   {place:full}  {name:green}  {vendor:first:grey}  {price:ff8800}",
+  "Colour any text with {red}like this{/}. Colours: white, gold, grey, green,",
+  "   blue, purple, orange, red, or a hex code such as {33ccff}.",
   "Text in [square brackets] disappears when a part inside it is empty, so",
   "[ ({vendor})] shows nothing for an anvil. End the line with {distance} to",
   "put the yards on the right in the world map search.",
 }, "\n")
-L.PART_DISTANCE = "Distance (yards)"
-L.PART_PRICE = "Price (tools and reagents)"
-L.PART_NAME = "Name (station, trainer or item)"
-L.PART_VENDOR = "Vendor or NPC name"
+L.PART_DISTANCE = "Distance"
+L.PART_PRICE = "Price"
+L.PART_NAME = "Name"
+L.PART_VENDOR = "Vendor / NPC"
 L.PART_PLACE = "Place"
-L.OPT_PLACE = "Place name"
-L.PLACE_ZONE = "Zone only"
-L.PLACE_FULL = "Zone and spot"
+L.STYLE_VENDOR_FULL = "Neal Allen"
+L.STYLE_VENDOR_INITIAL = "Neal A."
+L.STYLE_VENDOR_FIRST = "Neal"
+L.STYLE_PLACE_ZONE = "Zone only"
+L.STYLE_PLACE_FULL = "Zone and spot"
+L.COLOR_DEFAULT = "Default"
+L.COLOR_WHITE = "White"
+L.COLOR_GOLD = "Gold"
+L.COLOR_GREY = "Grey"
+L.COLOR_GREEN = "Green"
+L.COLOR_BLUE = "Blue"
+L.COLOR_PURPLE = "Purple"
+L.COLOR_ORANGE = "Orange"
+L.COLOR_RED = "Red"
 L.OPT_FONT = "Result font"
 L.OPT_FONT_TIP = "Font for result lines in the panel and the world-map search. The quick menu always uses the game's menu font."
 L.FONT_DEFAULT = "Game default"
