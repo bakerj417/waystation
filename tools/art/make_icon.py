@@ -1,12 +1,14 @@
 """Draws the Waystation icon (a gold map pin with an anvil inside) into Media/Icon.tga.
 
-Usage: python3 -I tools/art/make_icon.py
+Usage: python3 -I tools/art/make_icon.py [--png <path> <size>]
+With --png it also writes a large PNG (e.g. 400 px for the CurseForge project avatar).
 Shapes are signed distance fields rendered with supersampling, so no image library is needed.
 Output is a 64x64 uncompressed 32-bit TGA, which the client loads as a texture. Deterministic.
 """
 import math
 import struct
 import sys
+import zlib
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[2] / "Media" / "Icon.tga"
@@ -79,8 +81,8 @@ def sample(x, y, aa):
     return lerp(color, (0.0, 0.0, 0.0), 0.55 * (1 - edge / BORDER)) if edge < BORDER else color
 
 
-def render(size):
-    aa, n = 1.5 / size, SAMPLES
+def render(size, n=SAMPLES):
+    aa = 1.5 / size
     rows = []
     for py in range(size):
         row = []
@@ -103,11 +105,26 @@ def write_tga(path, rows):
     path.write_bytes(header + body)
 
 
-def main():
+def write_png(path, rows):
+    raw = b"".join(b"\x00" + bytes(v for px in row for v in px) for row in rows)
+
+    def chunk(kind, data):
+        return struct.pack(">I", len(data)) + kind + data + struct.pack(">I", zlib.crc32(kind + data) & 0xFFFFFFFF)
+    header = struct.pack(">IIBBBBB", len(rows[0]), len(rows), 8, 2, 0, 0, 0)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    signature = b"\x89PNG\r\n\x1a\n"
+    path.write_bytes(signature + chunk(b"IHDR", header) + chunk(b"IDAT", zlib.compress(raw, 9)) + chunk(b"IEND", b""))
+
+
+def main(argv):
     write_tga(OUT, render(SIZE))
     print(f"wrote {OUT}")
+    if len(argv) == 3 and argv[0] == "--png":
+        path = Path(argv[1])
+        write_png(path, render(int(argv[2]), 2))
+        print(f"wrote {path}")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(sys.argv[1:]))
