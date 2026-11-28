@@ -46,6 +46,8 @@ function FakeWow.install(overrides)
     HasFocus = function(self) return self.focused == true end,
     SetEnabled = function(self, enabled) self.enabled = enabled end,
     IsEnabled = function(self) return self.enabled end,
+    SetChecked = function(self, checked) self.checked = checked and true or false end,
+    GetChecked = function(self) return self.checked end,
     SetHeight = function(self, height) self.height = height end,
     SetSize = function(self, width, height) self.width, self.height = width, height end,
     SetAlpha = function(self, alpha) self.alpha = alpha end,
@@ -155,6 +157,12 @@ function FakeWow.install(overrides)
     VarType = { Boolean = "boolean", String = "string", Number = "number" },
     RegisterVerticalLayoutCategory = function(name) return { name = name, GetID = function() return 77 end } end,
     RegisterAddOnCategory = function(category) table.insert(state.settings.categories, category) end,
+    RegisterCanvasLayoutSubcategory = function(parent, frame, name)
+      local sub = { parent = parent, frame = frame, name = name }
+      state.settings.subcategories = state.settings.subcategories or {}
+      table.insert(state.settings.subcategories, sub)
+      return sub
+    end,
     RegisterProxySetting = setting("proxy"),
     CreateCheckbox = control("checkbox"),
     CreateSlider = control("slider"),

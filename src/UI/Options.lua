@@ -1,7 +1,7 @@
 local _, ns = ...
 
----The Waystation page under the game's Settings → AddOns: waypoint style, how result lines look,
----map pin look and the world-map search.
+---The Waystation page under the game's Settings → AddOns: waypoint style, map pin look and the
+---world-map search, with the "Search results" page (ResultsPage) nested under it.
 ---Every control is a proxy setting over ns.db.profile, so the slash commands and quick buttons
 ---stay in sync with it.
 ---@class WSOptions
@@ -96,29 +96,15 @@ local function addWaypointControl(category)
     { { "auto", L.OPT_WAYPOINT_TOMTOM }, { "native", L.OPT_WAYPOINT_NATIVE } }, L.OPT_WAYPOINT_TIP)
 end
 
----@param category table
-local function addResultControls(category)
-  local L, ResultText = ns.L, ns.UI.ResultText
-  local settings = ResultText.settings()
-  checkbox(category, "DistanceFirst", L.OPT_DISTANCE_FIRST, function() return settings.distanceFirst end,
-    function(value) ResultText.set("distanceFirst", value) end, L.OPT_DISTANCE_FIRST_TIP)
-  dropdown(category, "Detail", L.OPT_DETAIL, "short", function() return settings.detail end,
-    function(value) ResultText.set("detail", value) end, choicesFor(ResultText.DETAILS, "DETAIL_"), L.OPT_DETAIL_TIP)
-  dropdown(category, "Font", L.OPT_FONT, "default", function() return settings.font end,
-    function(value) ResultText.set("font", value) end, choicesFor(ResultText.FONT_KEYS, "FONT_"), L.OPT_FONT_TIP)
-  dropdown(category, "TextSize", L.OPT_TEXT_SIZE, "normal", function() return settings.size end,
-    function(value) ResultText.set("size", value) end, choicesFor(ResultText.SIZE_KEYS, "SIZE_"), L.OPT_TEXT_SIZE_TIP)
-end
-
 function Options.register()
   if Options.category or not Settings or not Settings.RegisterVerticalLayoutCategory then return end
   local category = Settings.RegisterVerticalLayoutCategory(ns.L.ADDON)
   addWaypointControl(category)
   checkbox(category, "MinimapButton", ns.L.OPT_MINIMAP, ns.UI.MinimapButton.isShown, ns.UI.MinimapButton.setShown,
     ns.L.OPT_MINIMAP_TIP)
-  addResultControls(category)
   addPinControls(category)
   addMapSearchControls(category)
+  ns.UI.ResultsPage.register(category)
   Settings.RegisterAddOnCategory(category)
   Options.category = category
 end

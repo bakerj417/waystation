@@ -102,14 +102,14 @@ local function show(where, index, y, title, detail, iconTexture)
   row.button:Show()
 end
 
----Title and right-hand text of a row: with "distance first" the distance leads the title,
----otherwise it sits on the right.
+---Title and right-hand text of a row: when the distance is the last part shown it sits on the
+---right, otherwise the whole line is the title.
 ---@param hit WSSearchHit
 ---@return string title
 ---@return string detail
 function MapSearchResults.textFor(hit)
   local ResultText = ns.UI.ResultText
-  if ResultText.settings().distanceFirst then return ResultText.line(hit.need, hit.site, hit.distance), "" end
+  if not ResultText.distanceLast() then return ResultText.line(hit.need, hit.site, hit.distance), "" end
   return ResultText.describe(hit.need, hit.site), ResultText.distance(hit.distance)
 end
 

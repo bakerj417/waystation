@@ -24,7 +24,7 @@ local _, ns = ...
 local SavedVariables = {}
 ns.SavedVariables = SavedVariables
 
-SavedVariables.SCHEMA = 1
+SavedVariables.SCHEMA = 2
 
 ---@return WSDatabase
 function SavedVariables.defaults()
@@ -37,7 +37,10 @@ function SavedVariables.defaults()
       mapSearch = { enabled = true, corner = "BOTTOMRIGHT" },
       strip = { enabled = true, host = "auto" },
       waypoint = { strategy = "auto" },
-      results = { distanceFirst = true, detail = "short", font = "default", size = "normal" },
+      results = {
+        order = { "distance", "price", "name", "vendor", "place" }, hidden = {}, place = "zone",
+        font = "default", size = "normal",
+      },
       faction = { includeNeutral = true, includeContested = true, includeHostile = false },
       aznavHandoff = true,
       learning = true,
@@ -72,6 +75,15 @@ local migrations = {
       db.profile = db.settings
       db.settings = nil
     end
+  end,
+  [1] = function(db)
+    local results = type(db.profile) == "table" and db.profile.results
+    if type(results) ~= "table" then return end
+    results.order = results.distanceFirst == false and { "price", "name", "vendor", "place", "distance" }
+      or { "distance", "price", "name", "vendor", "place" }
+    results.hidden = results.detail == "name" and { vendor = true, place = true } or {}
+    results.place = results.detail == "full" and "full" or "zone"
+    results.distanceFirst, results.detail = nil, nil
   end,
 }
 

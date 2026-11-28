@@ -20,7 +20,7 @@ describe("the whole addon in a fake client", function()
   it("loads every TOC file and prints a healthy status line at login", function()
     local state = boot()
     assert.is_truthy(printedMatching(state, "Waystation dev — build 1%.60%.1%.71139 — health OK"))
-    assert.are.equal(1, _G.WaystationDB.schema)
+    assert.are.equal(2, _G.WaystationDB.schema)
     assert.are.equal("ok", _G.WaystationDB.health.ok and "ok" or "failed")
   end)
 

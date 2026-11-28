@@ -8,13 +8,12 @@ local function boot()
   return state, ns
 end
 
----@param state table
----@param variable string
-local function control(state, variable)
-  for _, c in ipairs(state.settings.controls) do
-    if c.setting.variable == variable then return c end
-  end
-  return nil
+---Clicks a page button, or sets a checkbox and clicks it.
+---@param widget table
+---@param checked boolean?
+local function click(widget, checked)
+  if checked ~= nil then widget:SetChecked(checked) end
+  widget.scripts.OnClick(widget)
 end
 
 describe("result lines", function()
@@ -45,37 +44,77 @@ describe("result lines", function()
     assert.are.equal("1g 5c", plain(10005))
   end)
 
-  it("follow the order and detail settings and refresh the open panel and map search", function()
+  it("follow the shown parts and their order from the Search results page, refreshing open searches", function()
     local state, ns = boot()
-    local ResultText = ns.UI.ResultText
+    local ResultText, rows = ns.UI.ResultText, ns.UI.ResultsPage.partRows
+    assert.are.equal("Search results", state.settings.subcategories[1].name)
     local site = { name = "Darkshire - Barkeep Hann", npcNames = {} }
     ns.UI.Panel.toggle()
     ns.UI.PanelSearch.box:SetText("anvil stormwind")
     ns.UI.MapSearchOverlay.open()
     ns.UI.MapSearchOverlay.box:SetText("anvil")
-    control(state, "Waystation_Detail").setting.set("full")
+    ResultText.set("place", "full")
     assert.are.equal("7 yd  ·  Anvil — Darkshire - Barkeep Hann", FakeWow.plain(ResultText.line("anvil", site, 7)))
-    control(state, "Waystation_Detail").setting.set("name")
+    click(rows.place.check, false)
     assert.are.equal("7 yd  ·  Anvil", FakeWow.plain(ResultText.line("anvil", site, 7)))
     assert.are.equal("Anvil", FakeWow.plain(ns.UI.PanelSearch.rows.rows[1].label.text):match("Anvil$"))
-    control(state, "Waystation_DistanceFirst").setting.set(false)
+    for _ = 1, 4 do click(rows.distance.down) end
     assert.are.equal("Anvil  ·  7 yd", FakeWow.plain(ResultText.line("anvil", site, 7)))
+    assert.is_false(rows.distance.down.enabled)
+    assert.is_false(rows.price.up.enabled)
     local row = ns.UI.MapSearchResults.rows[1]
     assert.are.equal("Anvil", FakeWow.plain(row.title.text))
     assert.is_truthy(FakeWow.plain(row.detail.text):find("^%d+ yd$"))
+    click(rows.name.down)
+    assert.are.equal("Anvil  ·  7 yd", FakeWow.plain(ResultText.line("anvil", site, 7)))
+    ResultText.resetOrder()
+    assert.is_true(rows.place.check.checked)
+    assert.are.equal("7 yd  ·  Anvil — Darkshire - Barkeep Hann", FakeWow.plain(ResultText.line("anvil", site, 7)))
   end)
 
-  it("restyle result rows with the chosen font and size, and back", function()
-    local state, ns = boot()
+  it("show a live preview that changes with the settings", function()
+    local _, ns = boot()
+    local Preview, ResultText = ns.UI.ResultsPreview, ns.UI.ResultText
+    local map, panel = Preview.boxes[#Preview.boxes - 1], Preview.boxes[#Preview.boxes]
+    assert.are.equal("397 yd  ·  18c  ·  Blacksmith Hammer (Neal Allen) — Menethil Harbor", FakeWow.plain(panel.rows[2].title.text))
+    assert.are.equal("869 yd  ·  25c for 5  ·  Shiny Red Apple (Barkeep Kelly) — Southshore", FakeWow.plain(map.rows[3].title.text))
+    ResultText.move("distance", 9)
+    ResultText.setShown("price", false)
+    assert.are.equal("Blacksmith Hammer (Neal Allen) — Menethil Harbor  ·  397 yd", FakeWow.plain(panel.rows[2].title.text))
+    assert.are.equal("Blacksmith Hammer (Neal Allen) — Menethil Harbor", FakeWow.plain(map.rows[2].title.text))
+    assert.are.equal("397 yd", FakeWow.plain(map.rows[2].detail.text))
+    ResultText.move("vendor", -2)
+    assert.are.equal("Neal Allen  ·  Blacksmith Hammer — Menethil Harbor  ·  397 yd", FakeWow.plain(panel.rows[2].title.text))
+  end)
+
+  it("restyle result rows and the preview with the chosen font and size, and back", function()
+    local _, ns = boot()
+    local ResultText = ns.UI.ResultText
     ns.UI.Panel.toggle()
     ns.UI.PanelSearch.box:SetText("anvil")
-    control(state, "Waystation_Font").setting.set("arial")
-    control(state, "Waystation_TextSize").setting.set("large")
+    ResultText.set("font", "arial")
+    ResultText.set("size", "large")
     local label = ns.UI.PanelSearch.rows.rows[1].label
     assert.are.same({ "Fonts\\ARIALN.TTF", 14, "" }, label.font)
-    assert.are.equal(5, #control(state, "Waystation_Font").options())
-    control(state, "Waystation_Font").setting.set("default")
-    control(state, "Waystation_TextSize").setting.set("small")
+    assert.are.equal("Fonts\\ARIALN.TTF", ns.UI.ResultsPreview.boxes[1].rows[1].title.font[1])
+    assert.are.equal("Arial Narrow", ns.UI.ResultsPage.steppers[2].value.text)
+    ResultText.set("font", "default")
+    ResultText.set("size", "small")
     assert.are.same({ "Fonts\\FRIZQT__.TTF", 10, "" }, label.font)
+  end)
+
+  it("carry the old distance-first and detail settings over", function()
+    local _, ns = boot()
+    local db = ns.SavedVariables.prepare({ schema = 1, profile = { results = {
+      distanceFirst = false, detail = "name", font = "arial", size = "large" } } })
+    local results = db.profile.results
+    assert.are.same({ "price", "name", "vendor", "place", "distance" }, results.order)
+    assert.are.same({ vendor = true, place = true }, results.hidden)
+    assert.are.equal("zone", results.place)
+    assert.are.equal("arial", results.font)
+    assert.is_nil(results.detail)
+    local full = ns.SavedVariables.prepare({ schema = 1, profile = { results = { distanceFirst = true, detail = "full" } } })
+    assert.are.equal("full", full.profile.results.place)
+    assert.are.equal("distance", full.profile.results.order[1])
   end)
 end)

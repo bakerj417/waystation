@@ -1,13 +1,14 @@
 local _, ns = ...
 
 ---One place that turns a result (need, site, distance) into a line of text, and styles the font of
----result rows, following the "Results" settings: distance first or last, how much detail, font face
----and size. Used by the quick menu, the panel, the world-map search and /ws find.
+---result rows, following the "Search results" settings: which parts show and in what order, how
+---long place names are, font face and size. Used by the quick menu, the panel, the world-map search,
+---/ws find and the live preview on the settings page.
 ---@class WSResultText
 local ResultText = {}
 ns.UI.ResultText = ResultText
 
-ResultText.DETAILS = { "full", "short", "name" }
+ResultText.PLACES = { "zone", "full" }
 ResultText.FONT_KEYS = { "default", "friz", "arial", "morpheus", "skurri" }
 ResultText.FONTS = {
   friz = "Fonts\\FRIZQT__.TTF", arial = "Fonts\\ARIALN.TTF", morpheus = "Fonts\\MORPHEUS.TTF", skurri = "Fonts\\SKURRI.TTF",
@@ -15,11 +16,11 @@ ResultText.FONTS = {
 ResultText.SIZE_KEYS = { "small", "normal", "large" }
 ResultText.SIZE_STEPS = { small = -2, normal = 0, large = 2 }
 ResultText.DISTANCE_COLOR = "ffffd100"
-ResultText.SEPARATOR = "  ·  "
 
 ---@class WSResultSettings
----@field distanceFirst boolean
----@field detail "full"|"short"|"name"
+---@field order WSResultPart[]
+---@field hidden table<string, boolean>
+---@field place "zone"|"full"
 ---@field font string a key of ResultText.FONTS, or "default"
 ---@field size "small"|"normal"|"large"
 
@@ -52,42 +53,61 @@ function ResultText.price(kind)
   return text
 end
 
----What the result is and where, at the chosen detail level, without the distance. Items vendors
----sell lead with their price.
+---The text of every part of a result line; parts that don't apply are nil.
 ---@param need WSNeed?
 ---@param site WSSite
----@return string
-function ResultText.describe(need, site)
-  local detail = ResultText.settings().detail
-  local kind = need and ns.Kinds.get(need)
-  if not kind then return site.name end
-  local text
-  if detail == "name" then
-    text = kind.label
-  else
-    local place = detail == "full" and site.name or ResultText.zone(site.name)
-    text = ns.L.RESULT_WHAT_WHERE:format(ns.UI.Navigate.label(need, site), place)
-  end
-  local price = ResultText.price(kind)
-  return price and price .. ResultText.SEPARATOR .. text or text
-end
-
----Puts the (coloured) distance before or after `text`, as set.
----@param text string
 ---@param distance number?
----@return string
-function ResultText.withDistance(text, distance)
-  local yards = ResultText.distance(distance)
-  if ResultText.settings().distanceFirst then return yards .. ResultText.SEPARATOR .. text end
-  return text .. ResultText.SEPARATOR .. yards
+---@return table<WSResultPart, string?>
+function ResultText.values(need, site, distance)
+  local kind = need and ns.Kinds.get(need)
+  if not kind then return { distance = ResultText.distance(distance), name = site.name } end
+  return {
+    distance = ResultText.distance(distance),
+    price = ResultText.price(kind),
+    name = kind.label,
+    vendor = site.npcNames[need],
+    place = ResultText.settings().place == "full" and site.name or ResultText.zone(site.name),
+  }
 end
 
+---@param values table<WSResultPart, string?>
+---@return string
+local function compose(values)
+  local settings = ResultText.settings()
+  return ns.ResultLayout.compose(values, settings.order, settings.hidden)
+end
+
+---The whole line, in the chosen order.
 ---@param need WSNeed?
 ---@param site WSSite
 ---@param distance number?
 ---@return string
 function ResultText.line(need, site, distance)
-  return ResultText.withDistance(ResultText.describe(need, site), distance)
+  return compose(ResultText.values(need, site, distance))
+end
+
+---The line without the distance.
+---@param need WSNeed?
+---@param site WSSite
+---@return string
+function ResultText.describe(need, site)
+  local values = ResultText.values(need, site, nil)
+  values.distance = nil
+  return compose(values)
+end
+
+---`text` with the distance where the chosen order puts it.
+---@param text string
+---@param distance number?
+---@return string
+function ResultText.withDistance(text, distance)
+  return compose({ distance = ResultText.distance(distance), name = text })
+end
+
+---@return boolean whether the distance is the last part shown
+function ResultText.distanceLast()
+  local settings = ResultText.settings()
+  return ns.ResultLayout.distanceLast(settings.order, settings.hidden)
 end
 
 ---Applies the chosen face and size to a result font string, relative to its template's font.
@@ -104,9 +124,31 @@ function ResultText.style(fontString)
   fontString:SetFont(face, base.size + (ResultText.SIZE_STEPS[settings.size] or 0), base.flags)
 end
 
----@param key "distanceFirst"|"detail"|"font"|"size"
----@param value boolean|string
+---@param key "place"|"font"|"size"
+---@param value string
 function ResultText.set(key, value)
   ResultText.settings()[key] = value
+  ns.events.fire("WS_RESULTS_CHANGED")
+end
+
+---@param part WSResultPart
+---@param shown boolean
+function ResultText.setShown(part, shown)
+  ResultText.settings().hidden[part] = not shown or nil
+  ns.events.fire("WS_RESULTS_CHANGED")
+end
+
+---@param part WSResultPart
+---@param delta integer -1 moves it earlier in the line, 1 later
+function ResultText.move(part, delta)
+  local settings = ResultText.settings()
+  settings.order = ns.ResultLayout.move(settings.order, part, delta)
+  ns.events.fire("WS_RESULTS_CHANGED")
+end
+
+---Back to the default order with every part shown.
+function ResultText.resetOrder()
+  local settings = ResultText.settings()
+  settings.order, settings.hidden = ns.ResultLayout.normalize(nil), {}
   ns.events.fire("WS_RESULTS_CHANGED")
 end
