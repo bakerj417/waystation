@@ -55,6 +55,7 @@ function FakeWow.install(overrides)
       return font[1], font[2], font[3]
     end,
     GetHeight = function(self) return self.height end,
+    GetStringHeight = function(self) return self.text and 12 * math.ceil(#self.text / 60) or 0 end,
     SetPoint = function(self, ...) self.point = { ... } end,
     GetLeft = function(self) return self.left end,
     GetTop = function(self) return self.top end,

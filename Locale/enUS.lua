@@ -8,7 +8,7 @@ ns.L = {
   HEALTH_FAILED = "%d check(s) failed (%s)",
   DEBUG_ON = "debug log on",
   DEBUG_OFF = "debug log off",
-  UNKNOWN_COMMAND = "unknown command or station '%s'. Try /ws, /ws panel, /ws find <text>, /ws anvil, /ws check.",
+  UNKNOWN_COMMAND = "unknown command or station '%s'. Type /ws help to see everything you can do.",
 
   DISTANCE = "%d yd",
   OTHER_CONTINENT = "other continent",
@@ -39,6 +39,7 @@ ns.L = {
   TOOLTIP_HINT_RIGHT = "Right-click: search and quick buttons",
   TOOLTIP_HINT_SHIFT = "Shift-click: self-check",
   TOOLTIP_HINT_MIDDLE = "Middle-click: hide this button",
+  TOOLTIP_HINT_HELP = "Type /ws help for help",
   MINIMAP_HIDDEN = "minimap button hidden. Bring it back with /ws minimap or in Settings → AddOns → Waystation.",
   MINIMAP_SHOWN = "minimap button shown.",
   TOOLTIP_PROFESSIONS = "Professions: %s",

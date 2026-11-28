@@ -38,6 +38,7 @@ function MinimapButton.tooltip(tooltip)
   tooltip:AddLine(L.TOOLTIP_HINT_RIGHT, 0.5, 0.8, 1)
   tooltip:AddLine(L.TOOLTIP_HINT_SHIFT, 0.5, 0.8, 1)
   tooltip:AddLine(L.TOOLTIP_HINT_MIDDLE, 0.5, 0.8, 1)
+  tooltip:AddLine(L.TOOLTIP_HINT_HELP, 0.5, 0.8, 1)
 end
 
 ---@param shown boolean

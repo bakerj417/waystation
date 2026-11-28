@@ -24,5 +24,6 @@ First public release for WoW: Forever 1.60.1.
 - Settings page (Settings → AddOns → Waystation, `/ws options`); every feature can be turned off.
 - Result lines lead with the distance (gold), then name, vendor and zone. Settings: distance first or last, detail (full / short / name only), and the font and text size of panel and map-search results.
 - `/ws report` gives a link to a prefilled bug report; `/ws check` runs a health check.
+- `/ws help`: four short help pages (getting started, searching, commands, mouse and buttons). Middle-click hides the minimap button; `/ws minimap` brings it back.
 - Minimap button when LibDBIcon is loaded by another addon, plus an addon compartment entry.
 - Data for every profession from the CMaNGOS classic database, checked against pfQuest and the Forever 1.60.1 recipe data.

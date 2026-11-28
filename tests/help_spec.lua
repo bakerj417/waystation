@@ -1,0 +1,27 @@
+local FakeWow = require("helpers.fake_wow")
+
+describe("/ws help", function()
+  it("opens page one and pages through every page with Back and Next", function()
+    local state = FakeWow.install()
+    local ns = FakeWow.loadAddon()
+    FakeWow.fire(state, "ADDON_LOADED", "Waystation")
+    FakeWow.fire(state, "PLAYER_LOGIN")
+    _G.SlashCmdList.WAYSTATION("help")
+    local Help, pages = ns.UI.HelpPanel, ns.L.HELP_PAGES
+    local frame = Help.frame
+    assert.is_true(frame.shown)
+    assert.are.equal("Waystation — Getting started", frame.title.text)
+    assert.are.same({ "Page 1 of " .. #pages, false, true }, { frame.pageLabel.text, frame.back.enabled, frame.next.enabled })
+    assert.is_true(frame.height > Help.HEADER + Help.FOOTER)
+    frame.next.scripts.OnClick(frame.next)
+    assert.are.equal("anvil", Help.rows[1].key.text)
+    for _ = 1, 5 do frame.next.scripts.OnClick(frame.next) end
+    assert.are.same({ #pages, false, true }, { Help.page, frame.next.enabled, frame.back.enabled })
+    frame.back.scripts.OnClick(frame.back)
+    assert.are.equal(#pages - 1, Help.page)
+    _G.SlashCmdList.WAYSTATION("help")
+    assert.is_false(frame.shown)
+    _G.SlashCmdList.WAYSTATION("teleporter")
+    assert.is_truthy(state.printed[#state.printed]:find("/ws help", 1, true))
+  end)
+end)
