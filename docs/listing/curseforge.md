@@ -33,6 +33,7 @@ Works for **every profession**, **Alliance and Horde**.
 - **World map search**: a clean Spotlight-style search over the map. Drag its button anywhere.
 - **Faction aware**: never sends you into a hostile town; Booty Bay, Gadgetzan and other neutral towns count for both sides. Nothing on your continent? It points you to the nearest city that has one.
 - **TomTom** arrow when TomTom is installed; otherwise (or if you prefer) the game's built-in map pin.
+- **Your results, your way**: choose which parts each result line shows (distance, price, name, vendor, place), their order, style and colour, the font and the text size, with a live preview. Or turn on **Advanced** and write the line yourself, e.g. `{name:gold} — {vendor:initial} [{price}] {distance}`.
 - **Every feature can be switched off** (Settings → AddOns → Waystation, or `/ws options`).
 
 ## Commands

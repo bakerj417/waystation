@@ -12,7 +12,7 @@ Click the minimap button and Waystation lists the closest place for each thing y
 - **World map pins:** stations, trainers and vendors for your professions on the world map. Change their size and opacity, show only yours or all of them, or turn them off with one click.
 - **World map search:** a small search button on the world map opens a Spotlight-style search; drag the button anywhere so it never covers anything.
 - **Faction aware:** never sends you into a hostile town; neutral towns like Booty Bay and Gadgetzan count for both factions. If nothing is on your continent, it points you to the nearest city that has one.
-- **Your style:** results lead with the distance so it is never cut off. Choose distance first or last, how much detail (full, short or name only), and the font and text size.
+- **Your results, your way:** choose which parts each result line shows (distance, price, name, vendor, place), their order, style and colour, the font and the text size, with a live preview on the settings page. Or turn on **Advanced** and write the line yourself, e.g. `{name:gold} — {vendor:initial} [{price}] {distance}`.
 - **Settings page:** Settings → AddOns → Waystation, or `/ws options`. Every feature can be switched off.
 
 Waystation only shows information and sets waypoints. It never automates gameplay.
