@@ -78,6 +78,7 @@ src\UI\MapSearchOverlay.lua
 src\UI\MapSearchButton.lua
 src\UI\ResultsPreview.lua
 src\UI\ResultsPartRow.lua
+src\UI\ResultsTemplateGuide.lua
 src\UI\ResultsTemplateEditor.lua
 src\UI\ResultsPage.lua
 src\UI\Options.lua

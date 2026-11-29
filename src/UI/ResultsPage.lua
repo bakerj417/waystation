@@ -105,9 +105,9 @@ local function create()
   end
   y = y + P.STEPPER_HEIGHT
   P.heading = frame:CreateFontString(nil, "OVERLAY", "GameFontNormal")
-  P.heading:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -(y + 30))
-  P.partsTop = y + 52
-  ns.UI.ResultsTemplateEditor.create(frame, y, P.partsTop)
+  P.heading:SetPoint("TOPLEFT", frame, "TOPLEFT", 16, -(y + 14))
+  P.partsTop = y + 36
+  ns.UI.ResultsTemplateEditor.create(frame, y + 8, P.partsTop)
   for _, part in ipairs(ns.ResultLayout.PARTS) do P.partRows[part] = ns.UI.ResultsPartRow.create(frame, part) end
   P.reset = button(frame, L.RESULTS_RESET, 110, ns.UI.ResultOptions.resetOrder)
   P.reset:SetPoint("TOPLEFT", frame, "TOPLEFT", 20, -(P.partsTop + #ns.ResultLayout.PARTS * P.PART_ROW + 6))

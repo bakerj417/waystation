@@ -54,21 +54,32 @@ L.RESULTS_PARTS = "Line parts, in order"
 L.RESULTS_UP = "Up"
 L.RESULTS_DOWN = "Down"
 L.RESULTS_RESET = "Reset order"
-L.RESULTS_ADVANCED = "Advanced: type the line yourself"
+L.RESULTS_ADVANCED = "Advanced: write the line yourself"
 L.RESULTS_TEMPLATE = "Your line"
 L.RESULTS_TEMPLATE_RESET = "Start from parts"
-L.RESULTS_TEMPLATE_GUIDE = table.concat({
-  "Words in braces are swapped for that part of the result:",
-  "   {distance}  yards     {price}  vendor price     {name}  station or item",
-  "   {vendor}  vendor or NPC     {place}  where it is",
-  "Add a style or colour after a colon: {vendor:initial}  {vendor:first}",
-  "   {place:full}  {name:green}  {vendor:first:grey}  {price:ff8800}",
-  "Colour any text with {red}like this{/}. Colours: white, gold, grey, green,",
-  "   blue, purple, orange, red, or a hex code such as {33ccff}.",
-  "Text in [square brackets] disappears when a part inside it is empty, so",
-  "[ ({vendor})] shows nothing for an anvil. End the line with {distance} to",
-  "put the yards on the right in the world map search.",
-}, "\n")
+---Two columns of sections; each row is { what to type, what it does }.
+L.RESULTS_GUIDE = {
+  {
+    { title = "Parts", rows = {
+      { "{distance}", "Yards away" }, { "{price}", "Vendor price" }, { "{name}", "Station or item" },
+      { "{vendor}", "Vendor or NPC" }, { "{place}", "Where it is" },
+    } },
+    { title = "Styles", rows = {
+      { "{vendor:initial}", "Neal A." }, { "{vendor:first}", "Neal" }, { "{place:full}", "Zone and spot" },
+    } },
+  },
+  {
+    { title = "Colours", rows = {
+      { "{name:green}", "Colour one part" }, { "{price:ff8800}", "Any hex colour" },
+      { "{red}text{/}", "Colour any text" },
+      { "", "white, gold, grey, green, blue, purple, orange, red" },
+    } },
+    { title = "Tips", rows = {
+      { "[ ({vendor})]", "Hidden if a part inside is empty" },
+      { "... {distance}", "At the end: yards on the right" },
+    } },
+  },
+}
 L.PART_DISTANCE = "Distance"
 L.PART_PRICE = "Price"
 L.PART_NAME = "Name"

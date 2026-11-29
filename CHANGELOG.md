@@ -2,6 +2,11 @@
 
 All notable changes to Waystation. Versions follow [Semantic Versioning](https://semver.org).
 
+## [1.0.1] - 2026-11-29
+
+### Changed
+- Search results page, advanced mode: a wider box for your line with "Start from parts" beside it, and the guide laid out as a tidy two-column cheat sheet (parts, styles, colours, tips) instead of wrapped text. The Advanced checkbox now sits beside the "Line parts" heading.
+
 ## [1.0.0] - 2026-11-28
 First public release for WoW: Forever 1.60.1.
 
