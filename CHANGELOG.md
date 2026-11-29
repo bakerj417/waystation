@@ -2,7 +2,7 @@
 
 All notable changes to Waystation. Versions follow [Semantic Versioning](https://semver.org).
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-11-28
 First public release for WoW: Forever 1.60.1.
 
 ### Find the nearest
