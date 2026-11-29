@@ -60,12 +60,12 @@ Ready to upload from `docs/listing/screenshots/` (cropped so no character names 
 
 | # | File | Caption |
 |---|---|---|
-| 1 | 01-nearest-menu.png | Nearest stations, trainers and vendors for every profession you have, closest first. One click sets a waypoint. |
-| 2 | 06-map-results.png | Search right on the world map: type a few letters and pick a result. |
-| 3 | 04-panel-search.png | Search stations, trainers, vendors, towns, tools and recipe reagents. |
-| 4 | 03-panel.png | The search panel: your professions at a glance, with buttons to turn pins on or off. |
-| 5 | 05-map-search.png | The map search button opens a search box on the map. Click the button again to close it. |
-| 6 | 02-button-tooltip.png | The minimap button: click for nearest places, right-click to search, middle-click to hide. |
-| 7 | 07-settings.png | Pick TomTom or the built-in waypoint, and set how results and map pins look. |
+| 1 | 01-nearest-menu.jpg | Nearest stations, trainers and vendors for every profession you have, closest first. One click sets a waypoint. |
+| 2 | 06-map-results.jpg | Search right on the world map: type a few letters and pick a result. |
+| 3 | 04-panel-search.jpg | Search stations, trainers, vendors, towns, tools and recipe reagents. |
+| 4 | 03-panel.jpg | The search panel: your professions at a glance, with buttons to turn pins on or off. |
+| 5 | 05-map-search.jpg | The map search button opens a search box on the map. Click the button again to close it. |
+| 6 | 02-button-tooltip.jpg | The minimap button: click for nearest places, right-click to search, middle-click to hide. |
+| 7 | 07-settings.jpg | Pick TomTom or the built-in waypoint, and set how results and map pins look. |
 
 Still worth adding later: a close-up of the waypoint arrow at an anvil.
