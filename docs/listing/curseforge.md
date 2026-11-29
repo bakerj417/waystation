@@ -53,6 +53,8 @@ Waystation only shows information and sets waypoints — it never automates game
 
 *Data from the open-source CMaNGOS classic database and pfQuest, checked against WoW: Forever's own recipe data. Open source under GPLv3.*
 
+See what's new in the [changelog](https://github.com/bakerj417/waystation/blob/master/CHANGELOG.md).
+
 Enjoying Waystation? You can [buy me a soda on Ko-fi](https://ko-fi.com/bakersoftware). Thank you!
 ```
 
