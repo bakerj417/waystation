@@ -67,5 +67,7 @@ Ready to upload from `docs/listing/screenshots/` (cropped so no character names 
 | 5 | 05-map-search.jpg | The map search button opens a search box on the map. Click the button again to close it. |
 | 6 | 02-button-tooltip.jpg | The minimap button: click for nearest places, right-click to search, middle-click to hide. |
 | 7 | 07-settings.jpg | Pick TomTom or the built-in waypoint, and set how results and map pins look. |
+| 8 | 08-results-parts.jpg | Customize search results: show, hide and reorder each part, and pick its style and colour. |
+| 9 | 09-results-advanced.jpg | Advanced mode: write the result line yourself with {tokens}, styles and colours. |
 
 Still worth adding later: a close-up of the waypoint arrow at an anvil.
