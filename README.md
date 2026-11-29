@@ -47,5 +47,8 @@ Station, trainer and vendor locations come from the open-source CMaNGOS classic 
 ## Development
 See `CLAUDE.md` for conventions and commands, `PLAN.md` for the design, and `docs/RELEASING.md` for releases.
 
+## Support
+Waystation is free. If it saves you a run around Ironforge, you can [buy me a soda on Ko-fi](https://ko-fi.com/bakersoftware).
+
 ## License
 GPL-3.0-or-later. See `LICENSE` and `ATTRIBUTION.md`.

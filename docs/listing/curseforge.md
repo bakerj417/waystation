@@ -11,6 +11,7 @@ Copy-paste text for the project pages. Keep it in sync with `README.md` when fea
 - **License:** GNU General Public License version 3 (GPLv3)
 - **Source:** https://github.com/bakerj417/waystation
 - **Issues:** https://github.com/bakerj417/waystation/issues
+- **Donation:** https://ko-fi.com/bakersoftware (CurseForge's donation setting only if it offers Ko-fi or a custom link; never a personal PayPal)
 
 ## Summary (one line)
 Find the nearest anvil, forge, trainer or supplies vendor for your professions — one click to a waypoint.
@@ -50,6 +51,8 @@ Type `/ws report` in game, or open an issue on [GitHub](https://github.com/baker
 Waystation only shows information and sets waypoints — it never automates gameplay.
 
 *Data from the open-source CMaNGOS classic database and pfQuest, checked against WoW: Forever's own recipe data. Open source under GPLv3.*
+
+Enjoying Waystation? You can [buy me a soda on Ko-fi](https://ko-fi.com/bakersoftware). Thank you!
 ```
 
 ## Screenshots (in this order)
