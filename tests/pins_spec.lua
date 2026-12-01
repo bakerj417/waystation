@@ -38,8 +38,10 @@ describe("map pins in the fake client", function()
   it("pins only relevant, allowed sites at login with HBD-swapped coordinates", function()
     local state = boot()
     assert.is_true(#state.pins > 20)
+    local hostileCampPins = 0
     for _, pin in ipairs(state.pins) do
-      assert.is_true(pin.icon.site.access ~= "hostile-camp" and pin.icon.site.access ~= "instance")
+      assert.is_true(pin.icon.site.access ~= "instance")
+      if pin.icon.site.access == "hostile-camp" then hostileCampPins = hostileCampPins + 1 end
       assert.are.equal(pin.icon.site.wy, pin.x)
       assert.are.equal(pin.icon.site.wx, pin.y)
       for _, need in ipairs(pin.icon.needs) do
@@ -47,6 +49,7 @@ describe("map pins in the fake client", function()
           or need == "anarchistsWorkbench" or need == "blackAnvil" or need == "blackForge" or need == "moltenFoundry")
       end
     end
+    assert.is_true(hostileCampPins > 0)
   end)
 
   it("hides a kind with /ws pins forge off, survives in settings, and turns all pins off and on", function()
