@@ -173,6 +173,8 @@ Format: decision, the reasons for it, and the alternatives that were rejected. A
 
 **Rejected.** Showing everything and letting the user sort it out.
 
+**Amended 2026-11-30.** Hostile camps are no longer hidden. A forge or anvil in the open world is still a real, usable station even when hostile creatures stand near it (owner reported the Tanaris forge near Wavestrider Beach, about 65, 33, was missing). They now follow the "contested" setting and carry the contested warning. Instances and battlegrounds stay excluded; `name-only` stations stay opt-in.
+
 ## ADR-18 Profession needs: stations, trainers and supplies vendors for every profession
 **Decision.** For each of the character's skill lines, `ProfessionRules.needsFor` returns a list of needs. A need is a station kind (`anvil`, `forge`, ...) from recipe spell-focus data (ADR-09), `trainer:<skillLine>` from CMaNGOS trainer data, or `vendor:<skillLine>` for supplies vendors. A vendor counts as a supplies vendor for a skill line when it sells reagents used by that profession's recipes (threshold set in ETL, for example at least 3 distinct reagents). Nearest, the quick menu, map pins and search handle stations and services through the same code path. Services UI ships with stations in M2/M3, not later.
 
