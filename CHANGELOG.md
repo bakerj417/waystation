@@ -2,6 +2,11 @@
 
 All notable changes to Waystation. Versions follow [Semantic Versioning](https://semver.org).
 
+## [1.0.2] - Unreleased
+
+### Fixed
+- Forges and anvils in open-world camps near hostile creatures (for example the Tanaris forge and anvil near Wavestrider Beach, about 65, 33) never showed up. They are now listed and pinned with the "contested or not confirmed safe" warning. Turn them off with the "contested" setting. Battleground and dungeon stations stay hidden.
+
 ## [1.0.1] - 2026-11-29
 
 ### Changed

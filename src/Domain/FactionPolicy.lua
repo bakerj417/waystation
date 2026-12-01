@@ -15,7 +15,7 @@ local SHORT = { Alliance = "A", Horde = "H" }
 function FactionPolicy.allows(site, playerFaction, prefs)
   if site.confidence == "name-only" and not prefs.includeNameOnly then return false end
   local access = site.access
-  if access == "instance" or access == "hostile-camp" then return false end
+  if access == "instance" then return false end
   if access == "friendly-town" then
     return site.faction == SHORT[playerFaction] or prefs.includeHostile
   end
@@ -29,7 +29,7 @@ end
 ---@return "contested"|"hostile"|nil
 function FactionPolicy.warning(site, playerFaction)
   local access = site.access
-  if access == "contested-outpost" or access == "unknown" then return "contested" end
+  if access == "contested-outpost" or access == "hostile-camp" or access == "unknown" then return "contested" end
   if access == "hostile-city" then return "hostile" end
   if access == "friendly-town" and site.faction ~= SHORT[playerFaction] then return "hostile" end
   return nil

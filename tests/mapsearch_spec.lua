@@ -83,6 +83,8 @@ describe("the world-map search button", function()
     Overlay.box.scripts.OnArrowPressed(Overlay.box, "UP")
     Overlay.box.scripts.OnArrowPressed(Overlay.box, "UP")
     assert.are.equal(Results.used, Results.selected)
+    Overlay.box.scripts.OnArrowPressed(Overlay.box, "DOWN")
+    assert.are.equal(1, Results.selected)
     local chosen = Results.hits[Results.selected]
     Overlay.box.scripts.OnEnterPressed(Overlay.box)
     assert.is_truthy(state.waypoint)
