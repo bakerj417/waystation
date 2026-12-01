@@ -85,6 +85,8 @@ describe("the world-map search button", function()
     assert.are.equal(Results.used, Results.selected)
     local chosen = Results.hits[Results.selected]
     Overlay.box.scripts.OnEnterPressed(Overlay.box)
+    for i, h in ipairs(Results.hits) do print('DBG', i, h.site.name, h.site.access, h.distance) end
+    print('DBG chosen', chosen.site.name, 'printed', table.concat(state.printed, ' | '))
     assert.is_truthy(state.waypoint)
     assert.is_truthy(state.printed[#state.printed]:find(chosen.site.name, 1, true))
     assert.is_false(Overlay.isShown())
